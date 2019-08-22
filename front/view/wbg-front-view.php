@@ -25,7 +25,7 @@ $wbgBooks = new WP_Query($wbgBooksArr);
       $wbgLink2 = "#";
     }
     ?>
-    <a href="<?php echo esc_url( $wbgLink2 ); ?>" target="blank">
+    <a href="<?php echo get_the_permalink($post->ID); ?>" target="blank">
         <?php 
           $wbgTitleLen = strlen(get_the_title());
           if($wbgTitleLen > 50){

@@ -44,5 +44,15 @@ class WBG_Front
 		$output .= ob_get_clean();
 		return $output;
 	}
+
+	function wbg_load_single_template($template){
+		global $post;
+		
+		if ( 'books' === $post->post_type && locate_template( array( 'wbg-single-book.php' ) ) !== $template ) {
+			return WBG_PATH . 'front/view/' . $this->wbg_assets_prefix . 'single-book.php';
+		}
+
+		return $template;
+	}
 }
 ?>

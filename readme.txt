@@ -1,10 +1,10 @@
 === WP Books Gallery ===
 Contributors: mhmrajib, ali_siddique
 Donate link: https://www.paypal.me/mhmrajib/2
-Tags: Book, Book Gallery, Book Store, Store, Book Catalog
+Tags: book, bookstore, store, bookcase, booklet
 Requires at least: 4.6
 Tested up to: 5.2.2
-Stable tag: 1.0
+Stable tag: 1.1
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -13,26 +13,46 @@ A simple plugin to display books in your Post/Page area. Use shortcode: [wp_book
 
 == Description ==
 
-[WP Books Gallery](http://www.hossnimubarak.com) is a simple plugin which display Book catalog in your Post/Page area. Use shortcode: [wp_books_gallery]
+[WP Books Gallery](http://www.hossnimubarak.com) is a Responsive Book catalog plugin to display Books in your Post/Page area. 
+In Book deatils page it display Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc.
+Display anywhere in your Page or Post by using shortcode: [wp_books_gallery].
+
+WP Books Gallery is simple, effective and powerful plugin to showcase your desired Books.
 
 **Plugin Features:**
 
 * Easy to install
 * Fully integrated in WordPress
-* Display books in catalog style
-* Easy to Use
+* Display books in catalog/showcase style
+* Easy to use and customize
 * Display on both Post and Page
-* Custome Post Type
+* Add Unlimited Books
 * Options for Download Link or Affiliate Marketing Link
-* Fully Responsive
-* Shortcoded: [wp_books_gallery]
-* Can be use for Affiliate Marketing
+* Fully Responsive Plugin
+* Display anywhere in your Page or Post by using shortcode: [wp_books_gallery]
+* Options for display Book Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size and Description.
+
 
 **Demo:**
 [See the Demo](http://plugin.hossnimubarak.com/books/)
 
+
 **Feedback/Rating:**
 If you find this plugin helpful, feel free to give us your valuable review and share this plugin with friends and others. This will help us to improve this plugin.
+
+
+
+**Other Plugins from [HM Plugins](http://www.hossnimubarak.com)**
+
+* [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin
+* [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines plugin
+* [WP Scroll To Post](https://wordpress.org/plugins/wp-scroll-to-post/) Display random post(Single) at the bottom right corner
+* [HM Recent Posts Widget](https://wordpress.org/plugins/hm-recent-posts-widget/) Ticker Post plugin
+* [WP Alert Bars](https://wordpress.org/plugins/wp-alert-bars/) Notification/Alert box Plugin in Post/Page
+* [WP Top News](https://wordpress.org/plugins/wp-top-news/) Top News, Breaking News, Headlines Plugin
+* [Tiny Bar](https://wordpress.org/plugins/tiny-bar/) Display a bar at Top or Bottom
+* [Classic Facebook LikeBox](https://wordpress.org/plugins/hm-simple-facebook-page/) Facebook LikeBox Plugin
+
 
 == Installation ==
 
@@ -73,6 +93,9 @@ Please go to WGB Books menu, and add your desired books.
 7. WP Books Gallery Details Page View
 
 == Changelog ==
+
+= 1.1 =
+* Details page added
 
 = 1.0 =
 * Initial release

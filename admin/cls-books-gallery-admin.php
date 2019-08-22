@@ -16,26 +16,33 @@ class WBG_Admin
 	*	Loading admin panel assets
 	*/
 	function wbg_enqueue_assets(){
-		if (isset($_GET['page']) && $_GET['page'] == 'wbg-admin-panel'){
-			wp_enqueue_style(
-								$this->wbg_assets_prefix . 'admin-style',
-								WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'admin-style.css',
-								array(),
-								$this->wbg_version,
-								FALSE
-							);
+		
+		wp_enqueue_style(
+							$this->wbg_assets_prefix . 'admin-style',
+							WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'admin-style.css',
+							array(),
+							$this->wbg_version,
+							FALSE
+						);
+		
+		// You need styling for the datepicker. For simplicity I've linked to Google's hosted jQuery UI CSS.
+		wp_register_style( 'jquery-ui', '//code.jquery.com/ui/1.11.2/themes/smoothness/jquery-ui.css' );
+		wp_enqueue_style( 'jquery-ui' );
 
-			if ( !wp_script_is( 'jquery' ) ) {
-				wp_enqueue_script('jquery');
-			}
-			wp_enqueue_script(
-								$this->wbg_assets_prefix . 'admin-script',
-								WBG_ASSETS . 'js/' . $this->wbg_assets_prefix . 'admin-script.js',
-								array('jquery'),
-								$this->wbg_version,
-								TRUE
-							);
+		if ( !wp_script_is( 'jquery' ) ) {
+			wp_enqueue_script('jquery');
 		}
+		
+		// Load the datepicker script (pre-registered in WordPress).
+		wp_enqueue_script( 'jquery-ui-datepicker' );
+		
+		wp_enqueue_script(
+							$this->wbg_assets_prefix . 'admin-script',
+							WBG_ASSETS . 'js/' . $this->wbg_assets_prefix . 'admin-script.js',
+							array('jquery'),
+							$this->wbg_version,
+							TRUE
+						);
 	}
 
 	function wbg_custom_post_type(){
@@ -65,7 +72,7 @@ class WBG_Admin
 			'show_in_menu'        => true,
 			'show_in_nav_menus'   => true,
 			'show_in_admin_bar'   => true,
-			'has_archive'         => true,
+			'has_archive'         => false,
 			'can_export'          => true,
 			'exclude_from_search' => false,
 		  	'yarpp_support'       => true,
@@ -120,9 +127,16 @@ class WBG_Admin
 		$wbg_author 		= get_post_meta( $post->ID, 'wbg_author', true );
 		$wbg_download_link 	= get_post_meta( $post->ID, 'wbg_download_link', true );
 		$wbg_publisher 		= get_post_meta( $post->ID, 'wbg_publisher', true );
+		$wbg_published_on 	= get_post_meta( $post->ID, 'wbg_published_on', true );
+		$wbg_isbn 			= get_post_meta( $post->ID, 'wbg_isbn', true );
+		$wbg_pages 			= get_post_meta( $post->ID, 'wbg_pages', true );
+		$wbg_country 		= get_post_meta( $post->ID, 'wbg_country', true );
+		$wbg_language 		= get_post_meta( $post->ID, 'wbg_language', true );
+		$wbg_dimension 		= get_post_meta( $post->ID, 'wbg_dimension', true );
+		$wbg_filesize 		= get_post_meta( $post->ID, 'wbg_filesize', true );
 		?>
 		<table class="form-table">
-			<tr class="saf_subject_line">
+			<tr class="wbg_author">
                	<th scope="row">
                     <label for="wbg_author"><?php esc_html_e('Author:', WBG_TXT_DOMAIN); ?></label>
                	</th>
@@ -130,7 +144,7 @@ class WBG_Admin
 			   		<input type="text" name="wbg_author" value="<?php echo esc_attr( $wbg_author ); ?>" class="regular-text">
                	</td>
           	</tr>  
-			<tr class="saf_subject_line">
+			<tr class="wbg_download_link">
                	<th scope="row">
                     <label for="wbg_download_link"><?php esc_html_e('Download Link:', WBG_TXT_DOMAIN); ?></label>
                	</th>
@@ -138,13 +152,69 @@ class WBG_Admin
 			   		<input type="text" name="wbg_download_link" value="<?php echo esc_attr( $wbg_download_link ); ?>" class="widefat">
                	</td>
 			</tr>
-			<tr class="saf_subject_line">
+			<tr class="wbg_publisher">
                	<th scope="row">
                     <label for="wbg_publisher"><?php esc_html_e('Publisher:', WBG_TXT_DOMAIN); ?></label>
                	</th>
                	<td>
 			   		<input type="text" name="wbg_publisher" value="<?php echo esc_attr( $wbg_publisher ); ?>" class="regular-text">
                	</td>
+			</tr>
+			<tr class="wbg_published_on">
+				<th scope="row">
+					<label for="wbg_published_on"><?php esc_html_e('Published On:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_published_on" id="wbg_published_on" value="<?php echo esc_attr( $wbg_published_on ); ?>" class="regular-text">
+				</td>
+			</tr>
+			<tr class="wbg_isbn">
+				<th scope="row">
+					<label for="wbg_isbn"><?php esc_html_e('ISBN:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_isbn" value="<?php echo esc_attr( $wbg_isbn ); ?>" class="regular-text">
+				</td>
+			</tr>
+			<tr class="wbg_pages">
+				<th scope="row">
+					<label for="wbg_pages"><?php esc_html_e('Pages:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_pages" value="<?php echo esc_attr( $wbg_pages ); ?>" class="regular-text">
+				</td>
+			</tr>
+			<tr class="wbg_country">
+				<th scope="row">
+					<label for="wbg_country"><?php esc_html_e('Country:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_country" value="<?php echo esc_attr( $wbg_country ); ?>" class="regular-text">
+				</td>
+			</tr>
+			<tr class="wbg_language">
+				<th scope="row">
+					<label for="wbg_language"><?php esc_html_e('Language:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_language" value="<?php echo esc_attr( $wbg_language ); ?>" class="regular-text">
+				</td>
+			</tr>
+			<tr class="wbg_dimension">
+				<th scope="row">
+					<label for="wbg_dimension"><?php esc_html_e('Dimension:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_dimension" value="<?php echo esc_attr( $wbg_dimension ); ?>" class="regular-text">
+				</td>
+			</tr>
+			<tr class="wbg_filesize">
+				<th scope="row">
+					<label for="wbg_filesize"><?php esc_html_e('File Size:', WBG_TXT_DOMAIN); ?></label>
+				</th>
+				<td>
+					<input type="text" name="wbg_filesize" value="<?php echo esc_attr( $wbg_filesize ); ?>" class="regular-text">
+				</td>
           	</tr>
 		</table>
 		<?php
@@ -164,9 +234,16 @@ class WBG_Admin
 			return $post_id;
 		}
 
-		$events_meta['wbg_author'] = (!empty($_POST['wbg_author']) && (sanitize_text_field($_POST['wbg_author'])!='')) ? sanitize_text_field($_POST['wbg_author']) : '';
-		$events_meta['wbg_download_link'] = (!empty($_POST['wbg_download_link']) && (sanitize_text_field($_POST['wbg_download_link'])!='')) ? sanitize_text_field($_POST['wbg_download_link']) : '';
-		$events_meta['wbg_publisher'] = (!empty($_POST['wbg_publisher']) && (sanitize_text_field($_POST['wbg_publisher'])!='')) ? sanitize_text_field($_POST['wbg_publisher']) : '';
+		$events_meta['wbg_author'] 			= (!empty($_POST['wbg_author']) && (sanitize_text_field($_POST['wbg_author'])!='')) ? sanitize_text_field($_POST['wbg_author']) : '';
+		$events_meta['wbg_download_link'] 	= (!empty($_POST['wbg_download_link']) && (sanitize_text_field($_POST['wbg_download_link'])!='')) ? sanitize_text_field($_POST['wbg_download_link']) : '';
+		$events_meta['wbg_publisher'] 		= (!empty($_POST['wbg_publisher']) && (sanitize_text_field($_POST['wbg_publisher'])!='')) ? sanitize_text_field($_POST['wbg_publisher']) : '';
+		$events_meta['wbg_published_on'] 	= (!empty($_POST['wbg_published_on']) && (sanitize_text_field($_POST['wbg_published_on'])!='')) ? sanitize_text_field($_POST['wbg_published_on']) : '';
+		$events_meta['wbg_isbn'] 			= (!empty($_POST['wbg_isbn']) && (sanitize_text_field($_POST['wbg_isbn'])!='')) ? sanitize_text_field($_POST['wbg_isbn']) : '';
+		$events_meta['wbg_pages'] 			= (!empty($_POST['wbg_pages']) && (sanitize_text_field($_POST['wbg_pages'])!='')) ? sanitize_text_field($_POST['wbg_pages']) : '';
+		$events_meta['wbg_country'] 		= (!empty($_POST['wbg_country']) && (sanitize_text_field($_POST['wbg_country'])!='')) ? sanitize_text_field($_POST['wbg_country']) : '';
+		$events_meta['wbg_language'] 		= (!empty($_POST['wbg_language']) && (sanitize_text_field($_POST['wbg_language'])!='')) ? sanitize_text_field($_POST['wbg_language']) : '';
+		$events_meta['wbg_dimension'] 		= (!empty($_POST['wbg_dimension']) && (sanitize_text_field($_POST['wbg_dimension'])!='')) ? sanitize_text_field($_POST['wbg_dimension']) : '';
+		$events_meta['wbg_filesize'] 		= (!empty($_POST['wbg_filesize']) && (sanitize_text_field($_POST['wbg_filesize'])!='')) ? sanitize_text_field($_POST['wbg_filesize']) : '';
 
 		foreach ( $events_meta as $key => $value ) :
 			if ( 'revision' === $post->post_type ) {
