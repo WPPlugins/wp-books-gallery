@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib/2
 Tags: book, bookstore, store, bookcase, booklet
 Requires at least: 4.6
 Tested up to: 5.2.2
-Stable tag: 1.1
+Stable tag: 1.2
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -44,6 +44,7 @@ If you find this plugin helpful, feel free to give us your valuable review and s
 
 **Other Plugins from [HM Plugins](http://www.hossnimubarak.com)**
 
+* [HM Wc Product Advertiser](https://wordpress.org/plugins/hm-wc-product-advertiser/) Wocommerce Product Advertiser
 * [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin
 * [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines plugin
 * [WP Scroll To Post](https://wordpress.org/plugins/wp-scroll-to-post/) Display random post(Single) at the bottom right corner
@@ -93,6 +94,10 @@ Please go to WGB Books menu, and add your desired books.
 7. WP Books Gallery Details Page View
 
 == Changelog ==
+
+= 1.2 =
+* Book detail page layout modified
+* Description section comes to bottom
 
 = 1.1 =
 * Details page added

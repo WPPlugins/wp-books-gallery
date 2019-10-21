@@ -116,11 +116,15 @@
             <b>Url:</b>
             <a href="<?php echo esc_url($wbgLink2); ?>" class="wgb-details-link" target="blank">Buy Now / Download</a>
         </span>
-        
-        <span>
+    </div>
+    <div class="wbg-details-description-full">
+        <div class="wbg-details-description-title">
             <b>Description:</b>
+            <hr>
+        </div>
+        <div class="wbg-details-description-content">
             <?php the_content(); ?>
-        </span>
+        </div>
     </div>
 <?php endwhile; endif; ?>
 
