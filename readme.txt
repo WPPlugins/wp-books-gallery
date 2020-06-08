@@ -1,22 +1,24 @@
-=== WP Books Gallery ===
+=== WordPress Books Gallery ===
 Contributors: mhmrajib
 Donate link: https://www.paypal.me/mhmrajib/2
-Tags: book, bookstore, store, bookcase, booklet
+Tags: book, gallery, store, affiliate, library
 Requires at least: 4.6
 Tested up to: 5.4
-Stable tag: 1.4
+Stable tag: 1.5
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-A simple plugin to display books in your Post/Page area. Use shortcode: [wp_books_gallery]
+A simple plugin to display books in your Page area. Use shortcode: [wp_books_gallery]
 
 == Description ==
 
-[WP Books Gallery](http://www.hossnimubarak.com) is a Responsive Book catalog plugin to display Books in your Post/Page area. 
-In Book deatils page it display Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc.
+This [WordPress Books Gallery](http://www.hossnimubarak.com) plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
 
-WP Books Gallery is simple, effective and powerful plugin to showcase your desired Books.
+When you click on a book, it will open with a details page, where you will find Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc. 
+Use the shortcode: [wp_books_gallery] to display your books in your web page.
+
+WordPress Books Gallery is a simple, effective and powerful plugin to showcase your desired Books.
 
 **🌟 Plugin Features:**
 
@@ -24,18 +26,40 @@ WP Books Gallery is simple, effective and powerful plugin to showcase your desir
 * Fully integrated in WordPress
 * Display books in catalog/showcase style
 * Easy to use
-* Display on both Post and Page
+* Lots of customization options
 * Add Unlimited Books
-* Options for Download Link or Affiliate Marketing Link
 * Fully Responsive Plugin
-* Options for display Book Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size and Description.
-* Option to Active/Inactive books
-* Option to control the number of books to be shown
-* Option to display books by category
-* Option to display pagination
 
-➡️Useage of Shortcode:⬅️
+**🌟 Options You'll Find:**
 
+* Active / Inactive a book
+* Number of books to be shown ( using shortcode )
+* Display books by category  ( using shortcode )
+* Pagination ( using shortcode )
+* Number of showing Gallery columns 2,3 and 4
+* Book title word legth
+* Open book details on same tab or a new tab
+* Category Label Text option
+* Author Label Text option
+* Option to display category in Gallery page
+* Option to display author in Gallery page
+* Option to display description in Gallery page
+* Option to display BuyNow / Download button in Gallery page
+* BuyNow / Download button text option
+* Option to display Author and Author Label text in details page
+* Option to display Category and Category Label text in details page
+* Option to display Publisher and Publisher Label text in details page
+* Option to display Publish Date and Publish Date Label text in details page
+* Option to display ISBN and ISBN Label text in details page
+* Option to display Pages and Pages Label text in details page
+* Option to display Country and Country Label text in details page
+* Option to display Language and Language Label text in details page
+* Option to display Dimension and Dimension Label text in details page
+* Option to display File Size and File Size Label text in details page
+* Option to display BuyNow / Download button in details page
+* Option to display Description and Description Label text in details page
+
+➡️️Usage of Shortcode:⬅️
 <strong> Show all Books </strong>
 
 <pre> [wp_books_gallery] </pre>
@@ -49,12 +73,12 @@ WP Books Gallery is simple, effective and powerful plugin to showcase your desir
 <pre> [wp_books_gallery category="Noble"] </pre>
 
 
-**Demo:**
-[See the Demo](http://plugin.hossnimubarak.com/wp-books-gallery/)
+**Demo/ Support/ Live Chat:**
+[WordPress Books Gallery: Demo](http://plugin.hossnimubarak.com/wp-books-gallery/)
 
 
 **📋 Feedback/Rating:**
-If you find this plugin helpful, feel free to give us your valuable review and share this plugin with friends and others. This will help us to improve this plugin.
+If you find this plugin helpful, feel free to give us your valuable review. Rate us and share this plugin with your friends and others. This will motivate us and help us to grow.
 
 
 
@@ -63,29 +87,31 @@ If you find this plugin helpful, feel free to give us your valuable review and s
 👉 [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines plugin
 👉 [WP Top News](https://wordpress.org/plugins/wp-top-news/) Top News, Breaking News, Headlines Plugin
 👉 [Tiny Bar](https://wordpress.org/plugins/tiny-bar/) Display a bar at Top or Bottom
-👉 [HM Product Catalog](https://wordpress.org/plugins/hm-product-catalog/) HM Product Catalog
+👉 [WordPress Stripe Donation](https://wordpress.org/plugins/wp-stripe-donation/) This plugin allows you to collect donations via Stripe
+👉 [HM Product Catalog](https://wordpress.org/plugins/hm-product-catalog/) A product catalog plugin
+👉 [HM Resume Manager](https://wordpress.org/plugins/hm-resume-manager/) A resume manager plugin
+👉 [HM Wc Product Advertiser](https://wordpress.org/plugins/hm-wc-product-advertiser/) Wocommerce Product Advertiser
 👉 [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin
 👉 [WP Scroll To Post](https://wordpress.org/plugins/wp-scroll-to-post/) Display random post(Single) at the bottom right corner
 👉 [HM Recent Posts Widget](https://wordpress.org/plugins/hm-recent-posts-widget/) Ticker Post plugin
 👉 [WP Alert Bars](https://wordpress.org/plugins/wp-alert-bars/) Notification/Alert box Plugin in Post/Page
-👉 [HM Wc Product Advertiser](https://wordpress.org/plugins/hm-wc-product-advertiser/) Wocommerce Product Advertiser
 
 
 == Installation ==
 
-Install WP Books Gallery as a regular WordPress plugin. Here are different ways to install plugin:
+Install WordPress Books Gallery as a regular WordPress plugin. Here are different ways to install plugin:
 
 **Install by search plugin:**
 
 1. In your Admin, go to menu Plugins > Add New
-2. Search WP Books Gallery
+2. Search WordPress Books Gallery
 3. Click to install
 4. Activate the plugin
 5. Setup the proper settings in WGB Books menu
 
 **Install by upload plugin:**
 
-1. Download the latest version of WP Books Gallery (.zip file)
+1. Download the latest version of WordPress Books Gallery (.zip file)
 2. In your Admin, go to menu Plugins > Add New
 3. Select "Upload Plugin"
 4. Click on "Choose File"
@@ -98,35 +124,51 @@ Install WP Books Gallery as a regular WordPress plugin. Here are different ways 
 
 Please go to WGB Books menu, and add your desired books.
 
-= I just made the gallery but the Books Details go to a “*404* – Not Found =
-
-After activating this plugin you have to flush_rewrite_rules() to register Custom Post Type for Books.
-
-The simple way to this is go to:
-Settings -> Permalinks -> Save changes
-
-Which calls on flush_rewrite_rules() for you.
-
 
 == Screenshots ==
 
-1. Download & install the plugin
+1. Showing Books Gallery with different columns
 2. Find the WBG Books menu
-3. Add new books and category
-4. WP Books Gallery Desktop view
-5. WP Books Gallery Tab view (Responsive)
-6. WP Books Gallery Mobile view
-7. WP Books Gallery Details Page View
+3. Add New Book
+4. Gellary Settings Page
+5. Book Details Page Settings
+6. WordPress Books Gallery Web View
+7. WordPress Books Gallery Mobile View
+8. WordPress Books Gallery Details Page View
 
 == Changelog ==
 
+= 1.5 =
+* Flush Rewrite applied upon plugin activation
+* Gallery and Book Detail Settings menu included in admin area
+* Grid layout implemented in Gallery page
+* Display Gallery columns option added
+* Book title word legth option added
+* Open book details page when click on image added
+* Open book details on same tab or a new tab option added
+* Category Label Text option added
+* Author Label Text option added
+* Option to display category in Gallery page
+* Option to display author in Gallery page
+* Option to display description in Gallery page
+* Option to display Buy now / Download button in Gallery page
+* Buy now / Download button text option added
+* Option to display Author  and Author Label text in details page
+* Option to display Category and Category Label text in details page
+* Option to display Publisher and Publisher Label text in details page
+* Option to display Publish Date and Publish Date Label text in details page
+* Option to display ISBN and ISBN Label text in details page
+* Option to display Pages and Pages Label text in details page
+* Option to display Country and Country Label text in details page
+* Option to display Language and Language Label text in details page
+* Option to display Dimension and Dimension Label text in details page
+* Option to display File Size and File Size Label text in details page
+* Option to display BuyNow / Download button in details page
+* Option to display Description and Description Label text in details page
+
 = 1.4 =
-* Default book status set to active
-* Pagination styles added
-* Book title font size increased
-* Book item with hover effect added
-* Responsive layout improved (for four column)
-* Minor bug fixes
+* Bug fixes
+* Layout improved
 
 = 1.3 =
 * Shortcode included: Display Option, Pagination Option, Category Option
