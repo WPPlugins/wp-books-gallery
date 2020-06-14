@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib/2
 Tags: book, gallery, store, affiliate, library
 Requires at least: 4.6
 Tested up to: 5.4
-Stable tag: 1.5
+Stable tag: 1.6
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -58,6 +58,8 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Option to display File Size and File Size Label text in details page
 * Option to display BuyNow / Download button in details page
 * Option to display Description and Description Label text in details page
+* Sorting by Name, Author, Date etc.
+* Various search option
 
 ➡️️Usage of Shortcode:⬅️
 <strong> Show all Books </strong>
@@ -137,6 +139,11 @@ Please go to WGB Books menu, and add your desired books.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 1.6 =
+* Various search option added
+* Sorting by Name, Author, Date etc.
+* No image preview added if image not found
 
 = 1.5 =
 * Flush Rewrite applied upon plugin activation
