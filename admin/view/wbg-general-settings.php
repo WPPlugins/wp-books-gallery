@@ -12,6 +12,7 @@ if( isset( $_POST['updateGeneralSettings'] ) ) {
         'wbg_display_author'        => ( isset( $_POST['wbg_display_author'] ) && filter_var( $_POST['wbg_display_author'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_author'] : '',
         'wbg_author_label_txt'      => ( sanitize_text_field($_POST['wbg_author_label_txt']) != '' ) ? sanitize_text_field( $_POST['wbg_author_label_txt'] ) : '',
         'wbg_display_description'   => ( isset( $_POST['wbg_display_description'] ) && filter_var( $_POST['wbg_display_description'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_description'] : '',
+        'wbg_description_length'    => ( isset( $_POST['wbg_description_length'] ) && filter_var( $_POST['wbg_description_length'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_description_length'] : 20,
         'wbg_display_buynow'        => ( isset( $_POST['wbg_display_buynow'] ) && filter_var( $_POST['wbg_display_buynow'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_buynow'] : '',
         'wbg_buynow_btn_txt'        => ( sanitize_text_field( $_POST['wbg_buynow_btn_txt'] ) != '' ) ? sanitize_text_field( $_POST['wbg_buynow_btn_txt'] ) : '',
     );
@@ -20,19 +21,21 @@ if( isset( $_POST['updateGeneralSettings'] ) ) {
 }
 
 $wbgGeneralSettings         = stripslashes_deep( unserialize( get_option('wbg_general_settings') ) );
+$wbg_gallary_column         = isset( $wbgGeneralSettings['wbg_gallary_column'] ) ? $wbgGeneralSettings['wbg_gallary_column'] : 3;
 $wbg_gallary_sorting        = isset( $wbgGeneralSettings['wbg_gallary_sorting'] ) ? $wbgGeneralSettings['wbg_gallary_sorting'] : 'title';
-$wbg_display_category       = isset( $wbgGeneralSettings['wbg_display_category'] ) ? $wbgGeneralSettings['wbg_display_category'] : '';
-$wbg_display_author         = isset( $wbgGeneralSettings['wbg_display_author'] ) ? $wbgGeneralSettings['wbg_display_author'] : '';
-$wbg_display_description    = isset( $wbgGeneralSettings['wbg_display_description'] ) ? $wbgGeneralSettings['wbg_display_description'] : '';
-$wbg_display_buynow         = isset( $wbgGeneralSettings['wbg_display_buynow'] ) ? $wbgGeneralSettings['wbg_display_buynow'] : '';
+$wbg_title_length           = isset( $wbgGeneralSettings['wbg_title_length'] ) ? $wbgGeneralSettings['wbg_title_length'] : 4;
+$wbg_display_category       = isset( $wbgGeneralSettings['wbg_display_category'] ) ? $wbgGeneralSettings['wbg_display_category'] : '1';
+$wbg_display_author         = isset( $wbgGeneralSettings['wbg_display_author'] ) ? $wbgGeneralSettings['wbg_display_author'] : '1';
+$wbg_display_description    = isset( $wbgGeneralSettings['wbg_display_description'] ) ? $wbgGeneralSettings['wbg_display_description'] : '1';
+$wbg_description_length     = isset( $wbgGeneralSettings['wbg_description_length'] ) ? $wbgGeneralSettings['wbg_description_length'] : 20;
+$wbg_display_buynow         = isset( $wbgGeneralSettings['wbg_display_buynow'] ) ? $wbgGeneralSettings['wbg_display_buynow'] : '1';
 $wbg_buynow_btn_txt         = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] ) ? $wbgGeneralSettings['wbg_buynow_btn_txt'] : '';
 ?>
 <div id="wph-wrap-all" class="wrap wbg-settings-page">
     <div class="settings-banner">
-        <h2><?php esc_html_e('Gallery Settings', WBG_TXT_DOMAIN); ?></h2>
+        <h2><?php esc_html_e('Books Gallery Settings', WBG_TXT_DOMAIN); ?></h2>
     </div>
-    <?php if ($wbgShowGeneralMessage) : $this->wbg_display_notification('success', 'Your information updated successfully.');
-    endif; ?>
+    <?php if( $wbgShowGeneralMessage ) { $this->wbg_display_notification('success', 'Your information updated successfully.'); } ?>
 
     <form name="wbg_general_settings_form" role="form" class="form-horizontal" method="post" action=""
         id="wbg-general-settings-form">
@@ -44,18 +47,9 @@ $wbg_buynow_btn_txt         = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] )
                 <td>
                     <select name="wbg_gallary_column" class="medium-text">
                         <option value=""><?php esc_html_e('--Select One--', WBG_TXT_DOMAIN); ?></option>
-                        <option value="2"
-                            <?php if ('2' == esc_attr($wbgGeneralSettings['wbg_gallary_column'])) echo 'selected'; ?>>
-                            <?php esc_html_e('2', WBG_TXT_DOMAIN); ?>
-                        </option>
-                        <option value="3"
-                            <?php if ('3' == esc_attr($wbgGeneralSettings['wbg_gallary_column'])) echo 'selected'; ?>>
-                            <?php esc_html_e('3', WBG_TXT_DOMAIN); ?>
-                        </option>
-                        <option value="4"
-                            <?php if ('4' == esc_attr($wbgGeneralSettings['wbg_gallary_column'])) echo 'selected'; ?>>
-                            <?php esc_html_e('4', WBG_TXT_DOMAIN); ?>
-                        </option>
+                        <option value="2" <?php echo ( '2' == $wbg_gallary_column ) ? 'selected' : ''; ?> ><?php esc_html_e('2', WBG_TXT_DOMAIN); ?></option>
+                        <option value="3" <?php echo ( '3' == $wbg_gallary_column ) ? 'selected' : ''; ?> ><?php esc_html_e('3', WBG_TXT_DOMAIN); ?></option>
+                        <option value="4" <?php echo ( '4' == $wbg_gallary_column ) ? 'selected' : ''; ?> ><?php esc_html_e('4', WBG_TXT_DOMAIN); ?></option>
                     </select>
                 </td>
             </tr>
@@ -91,8 +85,7 @@ $wbg_buynow_btn_txt         = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] )
                     <label for="wbg_title_length"><?php esc_html_e('Title Word Length:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
-                    <input type="number" name="wbg_title_length" class="medium-text" min="1" max="10"
-                        value="<?php echo esc_attr($wbgGeneralSettings['wbg_title_length']); ?>">
+                    <input type="number" name="wbg_title_length" class="medium-text" min="1" max="10" value="<?php echo esc_attr( $wbg_title_length ); ?>">
                 </td>
             </tr>
             <tr class="wbg_display_category">
@@ -140,6 +133,14 @@ $wbg_buynow_btn_txt         = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] )
                         <?php echo ( '1' === $wbg_display_description ) ? 'checked' : ''; ?> >
                 </td>
             </tr>
+            <tr class="wbg_description_length">
+                <th scope="row">
+                    <label for="wbg_description_length"><?php esc_html_e('Description Word Length:', WBG_TXT_DOMAIN); ?></label>
+                </th>
+                <td>
+                    <input type="number" name="wbg_description_length" class="medium-text" min="1" max="20" value="<?php echo esc_attr( $wbg_description_length ); ?>">
+                </td>
+            </tr>
             <tr class="wbg_display_buynow">
                 <th scope="row">
                     <label for="wbg_display_buynow"><?php esc_html_e('Display Buynow/Download Button?', WBG_TXT_DOMAIN); ?></label>
@@ -157,6 +158,14 @@ $wbg_buynow_btn_txt         = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] )
                     <input type="text" name="wbg_buynow_btn_txt" placeholder="Download / Buynow" class="medium-text"
                         value="<?php echo esc_attr( $wbg_buynow_btn_txt ); ?>">
                 </td>
+            </tr>
+            <tr class="wbg_shortcode">
+               <th scope="row">
+                    <label for="wbg_shortcode"><?php esc_html_e('Shortcode:', WBG_TXT_DOMAIN); ?></label>
+               </th>
+               <td>
+                    <input type="text" name="wbg_shortcode" id="wbg_shortcode" class="medium-text" value="[wp_books_gallery]" readonly />
+               </td>
             </tr>
         </table>
         <p class="submit"><button id="updateGeneralSettings" name="updateGeneralSettings"

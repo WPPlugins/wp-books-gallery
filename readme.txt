@@ -3,8 +3,8 @@ Contributors: mhmrajib
 Donate link: https://www.paypal.me/mhmrajib/2
 Tags: book, gallery, store, affiliate, library
 Requires at least: 4.6
-Tested up to: 5.4
-Stable tag: 1.6
+Tested up to: 5.4.2
+Stable tag: 1.7
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -29,39 +29,56 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Lots of customization options
 * Add Unlimited Books
 * Fully Responsive Plugin
+* Search By Various Options
+* Active/Inactive A Bbook
+* Number Of Books To Be Shown ( Using Shortcode )
+* Display Books By Category  ( Using Shortcode )
+* Pagination ( Using Shortcode )
 
-**🌟 Options You'll Find:**
 
-* Active / Inactive a book
-* Number of books to be shown ( using shortcode )
-* Display books by category  ( using shortcode )
-* Pagination ( using shortcode )
+**✅ Options In Gallery Settings **
+
 * Number of showing Gallery columns 2,3 and 4
-* Book title word legth
-* Open book details on same tab or a new tab
-* Category Label Text option
-* Author Label Text option
-* Option to display category in Gallery page
-* Option to display author in Gallery page
-* Option to display description in Gallery page
-* Option to display BuyNow / Download button in Gallery page
-* BuyNow / Download button text option
-* Option to display Author and Author Label text in details page
-* Option to display Category and Category Label text in details page
-* Option to display Publisher and Publisher Label text in details page
-* Option to display Publish Date and Publish Date Label text in details page
-* Option to display ISBN and ISBN Label text in details page
-* Option to display Pages and Pages Label text in details page
-* Option to display Country and Country Label text in details page
-* Option to display Language and Language Label text in details page
-* Option to display Dimension and Dimension Label text in details page
-* Option to display File Size and File Size Label text in details page
-* Option to display BuyNow / Download button in details page
-* Option to display Description and Description Label text in details page
-* Sorting by Name, Author, Date etc.
-* Various search option
+* Sorting By Name, Author, Date etc.
+* Open Book Details On Same Tab Or A New Tab
+* Book Title Word Legth
+* Show/Hide Category
+* Category Label Text
+* Show/Hide Author
+* Author Label Text
+* Show/Hide Description
+* Description Word Length
+* Show/Hide BuyNow / Download Button
+* BuyNow / Download Button Text
 
-➡️️Usage of Shortcode:⬅️
+
+**✅ Options In Search Panel **
+
+* Show/Hide Search Panel
+* Show/Hide Search By Book Name
+* Show/Hide Search By Category
+* Show/Hide Search By Author
+* Show/Hide Search By Publisher
+
+
+**✅ Options In Books Details Settings **
+
+* Display Author and Author Label Text
+* Display Category and Category Label Text
+* Display Publisher and Publisher Label Text
+* Display Publish Date and Publish Date Label Text
+* Display ISBN and ISBN Label Text
+* Display Pages and Pages Label Text
+* Display Country and Country Label Text
+* Display Language and Language Label Text
+* Display Dimension and Dimension Label Text
+* Display File Size and File Size Label Text
+* Display BuyNow / Download Button
+* Display Description and Description Label Text
+* Published Date Format: Full / Year
+
+
+➡️ Usage of Shortcode:⬅️
 <strong> Show all Books </strong>
 
 <pre> [wp_books_gallery] </pre>
@@ -75,28 +92,31 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 <pre> [wp_books_gallery category="Noble"] </pre>
 
 
-**Demo/ Support/ Live Chat:**
+**👨‍💻 Demo/ Support/ Live Chat:**
 [WordPress Books Gallery: Demo](http://plugin.hossnimubarak.com/wp-books-gallery/)
 
 
-**📋 Feedback/Rating:**
+**👍 Feedback/Rating:**
 If you find this plugin helpful, feel free to give us your valuable review. Rate us and share this plugin with your friends and others. This will motivate us and help us to grow.
 
 
 
 **🔥 Other Plugins from [HM Plugins](http://www.hossnimubarak.com)**
 
-👉 [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines plugin
-👉 [WP Top News](https://wordpress.org/plugins/wp-top-news/) Top News, Breaking News, Headlines Plugin
-👉 [Tiny Bar](https://wordpress.org/plugins/tiny-bar/) Display a bar at Top or Bottom
+👉 [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines Widget Plugin
+👉 [WP Top News](https://wordpress.org/plugins/wp-top-news/) Top News, Breaking News, Headlines Shortcoded Plugin
+👉 [Tiny Bar](https://wordpress.org/plugins/tiny-bar/) Display a bar with a message and button at the Top or Bottom of your page
+👉 [WP Books Gallery](https://wordpress.org/plugins/wp-books-gallery/) Display Books Gallery with shortcoded
 👉 [WordPress Stripe Donation](https://wordpress.org/plugins/wp-stripe-donation/) This plugin allows you to collect donations via Stripe
-👉 [HM Product Catalog](https://wordpress.org/plugins/hm-product-catalog/) A product catalog plugin
+👉 [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin widget to display author info
 👉 [HM Resume Manager](https://wordpress.org/plugins/hm-resume-manager/) A resume manager plugin
+👉 [HM Product Catalog](https://wordpress.org/plugins/hm-product-catalog/) A product catalog plugin
 👉 [HM Wc Product Advertiser](https://wordpress.org/plugins/hm-wc-product-advertiser/) Wocommerce Product Advertiser
-👉 [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin
 👉 [WP Scroll To Post](https://wordpress.org/plugins/wp-scroll-to-post/) Display random post(Single) at the bottom right corner
 👉 [HM Recent Posts Widget](https://wordpress.org/plugins/hm-recent-posts-widget/) Ticker Post plugin
 👉 [WP Alert Bars](https://wordpress.org/plugins/wp-alert-bars/) Notification/Alert box Plugin in Post/Page
+👉 [FaceBook LikeBox](https://wordpress.org/plugins/hm-simple-facebook-page/) A FaceBook LikeBox Widget
+👉 [WP Display FAQ](https://wordpress.org/plugins/wp-display-faq/) Display FAQs in your page
 
 
 == Installation ==
@@ -139,6 +159,21 @@ Please go to WGB Books menu, and add your desired books.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 1.7 =
+* Search Panel Settings Included In Admin Menu
+* Show/Hide Search Panel Option Added
+* Show/Hide Search By Book Name Option Added
+* Show/Hide Search By Category Option Added
+* Show/Hide Search By Author Option Added
+* Show/Hide Search By Publisher Option Added
+* Display Author By Category In Search Selection 
+* Hide The Download Button If No External Link Available
+* Translate Enable Search Panel Text
+* Support For Post Tags
+* Description Word Length Option Added
+* Published Date Format (Full/Year) Option Added
+* Minor bug fixes
 
 = 1.6 =
 * Various search option added
