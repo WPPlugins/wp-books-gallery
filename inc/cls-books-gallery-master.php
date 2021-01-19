@@ -15,9 +15,14 @@ class WBG_Master
 	function __construct()
 	{
 		$this->wbg_version = WBG_VERSION;
+		add_action( 'plugins_loaded', array( $this, 'wbg_load_plugin_textdomain' ) );
 		$this->wbg_load_dependencies();
 		$this->wbg_trigger_admin_hooks();
 		$this->wbg_trigger_front_hooks();
+	}
+
+	function wbg_load_plugin_textdomain() {
+		load_plugin_textdomain( WBG_TXT_DOMAIN, FALSE, WBG_TXT_DOMAIN . '/languages/' );
 	}
 
 	private function wbg_load_dependencies()
@@ -43,7 +48,7 @@ class WBG_Master
 	{
 		$wbg_front = new WBG_Front($this->wbg_version());
 		$this->wbg_loader->add_action('wp_enqueue_scripts', $wbg_front, WBG_PRFX . 'front_assets');
-		$this->wbg_loader->add_filter('single_template', $wbg_front, WBG_PRFX . 'load_single_template', 99);
+		$this->wbg_loader->add_filter('single_template', $wbg_front, 'wbg_load_single_template', 10);
 		$wbg_front->wbg_load_shortcode();
 	}
 

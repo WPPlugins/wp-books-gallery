@@ -1,10 +1,10 @@
 === WordPress Books Gallery ===
 Contributors: mhmrajib
-Donate link: https://www.paypal.me/mhmrajib/2
+Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, affiliate, library
 Requires at least: 4.6
-Tested up to: 5.5.1
-Stable tag: 1.8
+Tested up to: 5.6
+Stable tag: 1.9
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -36,6 +36,11 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Pagination ( Using Shortcode )
 
 
+**📋 Translation Ready:**
+
+* POT file included (/languages/)
+
+
 **✅ Options In Gallery Settings **
 
 * Number of showing Gallery columns 2,3 and 4
@@ -60,6 +65,13 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Show/Hide Search By Category
 * Show/Hide Search By Author
 * Show/Hide Search By Publisher
+* Search Books Button Text
+* Search Books Button BG Color
+* Search Books Button Font Color
+* Search Books Button Border Color
+* Category Order ASC/DESC in Search Panel
+* Author Order ASC/DESC in Search Panel
+* Publisher Order ASC/DESC in Search Panel
 
 
 **✅ Options In Books Details Settings **
@@ -93,8 +105,8 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 <pre> [wp_books_gallery category="Noble"] </pre>
 
 
-**👨‍💻 Demo/ Support/ Live Chat:**
-[WordPress Books Gallery: Demo](http://plugin.hossnimubarak.com/wp-books-gallery/)
+**👨‍💻 Demo / Support / Live Chat:**
+[WordPress Books Gallery: Demo](https://demo.hmplugin.com/wp-books-gallery/)
 
 
 **👍 Feedback/Rating:**
@@ -118,6 +130,7 @@ If you find this plugin helpful, feel free to give us your valuable review. Rate
 👉 [WP Alert Bars](https://wordpress.org/plugins/wp-alert-bars/) Notification/Alert box Plugin in Post/Page
 👉 [FaceBook LikeBox](https://wordpress.org/plugins/hm-simple-facebook-page/) A FaceBook LikeBox Widget
 👉 [WP Display FAQ](https://wordpress.org/plugins/wp-display-faq/) Display FAQs in your page
+👉 [HM Logo Showcase](https://wordpress.org/plugins/wp-display-faq/) Showcase Client/Brand Logo On Your Page
 
 
 == Installation ==
@@ -176,6 +189,17 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 1.9 =
+* Search Books Button Text Option Added
+* Search Books Button BG Color Option Added
+* Search Books Button Border Color Option Added
+* Search Books Button Font Color Option Added
+* Category Order ASC/DESC in Search Panel
+* Author Order ASC/DESC in Search Panel
+* Publisher Order ASC/DESC in Search Panel
+* Bug Fixes Regarding Text Domain
+* Translation Ready: POT file included (/languages/)
 
 = 1.8 =
 * Option For Gallary Columns In Mobile Added
