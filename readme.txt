@@ -1,10 +1,10 @@
 === WordPress Books Gallery ===
-Contributors: mhmrajib
+Contributors: mhmrajib, hmplugin
 Donate link: https://www.paypal.me/mhmrajib
-Tags: book, gallery, store, affiliate, library
+Tags: book, gallery, store, Books, library
 Requires at least: 4.6
 Tested up to: 5.6
-Stable tag: 1.9
+Stable tag: 2.0
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -13,7 +13,7 @@ A simple plugin to display books in your Page area. Use shortcode: [wp_books_gal
 
 == Description ==
 
-This [WordPress Books Gallery](http://www.hossnimubarak.com) plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
+This [WordPress Books Gallery](https://hmplugin.com) plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
 
 When you click on a book, it will open with a details page, where you will find Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc. 
 Use the shortcode: [wp_books_gallery] to display your books in your web page.
@@ -34,6 +34,9 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Number Of Books To Be Shown ( Using Shortcode )
 * Display Books By Category  ( Using Shortcode )
 * Pagination ( Using Shortcode )
+* Search By ISBN
+* Search By Language
+* Search By Published Year
 
 
 **📋 Translation Ready:**
@@ -54,8 +57,11 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Author Label Text
 * Show/Hide Description
 * Description Word Length
-* Show/Hide BuyNow / Download Button
-* BuyNow / Download Button Text
+* Show/Hide BuyNow/Download Button
+* BuyNow/Download Button Text
+* Books display order ASC/DESC
+* Enable/Disable books details page
+* Books cover width full/default
 
 
 **✅ Options In Search Panel **
@@ -72,6 +78,9 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Category Order ASC/DESC in Search Panel
 * Author Order ASC/DESC in Search Panel
 * Publisher Order ASC/DESC in Search Panel
+* Show/Hide Year Search Option
+* ASC/DESC Year Order in Search Panel
+* Show/Hide ISBN seacrh Option
 
 
 **✅ Options In Books Details Settings **
@@ -89,6 +98,7 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Display BuyNow / Download Button
 * Display Description and Description Label Text
 * Published Date Format: Full / Year
+* Showing the book’s tags in details page
 
 
 ➡️ Usage of Shortcode:⬅️
@@ -105,7 +115,7 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 <pre> [wp_books_gallery category="Noble"] </pre>
 
 
-**👨‍💻 Demo / Support / Live Chat:**
+**👨‍💻 Demo / Support/ Live Chat:**
 [WordPress Books Gallery: Demo](https://demo.hmplugin.com/wp-books-gallery/)
 
 
@@ -114,23 +124,23 @@ If you find this plugin helpful, feel free to give us your valuable review. Rate
 
 
 
-**🔥 Other Plugins from [HM Plugins](http://www.hossnimubarak.com)**
+**🔥 Other Plugins from [HM Plugin](https://hmplugin.com)**
 
-👉 [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines Widget Plugin
-👉 [WP Top News](https://wordpress.org/plugins/wp-top-news/) Top News, Breaking News, Headlines Shortcoded Plugin
-👉 [Tiny Bar](https://wordpress.org/plugins/tiny-bar/) Display a bar with a message and button at the Top or Bottom of your page
-👉 [WP Books Gallery](https://wordpress.org/plugins/wp-books-gallery/) Display Books Gallery with shortcoded
-👉 [WordPress Stripe Donation](https://wordpress.org/plugins/wp-stripe-donation/) This plugin allows you to collect donations via Stripe
-👉 [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin widget to display author info
-👉 [HM Resume Manager](https://wordpress.org/plugins/hm-resume-manager/) A resume manager plugin
-👉 [HM Product Catalog](https://wordpress.org/plugins/hm-product-catalog/) A product catalog plugin
-👉 [HM Wc Product Advertiser](https://wordpress.org/plugins/hm-wc-product-advertiser/) Wocommerce Product Advertiser
+👉 [WP Books Gallery](https://wordpress.org/plugins/wp-books-gallery/) Books Gallery Plugin for WordPress
+👉 [Worldwide Breaking News Headlines](https://wordpress.org/plugins/worldwide-breaking-news-headlines/) Breaking News, Headlines Widget Plugin for WordPress
+👉 [WP Top News](https://wordpress.org/plugins/wp-top-news/) Top News, Breaking News, Headlines Shortcoded Plugin for WordPress
+👉 [WordPress Stripe Donation](https://wordpress.org/plugins/wp-stripe-donation/) Donations Coolection Plugin for WordPress using Stripe Payement
+👉 [Tiny Bar](https://wordpress.org/plugins/tiny-bar/) Message Bar Plugin for WordPress to display Message at Top/Bottom Bar of a web page
+👉 [HM – Cool Author Box](https://wordpress.org/plugins/hm-cool-author-box-widget/) Author Box plugin for WordPress to display author info
+👉 [HM Resume Manager](https://wordpress.org/plugins/hm-resume-manager/) A Resume/CV Manager Plugin for WordPress
+👉 [HM Product Catalog](https://wordpress.org/plugins/hm-product-catalog/) A Product Catalog Plugin for WordPress
+👉 [HM Wc Product Advertiser](https://wordpress.org/plugins/hm-wc-product-advertiser/) Product Advertiser Plugin for Wocommerce
 👉 [WP Scroll To Post](https://wordpress.org/plugins/wp-scroll-to-post/) Display random post(Single) at the bottom right corner
-👉 [HM Recent Posts Widget](https://wordpress.org/plugins/hm-recent-posts-widget/) Ticker Post plugin
-👉 [WP Alert Bars](https://wordpress.org/plugins/wp-alert-bars/) Notification/Alert box Plugin in Post/Page
-👉 [FaceBook LikeBox](https://wordpress.org/plugins/hm-simple-facebook-page/) A FaceBook LikeBox Widget
-👉 [WP Display FAQ](https://wordpress.org/plugins/wp-display-faq/) Display FAQs in your page
-👉 [HM Logo Showcase](https://wordpress.org/plugins/wp-display-faq/) Showcase Client/Brand Logo On Your Page
+👉 [HM Recent Posts Widget](https://wordpress.org/plugins/hm-recent-posts-widget/) Ticker Post plugin for WordPress
+👉 [WP Alert Bars](https://wordpress.org/plugins/wp-alert-bars/) Notification/Alert box Plugin for WordPress
+👉 [FaceBook LikeBox](https://wordpress.org/plugins/hm-simple-facebook-page/) A FaceBook LikeBox Plugin for WordPress
+👉 [WP Display FAQ](https://wordpress.org/plugins/wp-display-faq/) FAQs manager plugin for WordPress
+👉 [HM Logo Showcase](https://wordpress.org/plugins/hm-logo-showcase/) Logo manager plugin for WordPress
 
 
 == Installation ==
@@ -189,6 +199,21 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 2.0 =
+* Search problem to other page fixed
+* Books display order ASC/DESC option added
+* Books cover/image width full/default option added
+* Enable/Disable book details page option added 
+* Showing the book’s tags in details page
+* Pages word included in translation in details page
+* Search By ISBN option added
+* Search By Language option added
+* Year wise search option added
+* Show/Hide Year Search Option Added
+* ASC/DESC Year Order in Search Panel Option added
+* Show/Hide ISBN seacrh Option Added
+* Some styling fixed
 
 = 1.9 =
 * Search Books Button Text Option Added
