@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
 Requires at least: 4.6
 Tested up to: 5.6
-Stable tag: 2.0
+Stable tag: 2.1
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -30,18 +30,14 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Add Unlimited Books
 * Fully Responsive Plugin
 * Search By Various Options
-* Active/Inactive A Bbook
+* Active/Inactive Book
 * Number Of Books To Be Shown ( Using Shortcode )
 * Display Books By Category  ( Using Shortcode )
 * Pagination ( Using Shortcode )
 * Search By ISBN
 * Search By Language
 * Search By Published Year
-
-
-**📋 Translation Ready:**
-
-* POT file included (/languages/)
+* Display total number of books
 
 
 **✅ Options In Gallery Settings **
@@ -62,6 +58,7 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Books display order ASC/DESC
 * Enable/Disable books details page
 * Books cover width full/default
+* BuyNow/Download Button Text/Background Color Option
 
 
 **✅ Options In Search Panel **
@@ -80,7 +77,8 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Publisher Order ASC/DESC in Search Panel
 * Show/Hide Year Search Option
 * ASC/DESC Year Order in Search Panel
-* Show/Hide ISBN seacrh Option
+* Show/Hide ISBN Seacrh Option
+* Set Default Option for Search Dropdown Items
 
 
 **✅ Options In Books Details Settings **
@@ -115,12 +113,20 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 <pre> [wp_books_gallery category="Noble"] </pre>
 
 
+**📋 Translation Ready:**
+
+* POT file included (/languages/)
+* Bengoli translation available
+* Farsi (Iran) translation available
+
+
 **👨‍💻 Demo / Support/ Live Chat:**
 [WordPress Books Gallery: Demo](https://demo.hmplugin.com/wp-books-gallery/)
 
 
 **👍 Feedback/Rating:**
 If you find this plugin helpful, feel free to give us your valuable review. Rate us and share this plugin with your friends and others. This will motivate us and help us to grow.
+[Rate Us](https://wordpress.org/support/plugin/wp-books-gallery/reviews/#new-post)
 
 
 
@@ -199,6 +205,18 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 2.1 =
+* Book status field changed dropdown to radio button
+* Applied readonly to published on field to avoid date issue
+* Change Month/Year option in datepicker for published on field
+* NULL value skipped from Year dropdown in search panel
+* Dot appearance between pagination fixed
+* Total books count showing on top
+* Download button background color option added
+* Download button font color option added
+* Default Option for search items
+* Some styling fixed
 
 = 2.0 =
 * Search problem to other page fixed

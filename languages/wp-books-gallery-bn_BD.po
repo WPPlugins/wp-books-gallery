@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WBG Bangla\n"
 "POT-Creation-Date: 2020-10-12 21:52+0600\n"
-"PO-Revision-Date: 2021-01-19 11:58+0000\n"
+"PO-Revision-Date: 2021-02-03 12:43+0000\n"
 "Last-Translator: Hossni Mubarak\n"
 "Language-Team: Bengali (Bangladesh)\n"
 "MIME-Version: 1.0\n"
@@ -13,409 +13,480 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: bn_BD\n"
 "Report-Msgid-Bugs-To: \n"
-"X-Loco-Version: 2.4.3; wp-5.5.1"
+"X-Loco-Version: 2.5.0; wp-5.6"
 
-#: front/view/wbg-front-view.php:287
+#: front/view/wbg-front-view.php:302
 msgid " »"
 msgstr ""
 
-#: front/view/wbg-single-book.php:130
+#: front/view/wbg-single-book.php:144
 #, php-format
 msgid "%d Pages"
 msgstr ""
 
-#: admin/view/wbg-general-settings.php:89
+#: admin/view/wbg-general-settings.php:160
 msgid "--Select One--"
-msgstr ""
+msgstr "--একটি বাছুন--"
 
-#: admin/view/wbg-general-settings.php:66
+#: admin/view/wbg-general-settings.php:137
 msgid "1"
-msgstr ""
+msgstr "১"
 
-#: admin/view/wbg-general-settings.php:59
-#: admin/view/wbg-general-settings.php:67
+#: admin/view/wbg-general-settings.php:130
+#: admin/view/wbg-general-settings.php:138
 msgid "2"
-msgstr ""
+msgstr "২"
 
-#: admin/view/wbg-general-settings.php:60
+#: admin/view/wbg-general-settings.php:131
 msgid "3"
-msgstr ""
+msgstr "৩"
 
-#: admin/view/wbg-general-settings.php:61
+#: admin/view/wbg-general-settings.php:132
 msgid "4"
-msgstr ""
+msgstr "৪"
+
+#: admin/view/wbg-book-information.php:91
+msgid "Active"
+msgstr "সচল"
 
 #: admin/cls-books-gallery-admin.php:105
 msgid "Add New"
-msgstr ""
+msgstr "নতুন আরেকটি"
 
 #: admin/cls-books-gallery-admin.php:104
 msgid "Add New Book"
-msgstr ""
+msgstr "নতুন বই যোগ করুন"
 
 #: admin/cls-books-gallery-admin.php:149
 msgid "Add New Book Category"
-msgstr ""
+msgstr "বইয়ের নতুন ক্যাটাগরি যোগ করুন"
 
-#: front/view/wgb-search-panel.php:84
+#: admin/view/wbg-search-settings.php:227
 msgid "All Authors"
-msgstr ""
+msgstr "সকল লেখক"
 
 #: admin/cls-books-gallery-admin.php:144
 msgid "All Book Categories"
-msgstr ""
+msgstr "সকল বই ক্যাটাগরি"
 
 #: admin/cls-books-gallery-admin.php:102
 msgid "All Books"
-msgstr ""
+msgstr "সকল বইসমূহ"
 
-#: front/view/wgb-search-panel.php:69
+#: admin/view/wbg-search-settings.php:203
 msgid "All Categories"
 msgstr "সকল ক্যাটাগরি"
 
-#: front/view/wgb-search-panel.php:54
+#: admin/view/wbg-search-settings.php:299
 msgid "All Languages"
-msgstr ""
+msgstr "সকল ভাষা"
 
-#: front/view/wgb-search-panel.php:99
+#: admin/view/wbg-search-settings.php:251
 msgid "All Publishers"
-msgstr ""
+msgstr "সকল প্রকাশক"
 
-#: front/view/wgb-search-panel.php:38
+#: admin/view/wbg-search-settings.php:275
 msgid "All Years"
-msgstr ""
+msgstr "সকল সাল"
 
-#: admin/view/wbg-general-settings.php:104
-#: admin/view/wbg-search-settings.php:159
-#: admin/view/wbg-search-settings.php:177
-#: admin/view/wbg-search-settings.php:195
-#: admin/view/wbg-search-settings.php:213
-#: admin/view/wbg-search-settings.php:231
+#: admin/view/wbg-general-settings.php:175
+#: admin/view/wbg-search-settings.php:194
+#: admin/view/wbg-search-settings.php:218
+#: admin/view/wbg-search-settings.php:242
+#: admin/view/wbg-search-settings.php:266
+#: admin/view/wbg-search-settings.php:290
 msgid "Ascending"
 msgstr "ছোট থেকে বড়"
 
-#: admin/view/wbg-general-settings.php:91
+#: admin/view/wbg-details-settings.php:80
+#: admin/view/wbg-general-settings.php:162
 msgid "Author"
-msgstr ""
+msgstr "লেখক"
 
-#: admin/view/wbg-general-settings.php:167
+#: admin/view/wbg-general-settings.php:238
 msgid "Author Label Text:"
-msgstr ""
+msgstr "লেখক লেবেলঃ"
 
-#: admin/view/wbg-details-settings.php:72
+#: admin/view/wbg-details-settings.php:77
 msgid "Author Label:"
-msgstr ""
+msgstr "লেখক লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:4
 msgid "Author:"
-msgstr ""
+msgstr "লেখকঃ"
 
 #: admin/cls-books-gallery-admin.php:99
 msgid "Book"
-msgstr ""
+msgstr "বই"
 
 #: admin/cls-books-gallery-admin.php:151
 msgid "Book Categories"
-msgstr ""
+msgstr "বইয়ের বিভাগসমূহ"
 
-#: admin/view/wbg-general-settings.php:73
+#: admin/view/wbg-general-settings.php:144
 msgid "Book Cover Width:"
-msgstr ""
+msgstr "বইয়ের কভারের প্রস্থঃ"
 
 #: admin/cls-books-gallery-admin.php:34 admin/cls-books-gallery-admin.php:35
 msgid "Book Detail Settings"
-msgstr ""
+msgstr "বইয়ের বিশদ বিন্যাস"
 
-#: front/view/wgb-search-panel.php:28
+#: admin/view/wbg-details-settings.php:57
+msgid "Book Details Settings"
+msgstr "বইয়ের বিশদ বিন্যাস"
+
+#: admin/cls-books-gallery-admin.php:167
+msgid "Book Information"
+msgstr "বইয়ের তথ্য"
+
+#: admin/view/wbg-search-settings.php:165
 msgid "Book Name"
 msgstr "বইয়ের নাম"
 
 #: admin/cls-books-gallery-admin.php:98
 msgid "Books"
-msgstr ""
+msgstr "বইসমূহ"
 
 #: admin/cls-books-gallery-admin.php:113
 msgid "books"
-msgstr ""
+msgstr "বইসমূহ"
 
-#: admin/view/wbg-details-settings.php:56
-msgid "Books Details Settings"
-msgstr ""
-
-#: admin/view/wbg-general-settings.php:45
+#: admin/view/wbg-general-settings.php:61
 msgid "Books Gallery Settings"
-msgstr ""
+msgstr "বইয়ের গ্যালারী বিন্যাস"
 
-#: admin/view/wbg-search-settings.php:104
+#: admin/view/wbg-search-settings.php:119
 msgid "Button Border Color:"
 msgstr "বোতামের বর্ডারের রঙঃ"
 
-#: admin/view/wbg-search-settings.php:95
+#: admin/view/wbg-general-settings.php:95
+#: admin/view/wbg-search-settings.php:110
 msgid "Button Color:"
 msgstr "বোতামের রঙঃ"
 
-#: admin/view/wbg-search-settings.php:113
+#: admin/view/wbg-general-settings.php:104
+#: admin/view/wbg-search-settings.php:128
 msgid "Button Font Color:"
 msgstr "বোতামের লেখার রঙঃ"
 
-#: admin/view/wbg-search-settings.php:89
+#: admin/view/wbg-search-settings.php:104
 msgid "Button:"
 msgstr "বোতামঃ"
 
-#: admin/view/wbg-general-settings.php:202
+#: admin/view/wbg-general-settings.php:273
 msgid "Buynow/Download Button Text:"
-msgstr ""
+msgstr "কেনা/ডাউনলোড বোতামের লেখাঃ"
 
-#: admin/view/wbg-general-settings.php:149
+#: admin/view/wbg-general-settings.php:241
+msgid "By:"
+msgstr "লেখকঃ"
+
+#: admin/view/wbg-details-settings.php:97
+msgid "Category"
+msgstr "শ্রেণী"
+
+#: admin/view/wbg-general-settings.php:220
 msgid "Category Label Text:"
-msgstr ""
+msgstr "শ্রেনীর লেবেলের লেখাঃ"
 
-#: admin/view/wbg-details-settings.php:89
+#: admin/view/wbg-details-settings.php:94
 msgid "Category Label:"
-msgstr ""
+msgstr "শ্রেনীর লেবেলঃ"
 
-#: admin/view/wbg-search-settings.php:128
+#: admin/view/wbg-general-settings.php:223
+msgid "Category:"
+msgstr "শ্রেনীঃ"
+
+#: admin/view/wbg-general-settings.php:73 admin/view/wbg-search-settings.php:88
 msgid "Content Settings"
 msgstr "বিষয়বস্তু বিন্যাস"
 
-#: admin/view/wbg-general-settings.php:96
-msgid "Country"
-msgstr ""
+#: admin/view/wbg-general-settings.php:119
+#: admin/view/wbg-search-settings.php:143
+#| msgid "Content Settings"
+msgid "Content Settings :"
+msgstr "বিষয়বস্তু বিন্যাস"
 
-#: admin/view/wbg-details-settings.php:176
+#: admin/view/wbg-details-settings.php:184
+#: admin/view/wbg-general-settings.php:167
+msgid "Country"
+msgstr "দেশ"
+
+#: admin/view/wbg-details-settings.php:181
 msgid "Country Label:"
-msgstr ""
+msgstr "দেশের লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:46
 msgid "Country:"
-msgstr ""
+msgstr "দেশঃ"
 
-#: admin/view/wbg-general-settings.php:92
+#: admin/view/wbg-general-settings.php:163
 msgid "Date"
-msgstr ""
+msgstr "তারিখ"
 
-#: admin/view/wbg-details-settings.php:128
+#: admin/view/wbg-details-settings.php:133
 msgid "Date Format:"
-msgstr ""
+msgstr "তারিখ বিন্যাসঃ"
 
-#: admin/view/wbg-general-settings.php:77
+#: admin/view/wbg-general-settings.php:148
 msgid "Default"
-msgstr ""
+msgstr "প্রাথমিক"
 
-#: admin/view/wbg-general-settings.php:107
-#: admin/view/wbg-search-settings.php:162
-#: admin/view/wbg-search-settings.php:180
-#: admin/view/wbg-search-settings.php:198
-#: admin/view/wbg-search-settings.php:216
-#: admin/view/wbg-search-settings.php:234
+#: admin/view/wbg-search-settings.php:200
+#: admin/view/wbg-search-settings.php:224
+#: admin/view/wbg-search-settings.php:248
+#: admin/view/wbg-search-settings.php:272
+#: admin/view/wbg-search-settings.php:296
+msgid "Default Option :"
+msgstr "ডিফল্ট অপশনঃ"
+
+#: admin/view/wbg-general-settings.php:178
+#: admin/view/wbg-search-settings.php:197
+#: admin/view/wbg-search-settings.php:221
+#: admin/view/wbg-search-settings.php:245
+#: admin/view/wbg-search-settings.php:269
+#: admin/view/wbg-search-settings.php:293
 msgid "Descending"
 msgstr "বড় থেকে ছোট"
 
+#: admin/view/wbg-details-settings.php:252
+msgid "Description"
+msgstr "বর্ণনা"
+
 #: admin/cls-books-gallery-admin.php:114
 msgid "Description For Books"
-msgstr ""
+msgstr "বইয়ের বর্ণনা"
 
-#: admin/view/wbg-details-settings.php:244
+#: admin/view/wbg-details-settings.php:249
 msgid "Description Label:"
-msgstr ""
+msgstr "বর্ণনার লেবেলঃ"
 
-#: admin/view/wbg-general-settings.php:185
+#: admin/view/wbg-general-settings.php:256
 msgid "Description Word Length:"
-msgstr ""
+msgstr "বর্ণনার শব্দের সংখ্যাঃ"
 
-#: admin/view/wbg-general-settings.php:57
+#: admin/view/wbg-general-settings.php:128
 msgid "Desktop:"
-msgstr ""
+msgstr "ডেস্কটপঃ"
 
-#: admin/view/wbg-details-settings.php:206
+#: admin/view/wbg-details-settings.php:214
+msgid "Dimension"
+msgstr "মাত্রা"
+
+#: admin/view/wbg-details-settings.php:211
 msgid "Dimension Label:"
-msgstr ""
+msgstr "মাত্রার লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:62
 msgid "Dimension:"
-msgstr ""
+msgstr "মাত্রাঃ"
 
-#: admin/view/wbg-details-settings.php:66
+#: admin/view/wbg-details-settings.php:71
 msgid "Display Author:"
-msgstr ""
+msgstr "লেখক দেখানঃ"
 
-#: admin/view/wbg-general-settings.php:158
+#: admin/view/wbg-general-settings.php:229
 msgid "Display Author?"
-msgstr ""
+msgstr "লেখকের নাম দেখাবেন?"
 
-#: admin/view/wbg-general-settings.php:193
+#: admin/view/wbg-general-settings.php:264
 msgid "Display Buynow/Download Button?"
-msgstr ""
+msgstr "কেনা/ডাউনলোড বোতাম দেখাবেন?"
 
-#: admin/view/wbg-details-settings.php:81
+#: admin/view/wbg-details-settings.php:86
 msgid "Display Category:"
-msgstr ""
+msgstr "শ্রেনী দেখানঃ"
 
-#: admin/view/wbg-general-settings.php:140
+#: admin/view/wbg-general-settings.php:211
 msgid "Display Category?"
-msgstr ""
+msgstr "বইয়ের শ্রেণী দেখাবেন?"
 
-#: admin/view/wbg-details-settings.php:170
+#: admin/view/wbg-details-settings.php:175
 msgid "Display Country:"
-msgstr ""
+msgstr "দেশ দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:238
+#: admin/view/wbg-details-settings.php:243
 msgid "Display Description:"
-msgstr ""
+msgstr "বর্ণনা দেখানঃ"
 
-#: admin/view/wbg-general-settings.php:176
+#: admin/view/wbg-general-settings.php:247
 msgid "Display Description?"
-msgstr ""
+msgstr "বর্ণনা দেখাবেন?"
 
-#: admin/view/wbg-details-settings.php:200
+#: admin/view/wbg-details-settings.php:205
 msgid "Display Dimension:"
-msgstr ""
+msgstr "মাত্রা দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:230
+#: admin/view/wbg-details-settings.php:235
 msgid "Display Download / BuyNow Button:"
-msgstr ""
+msgstr "কেনা/ডাউনলোড বোতাম দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:215
+#: admin/view/wbg-details-settings.php:220
 msgid "Display File Size:"
-msgstr ""
+msgstr "ফাইল সাইজ দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:140
+#: admin/view/wbg-details-settings.php:145
 msgid "Display ISBN:"
-msgstr ""
+msgstr "আইএসবিএন দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:185
+#: admin/view/wbg-details-settings.php:190
 msgid "Display Language:"
-msgstr ""
+msgstr "ভাষা দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:155
+#: admin/view/wbg-details-settings.php:160
 msgid "Display Pages:"
-msgstr ""
+msgstr "পৃষ্ঠা দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:115
+#: admin/view/wbg-details-settings.php:120
 msgid "Display Publish Date:"
-msgstr ""
+msgstr "প্রকাশের তারিখ দেখানঃ"
 
-#: admin/view/wbg-details-settings.php:98
+#: admin/view/wbg-details-settings.php:103
 msgid "Display Publisher:"
-msgstr ""
+msgstr "প্রকাশক দেখানঃ"
 
-#: admin/view/wbg-search-settings.php:133
+#: admin/view/wbg-search-settings.php:148
 msgid "Display Search Panel?"
 msgstr "খোঁজার প্যানেল দেখাবেন?"
 
+#: admin/view/wbg-general-settings.php:89
+msgid "Download Button:"
+msgstr "ডাউনলোড বোতামঃ"
+
+#: admin/view/wbg-general-settings.php:276
+msgid "Download/Buynow"
+msgstr "ডাউনলোড/কিনুন"
+
 #: admin/cls-books-gallery-admin.php:106
 msgid "Edit Book"
-msgstr ""
+msgstr "বই সম্পাদন"
 
 #: admin/cls-books-gallery-admin.php:147
 msgid "Edit Book Category"
-msgstr ""
+msgstr "বইয়ের শ্রেনী সম্পাদনা"
 
-#: admin/view/wbg-general-settings.php:113
+#: admin/view/wbg-general-settings.php:184
 msgid "Enable Book Details Page?"
-msgstr ""
+msgstr "বিশদ পৃষ্ঠা দেখাবেন?"
 
 #: admin/view/wbg-book-information.php:70
 msgid "External Url:"
-msgstr ""
+msgstr "বইয়ের লিঙ্কঃ"
 
-#: admin/view/wbg-details-settings.php:221
+#: admin/view/wbg-details-settings.php:229
+msgid "File Size"
+msgstr "ফাইল সাইজ"
+
+#: admin/view/wbg-details-settings.php:226
 msgid "File Size Label:"
-msgstr ""
+msgstr "ফাইল সাইজ লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:79
 msgid "File Size:"
-msgstr ""
+msgstr "ফাইল সাইজঃ"
 
-#: admin/view/wbg-details-settings.php:132
-#: admin/view/wbg-general-settings.php:80
+#: admin/view/wbg-details-settings.php:137
+#: admin/view/wbg-general-settings.php:151
 msgid "Full"
-msgstr ""
+msgstr "পুরো"
 
-#: admin/view/wbg-general-settings.php:54
+#: admin/view/wbg-general-settings.php:125
 msgid "Gallary Columns:"
-msgstr ""
+msgstr "গ্যালারী কলামঃ"
 
 #: admin/cls-books-gallery-admin.php:25 admin/cls-books-gallery-admin.php:26
 msgid "Gallery Settings"
-msgstr ""
+msgstr "গ্যালারী বিন্যাস"
 
 #: admin/cls-books-gallery-admin.php:52 admin/cls-books-gallery-admin.php:53
 msgid "Help & Usage"
-msgstr ""
+msgstr "সাহায্য এবং ব্যবহার"
 
-#: front/view/wgb-search-panel.php:114
+#: admin/view/wbg-book-information.php:94
+msgid "Inactive"
+msgstr "অচল"
+
+#: admin/view/wbg-details-settings.php:154
+#: admin/view/wbg-search-settings.php:179
 msgid "ISBN"
-msgstr ""
+msgstr "আইএসবিএন"
 
-#: admin/view/wbg-details-settings.php:146
+#: admin/view/wbg-details-settings.php:151
 msgid "ISBN Label:"
-msgstr ""
+msgstr "আইএসবিএন লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:30
 msgid "ISBN:"
-msgstr ""
+msgstr "আইএসবিএনঃ"
 
-#: admin/view/wbg-general-settings.php:95
+#: admin/view/wbg-details-settings.php:199
+#: admin/view/wbg-general-settings.php:166
 msgid "Language"
-msgstr ""
+msgstr "ভাষা"
 
-#: admin/view/wbg-details-settings.php:191
+#: admin/view/wbg-details-settings.php:196
 msgid "Language Label:"
-msgstr ""
+msgstr "ভাষার লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:54
 msgid "Language:"
-msgstr ""
+msgstr "ভাষাঃ"
 
-#: admin/view/wbg-general-settings.php:64
+#: admin/view/wbg-general-settings.php:135
 msgid "Mobile:"
-msgstr ""
+msgstr "মোবাইলঃ"
 
-#: admin/view/wbg-general-settings.php:90
+#: admin/view/wbg-general-settings.php:161
 msgid "Name"
-msgstr ""
+msgstr "নাম"
 
 #: admin/cls-books-gallery-admin.php:150
 msgid "New Book Category Name"
-msgstr ""
+msgstr "নতুন বইয়ের শ্রেনীর নাম"
 
-#: front/view/wbg-front-view.php:297
+#: front/view/wbg-front-view.php:312
 msgid "No books found."
-msgstr ""
+msgstr "কোন বই পাওয়া যায়নি।"
 
 #: admin/cls-books-gallery-admin.php:109
 msgid "Not Found"
-msgstr ""
+msgstr "পাওয়া যায়নি"
 
 #: admin/cls-books-gallery-admin.php:110
 msgid "Not found in Trash"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:135
+#: admin/view/wbg-details-settings.php:140
 msgid "Only Year"
-msgstr ""
+msgstr "শুধু সাল"
 
-#: admin/view/wbg-general-settings.php:123
+#: admin/view/wbg-general-settings.php:194
 msgid "Open Book Details in New Tab?"
-msgstr ""
+msgstr "বিশদ পৃষ্ঠা নতুন ট্যাবে খুলবেন?"
 
-#: admin/view/wbg-general-settings.php:100
-#: admin/view/wbg-search-settings.php:155
-#: admin/view/wbg-search-settings.php:173
-#: admin/view/wbg-search-settings.php:191
-#: admin/view/wbg-search-settings.php:209
-#: admin/view/wbg-search-settings.php:227
+#: admin/view/wbg-search-settings.php:190
+#: admin/view/wbg-search-settings.php:214
+#: admin/view/wbg-search-settings.php:238
+#: admin/view/wbg-search-settings.php:262
+#: admin/view/wbg-search-settings.php:286
+msgid "Order By :"
+msgstr "ক্রমানুসারঃ"
+
+#: admin/view/wbg-general-settings.php:171
 msgid "Order By:"
 msgstr "ক্রমানুসারঃ"
 
-#: admin/view/wbg-details-settings.php:161
+#: admin/view/wbg-details-settings.php:169
+msgid "Pages"
+msgstr "পৃষ্ঠাসমুহ"
+
+#: admin/view/wbg-details-settings.php:166
 msgid "Pages Label:"
-msgstr ""
+msgstr "পৃষ্ঠাসমুহের লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:38
 msgid "Pages:"
-msgstr ""
+msgstr "পৃষ্ঠাসমুহঃ"
 
 #: admin/cls-books-gallery-admin.php:101
 msgid "Parent Book"
@@ -429,121 +500,149 @@ msgstr ""
 msgid "Parent Book Category:"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:121
-msgid "Publish Date Label:"
-msgstr ""
+#: admin/view/wbg-search-settings.php:162
+#: admin/view/wbg-search-settings.php:176
+msgid "Placeholder Text :"
+msgstr "স্থানধারকঃ"
 
-#: admin/view/wbg-general-settings.php:94
+#: admin/view/wbg-details-settings.php:126
+msgid "Publish Date Label:"
+msgstr "প্রকাশিত তারিখের লেবেলঃ"
+
+#: admin/view/wbg-details-settings.php:129
+msgid "Published"
+msgstr "প্রকাশিত"
+
+#: admin/view/wbg-general-settings.php:165
 msgid "Published On"
-msgstr ""
+msgstr "প্রকাশিত হয়েছে"
 
 #: admin/view/wbg-book-information.php:21
 msgid "Published On:"
-msgstr ""
+msgstr "প্রকাশিত হয়েছেঃ"
 
-#: admin/view/wbg-general-settings.php:93
+#: admin/view/wbg-details-settings.php:114
+#: admin/view/wbg-general-settings.php:164
 msgid "Publisher"
-msgstr ""
+msgstr "প্রকাশক"
 
-#: admin/view/wbg-details-settings.php:106
+#: admin/view/wbg-details-settings.php:111
 msgid "Publisher Label:"
-msgstr ""
+msgstr "প্রকাশকের লেবেলঃ"
 
 #: admin/view/wbg-book-information.php:12
 msgid "Publisher:"
-msgstr ""
+msgstr "প্রকাশকঃ"
+
+#: admin/view/wbg-details-settings.php:258
+#: admin/view/wbg-general-settings.php:290
+#: admin/view/wbg-search-settings.php:313
+msgid "Save Settings"
+msgstr "সেটিংস সেভ করুন"
+
+#: admin/view/wbg-general-settings.php:112
+msgid "Save Styles"
+msgstr "ডিজাইন সেভ করুন"
 
 #: admin/cls-books-gallery-admin.php:108
 msgid "Search Book"
-msgstr ""
+msgstr "বই খুঁজুন"
 
 #: admin/cls-books-gallery-admin.php:143
 msgid "Search Book Categories"
-msgstr ""
+msgstr "বইয়ের শ্রেনী খুঁজুন"
 
-#: admin/view/wbg-search-settings.php:247
+#: admin/view/wbg-search-settings.php:307
+msgid "Search Books"
+msgstr "বইসমূহ খুঁজুন"
+
+#: admin/view/wbg-search-settings.php:304
 msgid "Search Button Text:"
 msgstr "খোঁজার বোতামের লেখাঃ"
 
-#: admin/view/wbg-search-settings.php:167
+#: admin/view/wbg-search-settings.php:208
 msgid "Search By Author?"
 msgstr "লেখকের নাম দিয়ে খুঁজুন?"
 
-#: admin/view/wbg-search-settings.php:141
+#: admin/view/wbg-search-settings.php:156
 msgid "Search By Book Name?"
 msgstr "বইয়ের নাম দিয়ে খুঁজুন?"
 
-#: admin/view/wbg-search-settings.php:149
+#: admin/view/wbg-search-settings.php:184
 msgid "Search By Category?"
 msgstr "বিভাগ দ্বারা খুঁজুন?"
 
-#: admin/view/wbg-search-settings.php:239
+#: admin/view/wbg-search-settings.php:170
 msgid "Search By ISBN?"
 msgstr "আইএসবিএন দিয়ে খুঁজুন?"
 
-#: admin/view/wbg-search-settings.php:221
+#: admin/view/wbg-search-settings.php:280
 msgid "Search By Language?"
 msgstr "ভাষা দিয়ে খুঁজুন?"
 
-#: admin/view/wbg-search-settings.php:185
+#: admin/view/wbg-search-settings.php:232
 msgid "Search By Publisher?"
 msgstr "প্রকাশক দিয়ে খুঁজুন?"
 
-#: admin/view/wbg-search-settings.php:203
+#: admin/view/wbg-search-settings.php:256
 msgid "Search By Year?"
 msgstr "সাল দিয়ে খুঁজুন?"
 
 #: admin/cls-books-gallery-admin.php:43 admin/cls-books-gallery-admin.php:44
-#: admin/view/wbg-search-settings.php:61
+#: admin/view/wbg-search-settings.php:76
 msgid "Search Panel Settings"
 msgstr "খোঁজার প্যানেলের বিন্যাস"
 
-#: admin/view/wbg-general-settings.php:211
+#: admin/view/wbg-general-settings.php:282
 msgid "Shortcode:"
-msgstr ""
+msgstr "শর্টকোডঃ"
 
-#: admin/view/wbg-general-settings.php:85
+#: admin/view/wbg-general-settings.php:156
 msgid "Sorting By:"
-msgstr ""
+msgstr "বিন্যাস করনঃ"
 
 #: admin/view/wbg-book-information.php:87
 msgid "Status:"
-msgstr ""
+msgstr "অবস্থাঃ"
 
-#: admin/view/wbg-search-settings.php:84
+#: admin/view/wbg-general-settings.php:74 admin/view/wbg-search-settings.php:89
 msgid "Styles Settings"
 msgstr "ডিজাইন বিন্যাস"
 
-#: admin/view/wbg-general-settings.php:132
+#: admin/view/wbg-general-settings.php:84 admin/view/wbg-search-settings.php:99
+#| msgid "Styles Settings"
+msgid "Styles Settings :"
+msgstr "ডিজাইন বিন্যাস"
+
+#: admin/view/wbg-general-settings.php:203
 msgid "Title Word Length:"
-msgstr ""
+msgstr "নামের শব্দের দৈর্ঘ্যঃ"
+
+#: front/view/wbg-front-view.php:211
+#, php-format
+msgid "Total <strong>%d</strong> Books Found!"
+msgstr "মোট <strong>%d</strong> টি বই পাওয়া গেছে"
 
 #: admin/cls-books-gallery-admin.php:107
 msgid "Update Book"
-msgstr ""
+msgstr "বই আপডেট"
 
 #: admin/cls-books-gallery-admin.php:148
 msgid "Update Book Category"
-msgstr ""
+msgstr "বইয়ের শ্রেণী আডেট"
 
-#: admin/view/wbg-details-settings.php:253
-#: admin/view/wbg-general-settings.php:219
-#: admin/view/wbg-search-settings.php:256
-msgid "Update Settings"
-msgstr "বিন্যাস আপডেট"
-
-#: admin/view/wbg-search-settings.php:121
+#: admin/view/wbg-search-settings.php:136
 msgid "Update Styles"
 msgstr "ডিজাইন আপডেট"
 
 #: admin/cls-books-gallery-admin.php:103
 msgid "View Book"
-msgstr ""
+msgstr "বই দেখুন"
 
 #: admin/cls-books-gallery-admin.php:100
 msgid "WBG Books"
 msgstr ""
 
-#: front/view/wbg-front-view.php:286
+#: front/view/wbg-front-view.php:301
 msgid "« "
 msgstr ""
