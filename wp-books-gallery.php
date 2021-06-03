@@ -4,14 +4,14 @@
  * Plugin Name:	WP Books Gallery
  * Plugin URI:	https://wordpress.org/plugins/wp-books-gallery/
  * Description:	A simple plugin to display Books Gallery in your Page, using Shortcode: [wp_books_gallery]
- * Version:		2.1
+ * Version:		2.2
  * Author:		HM Plugin
  * Author URI:	https://hmplugin.com
  * License:		GPL-2.0+
  * License URI:	http://www.gnu.org/licenses/gpl-2.0.txt
  */
 
-if (!defined('ABSPATH')) exit;
+if ( ! defined('ABSPATH') ) exit;
 
 define( 'WBG_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WBG_ASSETS', plugins_url('/assets/', __FILE__) );
@@ -19,7 +19,7 @@ define( 'WBG_SLUG', plugin_basename( __FILE__ ) );
 define( 'WBG_PRFX', 'wbg_' );
 define( 'WBG_CLS_PRFX', 'cls-books-gallery-' );
 define( 'WBG_TXT_DOMAIN', 'wp-books-gallery' );
-define( 'WBG_VERSION', '2.1' );
+define( 'WBG_VERSION', '2.2' );
 
 require_once WBG_PATH . 'inc/' . WBG_CLS_PRFX . 'master.php';
 $wbg = new WBG_Master();
@@ -59,14 +59,25 @@ function wbg_flush_rewrite_rules_maybe() {
 // include your custom post type on category and tags pages
 function wbg_custom_post_type_cat_filter( $query ) {
     
+    global $pagenow;
+    $type = 'post';
+    if ( isset( $_GET['post_type'] ) ) {
+        $type = $_GET['post_type'];
+    }
     if ( is_category() && ( ! isset( $query->query_vars['suppress_filters'] ) || false == $query->query_vars['suppress_filters'] ) ) {
         $query->set( 'post_type', array( 'post', 'books' ) );
-        
     }
     if ( $query->is_tag() && $query->is_main_query() ) {
+       
         $query->set( 'post_type', array( 'post', 'books' ) );
     }
-    
+    if ( is_admin() && 'books' == $type && $query->is_main_query() && $pagenow == 'edit.php' ) {
+        $query->set( 'post_type', 'books' );
+    }
+    if ( is_admin() && 'post' == $type && $query->is_main_query() && $pagenow == 'edit.php' ) {
+        $query->set( 'post_type', 'post' );
+    }
+
     return $query;
 }
 add_action('pre_get_posts', 'wbg_custom_post_type_cat_filter');
@@ -81,8 +92,9 @@ function themeslug_query_vars( $qvars ) {
     $qvars[] = 'wbg_published_on_s';
     $qvars[] = 'wbg_isbn_s';
     $qvars[] = 'wbg_language_s';
+    $qvars[] = 'book-id';
     return $qvars;
 }
 add_filter( 'query_vars', 'themeslug_query_vars' );
 
-register_deactivation_hook(__FILE__, array($wbg, WBG_PRFX . 'unregister_settings'));
+//register_deactivation_hook(__FILE__, array($wbg, WBG_PRFX . 'unregister_settings'));

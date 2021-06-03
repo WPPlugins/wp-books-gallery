@@ -3,8 +3,8 @@ Contributors: mhmrajib, hmplugin
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
 Requires at least: 4.6
-Tested up to: 5.6
-Stable tag: 2.1
+Tested up to: 5.7.2
+Stable tag: 2.2
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -27,7 +27,6 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Display books in catalog/showcase style
 * Easy to use
 * Lots of customization options
-* Add Unlimited Books
 * Fully Responsive Plugin
 * Search By Various Options
 * Active/Inactive Book
@@ -104,10 +103,6 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 
 <pre> [wp_books_gallery] </pre>
 
-<strong> Showing 20 Books with Pagination </strong>
-
-<pre> [wp_books_gallery display=20 pagination=true] </pre>
-
 <strong> Showing Books from a category </strong>
 
 <pre> [wp_books_gallery category="Noble"] </pre>
@@ -178,15 +173,8 @@ Please go to WGB Books menu, and add your desired books.
 
 = Only 10 books are displayed, although there are much more books. Am I missed some kind of setup? =
 
-Two options you can apply:
-
-1: Increase the default post display settings from
+Increase the default post display settings from
 Settings => Reading -> Blog pages show at most
-
-Or
-
-2: Use the shortcode
-[wp_books_gallery display=20 pagination=true]
 
 = Book details page is not showing anything. =
 
@@ -205,6 +193,17 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 2.2 =
+* Hide search via shortcode (search=false)
+* Show/Hide total books option added
+* Book title color option added
+* Book title hover color option added
+* Book title font-size option added
+* Book description color option added
+* Book description font-size option added
+* Styling updated
+* Bug fixed in filter list in admin panel for books and posts
 
 = 2.1 =
 * Book status field changed dropdown to radio button
