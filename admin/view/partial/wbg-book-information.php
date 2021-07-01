@@ -19,6 +19,9 @@ if ( ! defined('ABSPATH') ) exit;
                 class="regular-text">
         </td>
     </tr>
+
+    <?php do_action( 'wbg_admin_book_meta_after_publisher' ); ?>
+
     <tr class="wbg_published_on">
         <th scope="row">
             <label for="wbg_published_on"><?php esc_html_e('Published On:', WBG_TXT_DOMAIN); ?></label>
@@ -41,7 +44,7 @@ if ( ! defined('ABSPATH') ) exit;
             <label for="wbg_pages"><?php esc_html_e('Pages:', WBG_TXT_DOMAIN); ?></label>
         </th>
         <td>
-            <input type="text" name="wbg_pages" value="<?php echo esc_attr($wbg_pages); ?>" class="medium-text">
+            <input type="number" min="1" max="10000" step="1" name="wbg_pages" value="<?php esc_attr_e( $wbg_pages ); ?>" class="medium-text">
         </td>
     </tr>
     <tr class="wbg_country">
@@ -85,6 +88,9 @@ if ( ! defined('ABSPATH') ) exit;
             <input type="text" name="wbg_filesize" value="<?php echo esc_attr($wbg_filesize); ?>" class="medium-text">
         </td>
     </tr>
+
+    <?php do_action( 'wbg_admin_book_meta_after_filesize' ); ?>
+
     <tr class="wbg_status">
         <th scope="row">
             <label for="wbg_status"><?php esc_html_e('Status:', WBG_TXT_DOMAIN); ?></label>

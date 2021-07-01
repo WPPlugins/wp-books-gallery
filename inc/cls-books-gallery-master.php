@@ -36,9 +36,11 @@ class WBG_Master
 		$this->wbg_loader->add_action('admin_enqueue_scripts', $wbg_admin, WBG_PRFX . 'enqueue_assets');
 		$this->wbg_loader->add_action('init', $wbg_admin, WBG_PRFX . 'custom_post_type', 0);
 		$this->wbg_loader->add_action('init', $wbg_admin, WBG_PRFX . 'taxonomy_for_books', 0);
-		$this->wbg_loader->add_action('add_meta_boxes', $wbg_admin, WBG_PRFX . 'book_details_metaboxes');
-		$this->wbg_loader->add_action('save_post', $wbg_admin, WBG_PRFX . 'save_book_meta', 1, 1);
 		$this->wbg_loader->add_action('admin_menu', $wbg_admin, WBG_PRFX . 'admin_menu', 0);
+		// Change the featured image metabox link text
+		$this->wbg_loader->add_filter('admin_post_thumbnail_html', $wbg_admin, WBG_PRFX . 'change_featured_image_link_text');
+		$this->wbg_loader->add_action('add_meta_boxes', $wbg_admin, WBG_PRFX . 'book_details_metaboxes', 10, 2);
+		$this->wbg_loader->add_action('save_post', $wbg_admin, WBG_PRFX . 'save_book_meta', 1, 1);
 	}
 
 	function wbg_trigger_front_hooks() {

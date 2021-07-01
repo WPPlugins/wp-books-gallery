@@ -4,12 +4,12 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
 Requires at least: 4.6
 Tested up to: 5.7.2
-Stable tag: 2.2
+Stable tag: 2.3
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-A simple plugin to display books in your Page area. Use shortcode: [wp_books_gallery]
+This plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
 
 == Description ==
 
@@ -193,6 +193,12 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 2.3 =
+* Search issue solved in home page
+* Search form reset button added
+* CSS issue fixed
+* Notice error fixed
 
 = 2.2 =
 * Hide search via shortcode (search=false)

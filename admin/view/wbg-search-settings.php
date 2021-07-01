@@ -320,7 +320,7 @@ $wbg_btn_font_color             = isset( $wbgSearchStyles['wbg_btn_font_color'] 
             </div>
         </div>
 
-        <?php $this->wbg_admin_sidebar(); ?>
+        <?php include_once('partial/admin-sidebar.php'); ?> 
 
     </div>
 

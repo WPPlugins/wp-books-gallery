@@ -5,21 +5,23 @@ class WBG_Front {
 	
 	private $wbg_version;
 
-	function __construct( $version ){
+	function __construct( $version ) {
 		$this->wbg_version = $version;
 		$this->wbg_assets_prefix = substr(WBG_PRFX, 0, -1) . '-';
 	}
 	
-	function wbg_front_assets(){
+	function wbg_front_assets() {
 		
 		wp_enqueue_style(	'wbg-front-style',
 							WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'front-style.css',
 							array(),
 							$this->wbg_version,
 							FALSE );
+
 		if ( !wp_script_is( 'jquery' ) ) {
 			wp_enqueue_script('jquery');
 		}
+		
 		wp_enqueue_script(  'wbg-front-script',
 							WBG_ASSETS . 'js/wbg-front-script.js',
 							array('jquery'),
@@ -27,7 +29,7 @@ class WBG_Front {
 							TRUE );
 	}
 
-	function wbg_load_shortcode(){
+	function wbg_load_shortcode() {
 		add_shortcode( 'wp_books_gallery', array( $this, 'wbg_load_shortcode_view' ) );
 	}
 	

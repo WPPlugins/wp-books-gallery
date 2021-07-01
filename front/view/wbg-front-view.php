@@ -99,16 +99,7 @@ $wbgSearch          = isset( $attr['search'] ) ? $attr['search'] : true;
 if ( is_front_page() ) {
  
   $wbgPaged           = ( get_query_var('page') ) ? get_query_var('page') : 1;
-  // Search Items
-  /*
-  $wbg_title_s        =  $_GET['wbg_title_s'];
-  $wbg_category_s     =  $_GET['wbg_category_s'];
-  $wbg_author_s       =  $_GET['wbg_author_s'];
-  $wbg_publisher_s    =  $_GET['wbg_publisher_s'];
-  $wbg_published_on_s =  $_GET['wbg_published_on_s'];
-  $wbg_language_s     =  $_GET['wbg_language_s'];
-  $wbg_isbn_s         =  $_GET['wbg_isbn_s'];
-  */
+ 
 } else {
 
   $wbgPaged           = ( get_query_var('paged') ) ? get_query_var('paged') : 1;
@@ -116,6 +107,7 @@ if ( is_front_page() ) {
 }
 
 // Search Items
+/*
 $wbg_title_s        =  get_query_var('wbg_title_s', '');
 $wbg_category_s     =  get_query_var('wbg_category_s', '');
 $wbg_author_s       =  get_query_var('wbg_author_s', '');
@@ -123,10 +115,18 @@ $wbg_publisher_s    =  get_query_var('wbg_publisher_s', '');
 $wbg_published_on_s =  get_query_var('wbg_published_on_s', '');
 $wbg_language_s     =  get_query_var('wbg_language_s', '');
 $wbg_isbn_s         =  get_query_var('wbg_isbn_s', '');
+*/
+$wbg_title_s        =  isset( $_GET['wbg_title_s'] ) ? sanitize_text_field( $_GET['wbg_title_s'] ) : '';
+$wbg_category_s     =  isset( $_GET['wbg_category_s'] ) ? sanitize_text_field( $_GET['wbg_category_s'] ) : '';
+$wbg_author_s       =  isset( $_GET['wbg_author_s'] ) ? sanitize_text_field( $_GET['wbg_author_s'] ) : '';
+$wbg_publisher_s    =  isset( $_GET['wbg_publisher_s'] ) ? sanitize_text_field( $_GET['wbg_publisher_s'] ) : '';
+$wbg_published_on_s =  isset( $_GET['wbg_published_on_s'] ) ? sanitize_text_field( $_GET['wbg_published_on_s'] ) : '';
+$wbg_language_s     =  isset( $_GET['wbg_language_s'] ) ? sanitize_text_field( $_GET['wbg_language_s'] ) : '';
+$wbg_isbn_s         =  isset( $_GET['wbg_isbn_s'] ) ? sanitize_text_field( $_GET['wbg_isbn_s'] ) : '';
 
 
 // Main Query Arguments
-$wbgBooksArr = array(
+$wbg_front_search_query_array = array(
   'post_type'   => 'books',
   'post_status' => 'publish',
   'order'       => $wbg_books_order,
@@ -139,6 +139,8 @@ $wbgBooksArr = array(
                           ),
                     ),
 );
+
+$wbgBooksArr = apply_filters( 'wbg_front_search_query_array', $wbg_front_search_query_array );
 
 // If display params found in shortcode
 if( $wbgDisplay != '' ) {
@@ -297,7 +299,7 @@ if ( $wbgBooks->have_posts() ) {
                   ?>
               </span>
             <?php } ?>
-            <?php if( '1' == $wbg_display_author ) { ?>
+            <?php if ( $wbg_display_author ) { ?>
               <span>
                   <?php echo esc_html( $wbgAuthorLbl ); ?>
                   <?php
@@ -306,6 +308,9 @@ if ( $wbgBooks->have_posts() ) {
                   ?>
               </span>
             <?php } ?>
+
+            <?php do_action( 'wbg_front_list_load_price' ); ?>
+
             <?php if ( '1' == $wbg_display_buynow ) { ?>
               <?php
                 $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );

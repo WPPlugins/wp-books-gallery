@@ -78,7 +78,7 @@ if ( ! defined('ABSPATH') ) exit;
             </th>
             <td>
                 <input type="checkbox" name="wbg_details_is_external" class="wbg_details_is_external" value="1"
-                    <?php if( '1' === $wbgGeneralSettings['wbg_details_is_external'] ) { echo 'checked'; } ?> >
+                    <?php echo $wbg_details_is_external ? 'checked' : ''; ?> >
             </td>
         </tr>
         <tr class="wbg_title_length">
@@ -102,7 +102,7 @@ if ( ! defined('ABSPATH') ) exit;
             </th>
             <td>
                 <input type="text" name="wbg_cat_label_txt" placeholder="<?php _e('Category:', WBG_TXT_DOMAIN); ?>" class="medium-text"
-                    value="<?php echo esc_attr($wbgGeneralSettings['wbg_cat_label_txt']); ?>">
+                    value="<?php esc_attr_e( $wbg_cat_label_txt ); ?>">
             </td>
         </tr>
         <tr class="wbg_display_author">
@@ -118,7 +118,7 @@ if ( ! defined('ABSPATH') ) exit;
             </th>
             <td>
                 <input type="text" name="wbg_author_label_txt" placeholder="<?php _e('By:', WBG_TXT_DOMAIN); ?>" class="medium-text"
-                    value="<?php echo esc_attr($wbgGeneralSettings['wbg_author_label_txt']); ?>">
+                    value="<?php esc_attr_e( $wbg_author_label_txt ); ?>">
             </td>
         </tr>
         <tr class="wbg_display_description">
@@ -161,6 +161,9 @@ if ( ! defined('ABSPATH') ) exit;
                     <?php echo $wbg_display_total_books ? 'checked' : ''; ?> >
             </td>
         </tr>
+
+        <?php do_action( 'wbg_admin_general_settings_after_display_total_books' ); ?>
+
         <tr class="wbg_shortcode">
             <th scope="row">
                     <label for="wbg_shortcode"><?php esc_html_e('Shortcode:', WBG_TXT_DOMAIN); ?></label>

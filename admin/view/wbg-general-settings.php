@@ -1,8 +1,11 @@
 <?php
 $wbgShowGeneralMessage = false;
 if( isset( $_POST['updateGeneralSettings'] ) ) {
+
+    $wbg_gallary_settings_posts = $_POST;
     
-    $wbgGeneralSettingsInfo = array(
+    $wbg_gallary_settings_params = array(
+
         'wbg_gallary_column'        => ( isset( $_POST['wbg_gallary_column'] ) && filter_var( $_POST['wbg_gallary_column'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_gallary_column'] : 3,
         'wbg_gallary_column_mobile' => ( isset( $_POST['wbg_gallary_column_mobile'] ) && filter_var( $_POST['wbg_gallary_column_mobile'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_gallary_column_mobile'] : 1,
         'wbg_gallary_sorting'       => ( isset( $_POST['wbg_gallary_sorting'] ) && filter_var( $_POST['wbg_gallary_sorting'], FILTER_SANITIZE_STRING ) ) ? $_POST['wbg_gallary_sorting'] : 'title',
@@ -21,6 +24,8 @@ if( isset( $_POST['updateGeneralSettings'] ) ) {
         'wbg_book_cover_width'      => isset( $_POST['wbg_book_cover_width'] ) && filter_var( $_POST['wbg_book_cover_width'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_book_cover_width'] : 'default',
         'wbg_display_total_books'   => ( isset( $_POST['wbg_display_total_books'] ) && filter_var( $_POST['wbg_display_total_books'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_total_books'] : '',
     );
+
+    $wbgGeneralSettingsInfo = apply_filters( 'wbg_gallary_settings', $wbg_gallary_settings_params, $wbg_gallary_settings_posts );
     
     $wbgShowGeneralMessage = update_option( 'wbg_general_settings', serialize( $wbgGeneralSettingsInfo ) );
 }
@@ -28,6 +33,7 @@ if( isset( $_POST['updateGeneralSettings'] ) ) {
 if( isset( $_POST['updateGeneralStyles'] ) ) {
     
     $wbgGeneralStylesInfo = array(
+        
         'wbg_download_btn_color'        => isset( $_POST['wbg_download_btn_color'] ) ? sanitize_text_field( $_POST['wbg_download_btn_color'] ) : '#0274be',
         'wbg_download_btn_font_color'   => isset( $_POST['wbg_download_btn_font_color'] ) ? sanitize_text_field( $_POST['wbg_download_btn_font_color'] ) : '#FFFFFF',
         'wbg_title_color'               => isset( $_POST['wbg_title_color'] ) ? sanitize_text_field( $_POST['wbg_title_color'] ) : '#242424',
@@ -55,6 +61,9 @@ $wbg_display_buynow         = isset( $wbgGeneralSettings['wbg_display_buynow'] )
 $wbg_buynow_btn_txt         = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] ) ? $wbgGeneralSettings['wbg_buynow_btn_txt'] : '';
 $wbg_books_order            = isset( $wbgGeneralSettings['wbg_books_order'] ) ? $wbgGeneralSettings['wbg_books_order'] : 'ASC';
 $wbg_display_total_books    = isset( $wbgGeneralSettings['wbg_display_total_books'] ) ? $wbgGeneralSettings['wbg_display_total_books'] : '';
+$wbg_details_is_external    = isset( $wbgGeneralSettings['wbg_details_is_external'] ) ? $wbgGeneralSettings['wbg_details_is_external'] : 1;
+$wbg_cat_label_txt          = isset( $wbgGeneralSettings['wbg_cat_label_txt'] ) ? $wbgGeneralSettings['wbg_cat_label_txt'] : '';
+$wbg_author_label_txt       = isset( $wbgGeneralSettings['wbg_author_label_txt'] ) ? $wbgGeneralSettings['wbg_author_label_txt'] : '';
 
 // Styling
 $wbgGeneralStyling          = stripslashes_deep( unserialize( get_option('wbg_general_styles') ) );
@@ -191,7 +200,7 @@ $wbg_description_font_size  = isset( $wbgGeneralStyling['wbg_description_font_si
             </div>
         </div>
 
-        <?php $this->wbg_admin_sidebar(); ?>
+        <?php include_once('partial/admin-sidebar.php'); ?> 
 
     </div>
 

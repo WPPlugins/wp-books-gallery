@@ -48,8 +48,16 @@ $wbg_dimension_label        = isset( $wbgDetailSettings['wbg_dimension_label'] )
 $wbg_display_filesize       = isset( $wbgDetailSettings['wbg_display_filesize'] ) ? $wbgDetailSettings['wbg_display_filesize'] : '';
 $wbg_filesize_label         = isset( $wbgDetailSettings['wbg_filesize_label'] ) ? $wbgDetailSettings['wbg_filesize_label'] : 'File Size';
 $wbg_display_download_button    = isset( $wbgDetailSettings['wbg_display_download_button'] ) ? $wbgDetailSettings['wbg_display_download_button'] : '';
-$wbg_display_description        = isset( $wbgDetailSettings['wbg_display_description'] ) ? $wbgDetailSettings['wbg_display_description'] : '';
-$wbg_description_label          = isset( $wbgDetailSettings['wbg_description_label'] ) ? $wbgDetailSettings['wbg_description_label'] : 'Description';
+$wbg_display_description    = isset( $wbgDetailSettings['wbg_display_description'] ) ? $wbgDetailSettings['wbg_display_description'] : '';
+$wbg_description_label      = isset( $wbgDetailSettings['wbg_description_label'] ) ? $wbgDetailSettings['wbg_description_label'] : 'Description';
+$wbg_author_info            = isset( $wbgDetailSettings['wbg_author_info'] ) ? $wbgDetailSettings['wbg_author_info'] : 1;
+$wbg_author_label           = isset( $wbgDetailSettings['wbg_author_label'] ) ? $wbgDetailSettings['wbg_author_label'] : '';
+$wbg_display_category       = isset( $wbgDetailSettings['wbg_display_category'] ) ? $wbgDetailSettings['wbg_display_category'] : 1;
+$wbg_category_label         = isset( $wbgDetailSettings['wbg_category_label'] ) ? $wbgDetailSettings['wbg_category_label'] : '';
+$wbg_display_publisher      = isset( $wbgDetailSettings['wbg_display_publisher'] ) ? $wbgDetailSettings['wbg_display_publisher'] : 1;
+$wbg_publisher_label        = isset( $wbgDetailSettings['wbg_publisher_label'] ) ? $wbgDetailSettings['wbg_publisher_label'] : '';
+$wbg_display_publish_date   = isset( $wbgDetailSettings['wbg_display_publish_date'] ) ? $wbgDetailSettings['wbg_display_publish_date'] : 1;
+$wbg_publish_date_label     = isset( $wbgDetailSettings['wbg_publish_date_label'] ) ? $wbgDetailSettings['wbg_publish_date_label'] : '';
 ?>
 <div id="wph-wrap-all" class="wrap wbg-settings-page">
     
@@ -71,14 +79,14 @@ $wbg_description_label          = isset( $wbgDetailSettings['wbg_description_lab
                     <label for="wbg_author_info"><?php esc_html_e('Display Author:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
-                    <input type="checkbox" name="wbg_author_info" class="wbg_author_info" value="1" <?php if ($wbgDetailSettings['wbg_author_info'] == "1") { echo 'checked'; } ?>>
+                    <input type="checkbox" name="wbg_author_info" class="wbg_author_info" value="1" <?php echo $wbg_author_info ? 'checked' : ''; ?>>
                 </td>
                 <th scope="row" style="text-align: right;">
                     <label for="wbg_author_label"><?php esc_html_e('Author Label:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
                     <input type="text" name="wbg_author_label" class="medium-text" placeholder="<?php _e('Author', WBG_TXT_DOMAIN); ?>"
-                        value="<?php echo esc_attr($wbgDetailSettings['wbg_author_label']); ?>">
+                        value="<?php esc_attr_e( $wbg_author_label ); ?>">
                 </td>
             </tr>
             <tr class="wbg_display_category">
@@ -86,16 +94,14 @@ $wbg_description_label          = isset( $wbgDetailSettings['wbg_description_lab
                     <label for="wbg_display_category"><?php esc_html_e('Display Category:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
-                    <input type="checkbox" name="wbg_display_category" class="wbg_display_category" value="1" <?php if ($wbgDetailSettings['wbg_display_category'] == "1") {
-                                                                                                                    echo 'checked';
-                                                                                                                } ?>>
+                    <input type="checkbox" name="wbg_display_category" class="wbg_display_category" value="1" <?php echo $wbg_display_category ? 'checked' : ''; ?>>
                 </td>
                 <th scope="row" style="text-align: right;">
                     <label for="wbg_category_label"><?php esc_html_e('Category Label:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
                     <input type="text" name="wbg_category_label" class="medium-text" placeholder="<?php _e('Category', WBG_TXT_DOMAIN); ?>"
-                        value="<?php echo esc_attr($wbgDetailSettings['wbg_category_label']); ?>">
+                        value="<?php esc_attr_e( $wbg_category_label ); ?>">
                 </td>
             </tr>
             <tr class="wbg_display_publisher">
@@ -103,16 +109,14 @@ $wbg_description_label          = isset( $wbgDetailSettings['wbg_description_lab
                     <label for="wbg_display_publisher"><?php esc_html_e('Display Publisher:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
-                    <input type="checkbox" name="wbg_display_publisher" class="wbg_display_publisher" value="1" <?php if ($wbgDetailSettings['wbg_display_publisher'] == "1") {
-                                                                                                                    echo 'checked';
-                                                                                                                } ?>>
+                    <input type="checkbox" name="wbg_display_publisher" class="wbg_display_publisher" value="1" <?php echo $wbg_display_publisher ? 'checked' : ''; ?>>
                 </td>
                 <th scope="row" style="text-align: right;">
                     <label for="wbg_publisher_label"><?php esc_html_e('Publisher Label:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
                     <input type="text" name="wbg_publisher_label" class="medium-text" placeholder="<?php _e('Publisher', WBG_TXT_DOMAIN); ?>"
-                        value="<?php echo esc_attr($wbgDetailSettings['wbg_publisher_label']); ?>">
+                        value="<?php esc_attr_e( $wbg_publisher_label ); ?>">
                 </td>
             </tr>
             <tr class="wbg_display_publish_date">
@@ -120,14 +124,14 @@ $wbg_description_label          = isset( $wbgDetailSettings['wbg_description_lab
                     <label for="wbg_display_publish_date"><?php esc_html_e('Display Publish Date:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
-                    <input type="checkbox" name="wbg_display_publish_date" class="wbg_display_publish_date" value="1" <?php if ($wbgDetailSettings['wbg_display_publish_date'] == "1") { echo 'checked'; } ?>>
+                    <input type="checkbox" name="wbg_display_publish_date" class="wbg_display_publish_date" value="1" <?php echo $wbg_display_publish_date ? 'checked' : ''; ?>>
                 </td>
                 <th scope="row" style="text-align: right;">
                     <label for="wbg_publish_date_label"><?php esc_html_e('Publish Date Label:', WBG_TXT_DOMAIN); ?></label>
                 </th>
                 <td>
                     <input type="text" name="wbg_publish_date_label" class="medium-text" placeholder="<?php _e('Published', WBG_TXT_DOMAIN); ?>"
-                        value="<?php echo esc_attr($wbgDetailSettings['wbg_publish_date_label']); ?>">
+                        value="<?php esc_attr_e( $wbg_publish_date_label ); ?>">
                 </td>
                 <th scope="row" style="text-align: right;">
                     <label for="wbg_publish_date_format"><?php esc_html_e('Date Format:', WBG_TXT_DOMAIN); ?></label>

@@ -190,6 +190,9 @@ $wbg_description_label      = isset( $wbgDetailSettings['wbg_description_label']
                     ?>
                 </span>
             <?php } ?>
+            
+            <?php do_action( 'wbg_front_single_load_custom_fields_data' ); ?>
+
             <?php
             $wbgPostTags = get_the_tags();
             $wbgTagsSeparator = ' | ';
@@ -218,7 +221,6 @@ $wbg_description_label      = isset( $wbgDetailSettings['wbg_description_label']
                 } 
             }
             ?>
-            
         </div>
         
         <div class="wbg-details-description">

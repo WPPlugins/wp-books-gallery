@@ -18,7 +18,7 @@ if ( '' !== $wbg_category_s ) {
   $wbg_authors  = $wpdb->get_results( "SELECT DISTINCT meta_value FROM $wpdb->postmeta pm, $wpdb->posts p WHERE meta_key = 'wbg_author' and p.post_type = 'books' ORDER BY meta_value {$wbg_display_author_order}", ARRAY_A );
 }
 ?>
-<form method="GET" action="<?php echo get_permalink($post->ID); ?>" id="wbg-search-form">
+<form method="GET" action="<?php echo get_permalink( $post->ID ); ?>" id="wbg-search-form">
   <?php //if(function_exists('wp_nonce_field')) { wp_nonce_field('wbg_nonce_field'); } ?>
   <div class="wrap wbg-search-container">
     <?php
@@ -117,13 +117,19 @@ if ( '' !== $wbg_category_s ) {
     if ( $wbg_display_search_isbn ) {
       ?>
       <div class="wbg-search-item">
-          <input type="text" name="wbg_isbn_s" placeholder="<?php esc_attr_e( $wbg_display_search_isbn_placeholder ); ?>" value="<?php echo esc_attr( $wbg_isbn_s ); ?>">
+        <input type="text" name="wbg_isbn_s" placeholder="<?php esc_attr_e( $wbg_display_search_isbn_placeholder ); ?>" value="<?php echo esc_attr( $wbg_isbn_s ); ?>">
       </div>
       <?php
     }
     ?>
+
+    <?php do_action( 'wbg_front_search_load_items' ); ?>
+
     <div class="wbg-search-item">
-        <input type="submit" class="button submit-btn" value="<?php echo esc_attr( $wbg_search_btn_txt ); ?>">
+      <input type="submit" class="button submit-btn" value="<?php echo esc_attr( $wbg_search_btn_txt ); ?>">
+    </div>
+    <div class="wbg-search-item">
+      <a href="<?php echo get_permalink( $post->ID ); ?>" id="wbg-search-refresh" class="dashicons dashicons-controls-repeat"></a>
     </div>
 
   </div>

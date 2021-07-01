@@ -22,7 +22,8 @@ class WBG_Admin {
 			esc_html__('Gallery Settings', WBG_TXT_DOMAIN),
 			'manage_options',
 			'wbg-general-settings',
-			array($this, WBG_PRFX . 'general_settings')
+			array($this, WBG_PRFX . 'general_settings'),
+			1
 		);
 
 		add_submenu_page(
@@ -31,7 +32,8 @@ class WBG_Admin {
 			esc_html__('Book Detail Settings', WBG_TXT_DOMAIN),
 			'manage_options',
 			'wbg-details-settings',
-			array($this, WBG_PRFX . 'details_settings')
+			array($this, WBG_PRFX . 'details_settings'),
+			2
 		);
 
 		add_submenu_page(
@@ -40,7 +42,8 @@ class WBG_Admin {
 			esc_html__('Search Panel Settings', WBG_TXT_DOMAIN),
 			'manage_options',
 			'wbg-search-panel-settings',
-			array($this, WBG_PRFX . 'search_panel_settings')
+			array($this, WBG_PRFX . 'search_panel_settings'),
+			3
 		);
 
 		add_submenu_page(
@@ -49,7 +52,8 @@ class WBG_Admin {
 			__('Help & Usage', WBG_TXT_DOMAIN),
 			'manage_options',
 			'wbg-get-help',
-			array( $this, WBG_PRFX . 'get_help' )
+			array( $this, WBG_PRFX . 'get_help' ),
+			5
 		);
 	}
 
@@ -186,9 +190,8 @@ class WBG_Admin {
 		$wbg_dimension 		= get_post_meta( $post->ID, 'wbg_dimension', true );
 		$wbg_filesize 		= get_post_meta( $post->ID, 'wbg_filesize', true );
 		$wbg_status 		= get_post_meta( $post->ID, 'wbg_status', true );
-
-		require_once WBG_PATH . 'admin/view/partial/' . $this->wbg_assets_prefix . 'book-information.php';
 	
+		require_once WBG_PATH . 'admin/view/partial/' . $this->wbg_assets_prefix . 'book-information.php';
 	}
 
 	/**
@@ -206,17 +209,25 @@ class WBG_Admin {
 			return $post_id;
 		}
 
-		$wbg_books_meta['wbg_author'] 			= (!empty($_POST['wbg_author']) && (sanitize_text_field($_POST['wbg_author']) != '')) ? sanitize_text_field($_POST['wbg_author']) : '';
-		$wbg_books_meta['wbg_download_link'] 	= (!empty($_POST['wbg_download_link']) && (sanitize_text_field($_POST['wbg_download_link']) != '')) ? sanitize_text_field($_POST['wbg_download_link']) : '';
-		$wbg_books_meta['wbg_publisher'] 		= (!empty($_POST['wbg_publisher']) && (sanitize_text_field($_POST['wbg_publisher']) != '')) ? sanitize_text_field($_POST['wbg_publisher']) : '';
-		$wbg_books_meta['wbg_published_on'] 	= (!empty($_POST['wbg_published_on']) && (sanitize_text_field($_POST['wbg_published_on']) != '')) ? sanitize_text_field($_POST['wbg_published_on']) : '';
-		$wbg_books_meta['wbg_isbn'] 			= (!empty($_POST['wbg_isbn']) && (sanitize_text_field($_POST['wbg_isbn']) != '')) ? sanitize_text_field($_POST['wbg_isbn']) : '';
-		$wbg_books_meta['wbg_pages'] 			= (!empty($_POST['wbg_pages']) && (sanitize_text_field($_POST['wbg_pages']) != '')) ? sanitize_text_field($_POST['wbg_pages']) : '';
-		$wbg_books_meta['wbg_country'] 			= (!empty($_POST['wbg_country']) && (sanitize_text_field($_POST['wbg_country']) != '')) ? sanitize_text_field($_POST['wbg_country']) : '';
-		$wbg_books_meta['wbg_language'] 		= (!empty($_POST['wbg_language']) && (sanitize_text_field($_POST['wbg_language']) != '')) ? sanitize_text_field($_POST['wbg_language']) : '';
-		$wbg_books_meta['wbg_dimension'] 		= (!empty($_POST['wbg_dimension']) && (sanitize_text_field($_POST['wbg_dimension']) != '')) ? sanitize_text_field($_POST['wbg_dimension']) : '';
-		$wbg_books_meta['wbg_filesize'] 		= (!empty($_POST['wbg_filesize']) && (sanitize_text_field($_POST['wbg_filesize']) != '')) ? sanitize_text_field($_POST['wbg_filesize']) : '';
-		$wbg_books_meta['wbg_status'] 			= (!empty($_POST['wbg_status']) && (sanitize_text_field($_POST['wbg_status']) != '')) ? sanitize_text_field($_POST['wbg_status']) : '';
+		$wbg_books_meta_posts = $_POST;
+
+		$wbg_books_meta_params = array(
+
+			'wbg_author'		=> isset( $_POST['wbg_author'] ) ? sanitize_text_field($_POST['wbg_author']) : '',
+			'wbg_download_link'	=> isset( $_POST['wbg_download_link'] ) ? sanitize_text_field($_POST['wbg_download_link']) : '',
+			'wbg_publisher'		=> isset( $_POST['wbg_publisher'] ) ? sanitize_text_field($_POST['wbg_publisher']) : '',
+			'wbg_published_on'	=> isset( $_POST['wbg_published_on'] ) ? sanitize_text_field($_POST['wbg_published_on']) : '',
+			'wbg_isbn' 			=> isset( $_POST['wbg_isbn'] ) ? sanitize_text_field($_POST['wbg_isbn']) : '',
+			'wbg_pages'			=> isset( $_POST['wbg_pages'] ) ? sanitize_text_field($_POST['wbg_pages']) : '',
+			'wbg_country' 		=> isset( $_POST['wbg_country'] ) ? sanitize_text_field($_POST['wbg_country']) : '',
+			'wbg_language' 		=> isset( $_POST['wbg_language'] ) ? sanitize_text_field($_POST['wbg_language']) : '',
+			'wbg_dimension'		=> isset( $_POST['wbg_dimension'] ) ? sanitize_text_field($_POST['wbg_dimension']) : '',
+			'wbg_filesize' 		=> isset( $_POST['wbg_filesize'] ) ? sanitize_text_field($_POST['wbg_filesize']) : '',
+			'wbg_status'		=> isset( $_POST['wbg_status'] ) ? sanitize_text_field($_POST['wbg_status']) : '',
+			//'wbg_price'			=> isset( $_POST['wbg_price'] ) ? sanitize_text_field( $_POST['wbg_price'] ) : '',
+		);
+
+		$wbg_books_meta = apply_filters( 'wbg_books_meta', $wbg_books_meta_params, $wbg_books_meta_posts );
 
 		foreach ( $wbg_books_meta as $key => $value ) {
 			if ( 'revision' === $post->post_type ) {
@@ -263,7 +274,7 @@ class WBG_Admin {
 		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'help-usage.php';
 	}
 
-	function wbg_display_notification($type, $msg) { 
+	public static function wbg_display_notification($type, $msg) { 
 		?>
 		<div class="wbg-alert <?php printf('%s', $type); ?>">
 			<span class="wbg-closebtn">&times;</span>
@@ -273,39 +284,13 @@ class WBG_Admin {
 		<?php 
 	}
 
-	function wbg_admin_sidebar() {
-		?>
-		<div class="hmacs-admin-sidebar" style="width: 277px; float: left; margin-top: 5px;">
-			<div class="postbox">
-				<h3 class="hndle"><span>Support / Bug / Customization</span></h3>
-				<div class="inside centered">
-					<p>Please feel free to let us know if you have any bugs to report. Your report / suggestion can make the plugin awesome!</p>
-					<p style="margin-bottom: 1px! important;"><a href="http://hossnimubarak.com/#hossnimubarak-contact" target="_blank" class="button button-primary">Get Support</a></p>
-				</div>
-			</div>
-			<div class="postbox">
-				<h3 class="hndle"><span>Buy us a coffee</span></h3>
-				<div class="inside centered">
-					<p>If you like the plugin, would you like to support the advancement of this plugin?</p>
-					<p style="margin-bottom: 1px! important;"><a href='https://www.paypal.me/mhmrajib' class="button button-primary" target="_blank">Donate</a></p>
-				</div>
-			</div>
+	function wbg_change_featured_image_link_text( $content ) {
 
-			<div class="postbox">
-				<h3 class="hndle"><span>Join HM Plugin on facebook</span></h3>
-				<div class="inside centered">
-					<iframe src="//www.facebook.com/plugins/likebox.php?href=https://www.facebook.com/hmplugin&amp;width&amp;height=258&amp;colorscheme=dark&amp;show_faces=true&amp;header=false&amp;stream=false&amp;show_border=false" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:250px; height:220px;" allowTransparency="true"></iframe>
-				</div>
-			</div>
-
-			<div class="postbox">
-				<h3 class="hndle"><span>Follow HM Plugin on twitter</span></h3>
-				<div class="inside centered">
-					<a href="https://twitter.com/hmplugin" target="_blank" class="button button-secondary">Follow @hmplugin<span class="dashicons dashicons-twitter" style="position: relative; top: 3px; margin-left: 3px; color: #0fb9da;"></span></a>
-				</div>
-			</div>
-		</div> 
-		<?php
+		if ( 'books' === get_post_type() ) {
+			$content = str_replace( 'Set featured image', __( 'Set Book Cover Here', WBG_TXT_DOMAIN ), $content );
+			$content = str_replace( 'Remove featured image', __( 'Remove Book Cover Here', WBG_TXT_DOMAIN ), $content );
+		}
+		return $content;
 	}
 }
 ?>
