@@ -1,4 +1,6 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) exit;
+
 global $wpdb, $post;
 
 // Gallery Settings Content
@@ -60,36 +62,7 @@ $wbg_title_hover_color        = isset( $wbgGeneralStyling['wbg_title_hover_color
 $wbg_title_font_size          = isset( $wbgGeneralStyling['wbg_title_font_size'] ) ? $wbgGeneralStyling['wbg_title_font_size'] : 12;
 $wbg_description_color        = isset( $wbgGeneralStyling['wbg_description_color'] ) ? $wbgGeneralStyling['wbg_description_color'] : '#242424';
 $wbg_description_font_size    = isset( $wbgGeneralStyling['wbg_description_font_size'] ) ? $wbgGeneralStyling['wbg_description_font_size'] : 12;
-?>
 
-<style type="text/css">
-  .wbg-search-container .wbg-search-item .submit-btn {
-    background: <?php echo esc_html( $wbg_btn_color ); ?>;
-    box-shadow: 0 3px 0px 0.5px <?php echo esc_html( $wbg_btn_border_color ); ?>;
-    color: <?php echo esc_html( $wbg_btn_font_color ); ?>;
-  }
-  .wbg-main-wrapper .wbg-item img {
-    width: <?php echo ( 'full' === $wbg_book_cover_width ) ? '100%' : 'auto'; ?> !important;
-    height: <?php echo ( 'full' === $wbg_book_cover_width ) ? 'auto' : '150px'; ?> !important;
-  }
-  .wbg-main-wrapper .wbg-item a.wbg-btn {
-    background: <?php esc_html_e( $wbg_download_btn_color ); ?> !important;
-    color: <?php esc_html_e( $wbg_download_btn_font_color ); ?> !important;
-  }
-  .wbg-main-wrapper .wbg-item a.wgb-item-link {
-    color: <?php esc_html_e( $wbg_title_color ); ?> !important;
-    font-size: <?php esc_html_e( $wbg_title_font_size ); ?>px !important;
-  }
-  .wbg-main-wrapper .wbg-item a.wgb-item-link:hover {
-    color: <?php esc_html_e( $wbg_title_hover_color ); ?> !important;
-  }
-  .wbg-main-wrapper .wbg-item .wbg-description-content {
-    font-size: <?php esc_html_e( $wbg_description_font_size ); ?>px !important;
-    color: <?php esc_html_e( $wbg_description_color ); ?> !important;
-  }
-</style>
-
-<?php
 // Shortcoded Options
 $wbgCategory        = isset( $attr['category'] ) ? $attr['category'] : '';
 $wbgDisplay         = isset( $attr['display'] ) ? $attr['display'] : '';
@@ -107,15 +80,6 @@ if ( is_front_page() ) {
 }
 
 // Search Items
-/*
-$wbg_title_s        =  get_query_var('wbg_title_s', '');
-$wbg_category_s     =  get_query_var('wbg_category_s', '');
-$wbg_author_s       =  get_query_var('wbg_author_s', '');
-$wbg_publisher_s    =  get_query_var('wbg_publisher_s', '');
-$wbg_published_on_s =  get_query_var('wbg_published_on_s', '');
-$wbg_language_s     =  get_query_var('wbg_language_s', '');
-$wbg_isbn_s         =  get_query_var('wbg_isbn_s', '');
-*/
 $wbg_title_s        =  isset( $_GET['wbg_title_s'] ) ? sanitize_text_field( $_GET['wbg_title_s'] ) : '';
 $wbg_category_s     =  isset( $_GET['wbg_category_s'] ) ? sanitize_text_field( $_GET['wbg_category_s'] ) : '';
 $wbg_author_s       =  isset( $_GET['wbg_author_s'] ) ? sanitize_text_field( $_GET['wbg_author_s'] ) : '';
@@ -132,12 +96,12 @@ $wbg_front_search_query_array = array(
   'order'       => $wbg_books_order,
   'orderby'     => $wbg_gallary_sorting,
   'meta_query'  => array(
-                          array(
-                            'key'     => 'wbg_status',
-                            'value'   => 'active',
-                            'compare' => '='
-                          ),
-                    ),
+    array(
+      'key'     => 'wbg_status',
+      'value'   => 'active',
+      'compare' => '='
+    ),
+  ),
 );
 
 $wbgBooksArr = apply_filters( 'wbg_front_search_query_array', $wbg_front_search_query_array );
@@ -173,69 +137,70 @@ if ( '' != $wbg_title_s ) {
   $wbgBooksArr['s'] = $wbg_title_s;
 }
 
-if( '' !== $wbg_category_s ) {
+if ( '' !== $wbg_category_s ) {
   $wbgBooksArr['tax_query'] = array(
-                                      array(
-                                        'taxonomy' => 'book_category',
-                                        'field' => 'name',
-                                        'terms' => $wbg_category_s
-                                      )
-                              );
+    array(
+      'taxonomy' => 'book_category',
+      'field' => 'name',
+      'terms' => $wbg_category_s
+    )
+  );
 }
 
-if( '' != $wbg_author_s ) {
+if ( '' != $wbg_author_s ) {
   $wbgBooksArr['meta_query'] = array(
-                                      array(
-                                        'key'     => 'wbg_author',
-                                        'value'   => $wbg_author_s,
-                                        'compare' => '='
-                                      )
-                                  );
+    array(
+      'key'     => 'wbg_author',
+      'value'   => $wbg_author_s,
+      'compare' => '='
+    )
+  );
 }
 
-if( '' != $wbg_publisher_s ) {
+if ( '' != $wbg_publisher_s ) {
   $wbgBooksArr['meta_query'] = array(
-                                      array(
-                                        'key'     => 'wbg_publisher',
-                                        'value'   => $wbg_publisher_s,
-                                        'compare' => '='
-                                      )
-                                  );
+    array(
+      'key'     => 'wbg_publisher',
+      'value'   => $wbg_publisher_s,
+      'compare' => '='
+    )
+  );
 }
 
-if( '' != $wbg_isbn_s ) {
+if ( '' != $wbg_isbn_s ) {
   $wbgBooksArr['meta_query'] = array(
-                                      array(
-                                        'key'     => 'wbg_isbn',
-                                        'value'   => $wbg_isbn_s,
-                                        'compare' => '='
-                                      )
-                                  );
+    array(
+      'key'     => 'wbg_isbn',
+      'value'   => $wbg_isbn_s,
+      'compare' => '='
+    )
+  );
 }
 
-if( '' != $wbg_language_s ) {
+if ( '' != $wbg_language_s ) {
   $wbgBooksArr['meta_query'] = array(
-                                      array(
-                                        'key'     => 'wbg_language',
-                                        'value'   => $wbg_language_s,
-                                        'compare' => '='
-                                      )
-                                  );
+    array(
+      'key'     => 'wbg_language',
+      'value'   => $wbg_language_s,
+      'compare' => '='
+    )
+  );
 }
 
-if( '' != $wbg_published_on_s ) {
+if ( '' != $wbg_published_on_s ) {
   $wbgBooksArr['meta_query'] = array(
-                                      array(
-                                        'key'     => 'wbg_published_on',
-                                        'value'   => $wbg_published_on_s,
-                                        'compare' => 'LIKE'
-                                      )
-                                  );
+    array(
+      'key'     => 'wbg_published_on',
+      'value'   => $wbg_published_on_s,
+      'compare' => 'LIKE'
+    )
+  );
 }
 
-/*
-* Search Panel Started
-*/
+// Load Styling
+include WBG_PATH . 'assets/css/wbg-loop.php';
+
+// Search Panel Started
 if ( ( $wbg_display_search_panel ) && ( 'false' !== $wbgSearch ) ) {
   include WBG_PATH . 'front/view/wgb-search-panel.php';
 }
@@ -244,12 +209,10 @@ if ( ( $wbg_display_search_panel ) && ( 'false' !== $wbgSearch ) ) {
 $wbgBooks = new WP_Query( $wbgBooksArr );
 
 if ( $wbgBooks->have_posts() ) { 
-  ?>
-
-  <?php
+ 
   if ( $wbg_display_total_books ) {
     ?>
-    <h2 class="wbg-total-books-title"><?php printf( __( 'Total <strong>%d</strong> Books Found!', WBG_TXT_DOMAIN ), $wbgBooks->found_posts ); ?></h2>
+    <h2 class="wbg-total-books-title"><?php printf( '%s <strong>%d</strong> %s' , __( 'Total', WBG_TXT_DOMAIN ), $wbgBooks->found_posts, __( 'Books Found!', WBG_TXT_DOMAIN ) ); ?></h2>
     <?php
   }
   ?>
@@ -261,32 +224,48 @@ if ( $wbgBooks->have_posts() ) {
           ?>
           <div class="wbg-item">
             <?php
-            if ( '1' === $wbg_display_details_page ) {
-              $wbgDetailsHref = get_the_permalink( $post->ID );
-            } else {
-              $wbgDetailsHref = '#';
-              $wbgDetailsExternal = '';
-            }
-            ?>
-            <a class="wgb-item-link" href="<?php echo esc_url( $wbgDetailsHref ); ?>" <?php printf( '%s', $wbgDetailsExternal ); ?>>
-              <?php
-                if ( has_post_thumbnail() ) {
-                  the_post_thumbnail('full');
-                } else { ?>
-                  <img src="<?php echo esc_attr( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="No Image Available">
-                <?php
-                }
+            // Book cover and title started
+            if ( $wbg_display_details_page ) {
               ?>
-              <?php echo wp_trim_words( get_the_title(), $wbgTitleLength, '...' ); ?>
-            </a>
-            <?php if( '1' == $wbg_display_description ) { ?>
-              <?php if( ! empty( get_the_content() ) ) { ?>
+              <a class="wgb-item-link" href="<?php echo esc_url( get_the_permalink( $post->ID ) ); ?>" <?php esc_attr_e( $wbgDetailsExternal ); ?>>
+                <?php
+                  if ( has_post_thumbnail() ) {
+                    the_post_thumbnail('full');
+                  } else { ?>
+                    <img src="<?php echo esc_attr( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="No Image Available">
+                  <?php
+                  }
+                ?>
+                <?php echo wp_trim_words( get_the_title(), $wbgTitleLength, '...' ); ?>
+              </a>
+              <?php
+            } else {
+              if ( has_post_thumbnail() ) {
+                the_post_thumbnail('full');
+              } else { ?>
+                <img src="<?php esc_attr_e( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>">
+              <?php
+              }
+              ?>
+              <h3 class="wgb-item-link"><?php echo wp_trim_words( get_the_title(), $wbgTitleLength, '...' ); ?></h3>
+              <?php
+            }
+            // Book cover and title ended
+
+
+            if ( '1' == $wbg_display_description ) { 
+
+              if( ! empty( get_the_content() ) ) { 
+                ?>
                 <div class="wbg-description-content">
                   <?php echo wp_trim_words( get_the_content(), $wbg_description_length, '...' ); ?>
                 </div>
-              <?php } ?>
-            <?php } ?>
-            <?php if( '1' == $wbg_display_category ) { ?>
+                <?php 
+              }
+              
+            }
+            
+            if( '1' == $wbg_display_category ) { ?>
               <span>
                   <?php echo esc_html( $wbgCatLbl ); ?>
                   <?php

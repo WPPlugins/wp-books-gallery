@@ -1,4 +1,6 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) exit;
+
 $wbg_book_categories  = get_terms( array( 'taxonomy' => 'book_category', 'hide_empty' => true, 'order' => $wbg_display_category_order ) );
 if ( '' !== $wbg_category_s ) {
   $wbg_authors_by_cat = "SELECT DISTINCT pm.meta_value
@@ -129,7 +131,7 @@ if ( '' !== $wbg_category_s ) {
       <input type="submit" class="button submit-btn" value="<?php echo esc_attr( $wbg_search_btn_txt ); ?>">
     </div>
     <div class="wbg-search-item">
-      <a href="<?php echo get_permalink( $post->ID ); ?>" id="wbg-search-refresh" class="dashicons dashicons-controls-repeat"></a>
+      <a href="<?php echo get_permalink( $post->ID ); ?>" id="wbg-search-refresh"></a>
     </div>
 
   </div>

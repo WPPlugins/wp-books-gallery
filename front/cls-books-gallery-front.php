@@ -1,11 +1,19 @@
 <?php
 if ( ! defined('ABSPATH') ) exit;
 
+include_once WBG_PATH . 'common/wbg-single-settings.php';
+
+/**
+*	Front Master Class
+*/
 class WBG_Front {
+
+	use Wbg_Single_Settings;
 	
 	private $wbg_version;
 
 	function __construct( $version ) {
+
 		$this->wbg_version = $version;
 		$this->wbg_assets_prefix = substr(WBG_PRFX, 0, -1) . '-';
 	}
@@ -30,14 +38,17 @@ class WBG_Front {
 	}
 
 	function wbg_load_shortcode() {
+
 		add_shortcode( 'wp_books_gallery', array( $this, 'wbg_load_shortcode_view' ) );
 	}
 	
 	function wbg_load_shortcode_view( $attr ) {
+
 		$output = '';
 		ob_start();
 		include WBG_PATH . 'front/view/' . $this->wbg_assets_prefix . 'front-view.php';
 		$output .= ob_get_clean();
+		
 		return $output;
 	}
 
@@ -46,6 +57,7 @@ class WBG_Front {
 		global $post;
 		
 		if ( 'books' === $post->post_type  ) {
+
 			return WBG_PATH . 'front/view/wbg-single-book.php';
 		}
 

@@ -2,10 +2,10 @@
 Contributors: mhmrajib, hmplugin
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
-Requires at least: 4.6
+Requires at least: 5.0
 Tested up to: 5.7.2
-Stable tag: 2.3
-Requires PHP: 5.6
+Stable tag: 2.4
+Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,12 +13,16 @@ This plugin will build a beautiful mobile-friendly Book Store/Gallery in a few m
 
 == Description ==
 
-This [WordPress Books Gallery](https://hmplugin.com) plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
+This [WordPress Books Gallery](https://hmplugin.com/wordpress-plugins/wordpress-books-gallery-plugin/) plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
 
 When you click on a book, it will open with a details page, where you will find Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc. 
 Use the shortcode: [wp_books_gallery] to display your books in your web page.
 
 WordPress Books Gallery is a simple, effective and powerful plugin to showcase your desired Books.
+
+<strong> How to use it: </strong>
+
+https://youtu.be/cSZ5cve2Uuw
 
 **🌟 Plugin Features:**
 
@@ -30,9 +34,9 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Fully Responsive Plugin
 * Search By Various Options
 * Active/Inactive Book
-* Number Of Books To Be Shown ( Using Shortcode )
+* Number Of Books To Be Shown ( Using Shortcode & Paid )
 * Display Books By Category  ( Using Shortcode )
-* Pagination ( Using Shortcode )
+* Pagination ( Using Shortcode and Paid )
 * Search By ISBN
 * Search By Language
 * Search By Published Year
@@ -96,6 +100,16 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Display Description and Description Label Text
 * Published Date Format: Full / Year
 * Showing the book’s tags in details page
+
+
+<strong> How to Build an Amazon Affiliate Store: </strong>
+
+https://youtu.be/vtUQnuNAIRA
+
+
+<strong> How to Sell eBook With WooCommerce: </strong>
+
+https://youtu.be/nR_3v1TkaZo
 
 
 ➡️ Usage of Shortcode:⬅️
@@ -193,6 +207,16 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 8. WordPress Books Gallery Details Page View
 
 == Changelog ==
+
+= 2.4 =
+* Sidebar added to single book template
+* Empty link removed if not available from book cover
+* Search icon issue fixed
+* Removed pages word from single page
+* Back button issue fixed
+* Gallary column number added - 1
+* Max Title Word Length set to 50
+* Max Description Word Length set to 100
 
 = 2.3 =
 * Search issue solved in home page

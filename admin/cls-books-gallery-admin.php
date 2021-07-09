@@ -1,12 +1,20 @@
 <?php
 if ( ! defined('ABSPATH') ) exit;
 
+include_once WBG_PATH . 'common/wbg-single-settings.php';
+
+/**
+*	Admin Panel Master Class
+*/
 class WBG_Admin {
+
+	use Wbg_Single_Settings;
 
 	private $wbg_version;
 	private $wbg_assets_prefix;
 
-	function __construct($version) {
+	function __construct( $version ) {
+
 		$this->wbg_version = $version;
 		$this->wbg_assets_prefix = substr(WBG_PRFX, 0, -1) . '-';
 	}
@@ -15,35 +23,37 @@ class WBG_Admin {
 	 *	Loading admin menu
 	 */
 	function wbg_admin_menu() {
+
 		$wbg_cpt_menu = 'edit.php?post_type=books';
+
 		add_submenu_page(
 			$wbg_cpt_menu,
-			esc_html__('Gallery Settings', WBG_TXT_DOMAIN),
-			esc_html__('Gallery Settings', WBG_TXT_DOMAIN),
+			__('Gallery Settings', WBG_TXT_DOMAIN),
+			__('Gallery Settings', WBG_TXT_DOMAIN),
 			'manage_options',
 			'wbg-general-settings',
 			array($this, WBG_PRFX . 'general_settings'),
-			1
+			5
 		);
 
 		add_submenu_page(
 			$wbg_cpt_menu,
-			esc_html__('Book Detail Settings', WBG_TXT_DOMAIN),
-			esc_html__('Book Detail Settings', WBG_TXT_DOMAIN),
-			'manage_options',
-			'wbg-details-settings',
-			array($this, WBG_PRFX . 'details_settings'),
-			2
-		);
-
-		add_submenu_page(
-			$wbg_cpt_menu,
-			esc_html__('Search Panel Settings', WBG_TXT_DOMAIN),
-			esc_html__('Search Panel Settings', WBG_TXT_DOMAIN),
+			__('Search Panel Settings', WBG_TXT_DOMAIN),
+			__('Search Panel Settings', WBG_TXT_DOMAIN),
 			'manage_options',
 			'wbg-search-panel-settings',
 			array($this, WBG_PRFX . 'search_panel_settings'),
-			3
+			6
+		);
+
+		add_submenu_page(
+			$wbg_cpt_menu,
+			__('Book Detail Settings', WBG_TXT_DOMAIN),
+			__('Book Detail Settings', WBG_TXT_DOMAIN),
+			'manage_options',
+			'wbg-details-settings',
+			array($this, WBG_PRFX . 'details_settings'),
+			7
 		);
 
 		add_submenu_page(
@@ -53,7 +63,7 @@ class WBG_Admin {
 			'manage_options',
 			'wbg-get-help',
 			array( $this, WBG_PRFX . 'get_help' ),
-			5
+			8
 		);
 	}
 
@@ -77,7 +87,7 @@ class WBG_Admin {
 		wp_enqueue_style('wp-color-picker');
 		wp_enqueue_script('wp-color-picker');
 
-		if (!wp_script_is('jquery')) {
+		if ( ! wp_script_is('jquery') ) {
 			wp_enqueue_script('jquery');
 		}
 
@@ -94,6 +104,7 @@ class WBG_Admin {
 	}
 
 	function wbg_custom_post_type() {
+
 		$labels = array(
 			'name'                	=> __('Books', WBG_TXT_DOMAIN),
 			'singular_name'       	=> __('Book', WBG_TXT_DOMAIN),
@@ -109,6 +120,7 @@ class WBG_Admin {
 			'not_found'           	=> __('Not Found', WBG_TXT_DOMAIN),
 			'not_found_in_trash'  	=> __('Not found in Trash', WBG_TXT_DOMAIN)
 		);
+
 		$args = array(
 			'label'               	=> __('books', WBG_TXT_DOMAIN),
 			'description'         	=> __('Description For Books', WBG_TXT_DOMAIN),
@@ -133,21 +145,22 @@ class WBG_Admin {
 			'taxonomies'  			=> array( 'category', 'post_tag' ),
         	'rewrite'				=> array('slug' => 'books'),
 		);
+
 		register_post_type('books', $args);
 	}
 
 	function wbg_taxonomy_for_books() {
 		$labels = array(
-			'name' 				=> _x('Book Categories', 'taxonomy general name'),
-			'singular_name' 	=> _x('Book Category', 'taxonomy singular name'),
-			'search_items' 		=> __('Search Book Categories'),
-			'all_items' 		=> __('All Book Categories'),
-			'parent_item' 		=> __('Parent Book Category'),
-			'parent_item_colon'	=> __('Parent Book Category:'),
-			'edit_item' 		=> __('Edit Book Category'),
-			'update_item' 		=> __('Update Book Category'),
-			'add_new_item' 		=> __('Add New Book Category'),
-			'new_item_name' 	=> __('New Book Category Name'),
+			'name' 				=> __('Book Categories', WBG_TXT_DOMAIN),
+			'singular_name' 	=> __('Book Category', WBG_TXT_DOMAIN),
+			'search_items' 		=> __('Search Book Categories', WBG_TXT_DOMAIN),
+			'all_items' 		=> __('All Book Categories', WBG_TXT_DOMAIN),
+			'parent_item' 		=> __('Parent Book Category', WBG_TXT_DOMAIN),
+			'parent_item_colon'	=> __('Parent Book Category:', WBG_TXT_DOMAIN),
+			'edit_item' 		=> __('Edit Book Category', WBG_TXT_DOMAIN),
+			'update_item' 		=> __('Update Book Category', WBG_TXT_DOMAIN),
+			'add_new_item' 		=> __('Add New Book Category', WBG_TXT_DOMAIN),
+			'new_item_name' 	=> __('New Book Category Name', WBG_TXT_DOMAIN),
 			'menu_name' 		=> __('Book Categories', WBG_TXT_DOMAIN),
 		);
 
@@ -162,6 +175,7 @@ class WBG_Admin {
 	}
 
 	function wbg_book_details_metaboxes() {
+
 		add_meta_box(
 			'wbg_book_details_link',
 			__('Book Information', WBG_TXT_DOMAIN),
@@ -230,6 +244,7 @@ class WBG_Admin {
 		$wbg_books_meta = apply_filters( 'wbg_books_meta', $wbg_books_meta_params, $wbg_books_meta_posts );
 
 		foreach ( $wbg_books_meta as $key => $value ) {
+			
 			if ( 'revision' === $post->post_type ) {
 				return;
 			}
@@ -255,10 +270,6 @@ class WBG_Admin {
 		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'general-settings.php';
 	}
 
-	function wbg_details_settings() {
-		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'details-settings.php';
-	}
-
 	function wbg_search_panel_settings() {
 		
 		if ( ! current_user_can( 'manage_options' ) ) {
@@ -270,7 +281,28 @@ class WBG_Admin {
 		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'search-settings.php';
 	}
 
+	function wbg_details_settings() {
+
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+	
+		$tab = isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null;
+
+		$wbgShowDetailMessage = false;
+
+		if ( isset( $_POST['updateDetailSettings'] ) ) {
+
+			$wbgShowDetailMessage = $this->set_single_settings( $_POST );
+		}
+
+		$wbgDetailSettings	= $this->get_single_settings();
+
+		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'details-settings.php';
+	}
+
 	function wbg_get_help() {
+
 		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'help-usage.php';
 	}
 
@@ -287,6 +319,7 @@ class WBG_Admin {
 	function wbg_change_featured_image_link_text( $content ) {
 
 		if ( 'books' === get_post_type() ) {
+			
 			$content = str_replace( 'Set featured image', __( 'Set Book Cover Here', WBG_TXT_DOMAIN ), $content );
 			$content = str_replace( 'Remove featured image', __( 'Remove Book Cover Here', WBG_TXT_DOMAIN ), $content );
 		}

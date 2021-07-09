@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: WBG Bangla\n"
-"POT-Creation-Date: 2020-10-20 21:38+0600\n"
-"PO-Revision-Date: 2020-11-25 05:04+0330\n"
+"Project-Id-Version: WP Books Gallery\n"
+"POT-Creation-Date: 2021-07-01 00:23+0600\n"
+"PO-Revision-Date: 2021-06-30 23:58+0430\n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -10,7 +10,7 @@ msgstr ""
 "X-Generator: Poedit 2.4.1\n"
 "X-Poedit-Basepath: ..\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
-"X-Poedit-KeywordsList: esc_attr_e;esc_attr__;esc_html__;esc_html_e\n"
+"X-Poedit-KeywordsList: esc_attr_e;esc_attr__;esc_html__;esc_html_e;__;_e\n"
 "Last-Translator: \n"
 "Language: fa_IR\n"
 "X-Poedit-SearchPath-0: admin/view/wbg-details-settings.php\n"
@@ -18,309 +18,690 @@ msgstr ""
 "X-Poedit-SearchPath-2: admin/view/wbg-search-settings.php\n"
 "X-Poedit-SearchPath-3: front/view/wbg-front-view.php\n"
 "X-Poedit-SearchPath-4: front/view/wbg-single-book.php\n"
+"X-Poedit-SearchPath-5: admin\n"
+"X-Poedit-SearchPath-6: front\n"
 
-#: admin/view/wbg-details-settings.php:56
-msgid "Books Details Settings"
-msgstr "تنظیم مشخصات کتاب"
+#: admin/cls-books-gallery-admin.php:31 admin/cls-books-gallery-admin.php:32
+msgid "Gallery Settings"
+msgstr "تنظیمات گالری"
 
-#: admin/view/wbg-details-settings.php:66
-msgid "Display Author:"
-msgstr "نمایش نویسنده:"
-
-#: admin/view/wbg-details-settings.php:72
-msgid "Author Label:"
-msgstr "برچسب نویسنده:"
-
-#: admin/view/wbg-details-settings.php:81
-msgid "Display Category:"
-msgstr "نمایش دسته:"
-
-#: admin/view/wbg-details-settings.php:89
-msgid "Category Label:"
-msgstr "برچسب دسته:"
-
-#: admin/view/wbg-details-settings.php:98
-msgid "Display Publisher:"
-msgstr "نمایش ناشر:"
-
-#: admin/view/wbg-details-settings.php:106
-msgid "Publisher Label:"
-msgstr "برچسب ناشر:"
-
-#: admin/view/wbg-details-settings.php:115
-msgid "Display Publish Date:"
-msgstr "نمایش تاریخ انتشار:"
-
-#: admin/view/wbg-details-settings.php:121
-msgid "Publish Date Label:"
-msgstr "برچسب تاریخ انتشار:"
-
-#: admin/view/wbg-details-settings.php:128
-msgid "Date Format:"
-msgstr "قالب تاریخ:"
-
-#: admin/view/wbg-details-settings.php:132
-msgid "Full"
-msgstr "کامل"
-
-#: admin/view/wbg-details-settings.php:135
-msgid "Only Year"
-msgstr "فقط سال"
-
-#: admin/view/wbg-details-settings.php:140
-msgid "Display ISBN:"
-msgstr "نمایش شابک:"
-
-#: admin/view/wbg-details-settings.php:146
-msgid "ISBN Label:"
-msgstr "برچسب شابک:"
-
-#: admin/view/wbg-details-settings.php:155
-msgid "Display Pages:"
-msgstr "نمایش تعداد صفحات:"
-
-#: admin/view/wbg-details-settings.php:161
-msgid "Pages Label:"
-msgstr "برچسب تعداد صفحات:"
-
-#: admin/view/wbg-details-settings.php:170
-msgid "Display Country:"
-msgstr "نمایش کشور:"
-
-#: admin/view/wbg-details-settings.php:176
-msgid "Country Label:"
-msgstr "برچسب کشور:"
-
-#: admin/view/wbg-details-settings.php:185
-msgid "Display Language:"
-msgstr "نمایش زبان:"
-
-#: admin/view/wbg-details-settings.php:191
-msgid "Language Label:"
-msgstr "برچسب زبان:"
-
-#: admin/view/wbg-details-settings.php:200
-msgid "Display Dimension:"
-msgstr "نمایش ابعاد:"
-
-#: admin/view/wbg-details-settings.php:206
-msgid "Dimension Label:"
-msgstr "برچسب ابعاد:"
-
-#: admin/view/wbg-details-settings.php:215
-msgid "Display File Size:"
-msgstr "نمایش اندازه فایل:"
-
-#: admin/view/wbg-details-settings.php:221
-msgid "File Size Label:"
-msgstr "برچسب اندازه فایل:"
-
-#: admin/view/wbg-details-settings.php:230
-msgid "Display Download / BuyNow Button:"
-msgstr "نمایش دکمه دانلود/خرید:"
-
-#: admin/view/wbg-details-settings.php:238
-msgid "Display Description:"
-msgstr "نمایش شرح کتاب:"
-
-#: admin/view/wbg-details-settings.php:244
-msgid "Description Label:"
-msgstr "برچسب شرح کتاب:"
-
-#: admin/view/wbg-details-settings.php:253
-#: admin/view/wbg-general-settings.php:185
-#: admin/view/wbg-search-settings.php:196
-msgid "Update Settings"
-msgstr "تنظیمات بروزرسانی"
-
-#: admin/view/wbg-general-settings.php:38
-msgid "Books Gallery Settings"
-msgstr "تنظیمات گالری کتابها"
-
-#: admin/view/wbg-general-settings.php:47
-msgid "Gallary Columns:"
-msgstr "ستون های گالری:"
-
-#: admin/view/wbg-general-settings.php:51
-#: admin/view/wbg-general-settings.php:75
-msgid "--Select One--"
-msgstr "--انتخاب کنید--"
-
-#: admin/view/wbg-general-settings.php:52
-#: admin/view/wbg-general-settings.php:65
-msgid "2"
-msgstr "2"
-
-#: admin/view/wbg-general-settings.php:53
-msgid "3"
-msgstr "3"
-
-#: admin/view/wbg-general-settings.php:54
-msgid "4"
-msgstr "4"
-
-#: admin/view/wbg-general-settings.php:60
-msgid "Gallary Columns In Mobile:"
-msgstr "تعداد ستون ها در موبایل:"
-
-#: admin/view/wbg-general-settings.php:64
-msgid "1"
-msgstr "1"
-
-#: admin/view/wbg-general-settings.php:71
-msgid "Sorting By:"
-msgstr "مرتب کردن براساس:"
-
-#: admin/view/wbg-general-settings.php:76
-msgid "Name"
-msgstr "نام"
-
-#: admin/view/wbg-general-settings.php:77
-msgid "Author"
-msgstr "مولف"
-
-#: admin/view/wbg-general-settings.php:78
-msgid "Date"
-msgstr "تاریخ"
-
-#: admin/view/wbg-general-settings.php:79
-msgid "Publisher"
-msgstr "ناشر"
-
-#: admin/view/wbg-general-settings.php:80
-msgid "Published On"
-msgstr "سال چاپ"
-
-#: admin/view/wbg-general-settings.php:81
-msgid "Language"
-msgstr "زبان"
-
-#: admin/view/wbg-general-settings.php:82
-msgid "Country"
-msgstr "کشور"
-
-#: admin/view/wbg-general-settings.php:89
-msgid "Open Book Details in New Tab?"
-msgstr "شرح کتاب در برگه جدید مرورگر باز شود؟"
-
-#: admin/view/wbg-general-settings.php:98
-msgid "Title Word Length:"
-msgstr "تعداد کلمات عنوان کتاب:"
-
-#: admin/view/wbg-general-settings.php:106
-msgid "Display Category?"
-msgstr "نمایش دسته کتاب؟"
-
-#: admin/view/wbg-general-settings.php:115
-msgid "Category Label Text:"
-msgstr "متن برچسب دسته:"
-
-#: admin/view/wbg-general-settings.php:124
-msgid "Display Author?"
-msgstr "نمایش مولف؟"
-
-#: admin/view/wbg-general-settings.php:133
-msgid "Author Label Text:"
-msgstr "متن برچسب نام مولف:"
-
-#: admin/view/wbg-general-settings.php:142
-msgid "Display Description?"
-msgstr "نمایش شرح کتاب؟"
-
-#: admin/view/wbg-general-settings.php:151
-msgid "Description Word Length:"
-msgstr "تعداد کلمات شرح کتاب:"
-
-#: admin/view/wbg-general-settings.php:159
-msgid "Display Buynow/Download Button?"
-msgstr "نمایش دکمه خرید/دانلود؟"
-
-#: admin/view/wbg-general-settings.php:168
-msgid "Buynow/Download Button Text:"
-msgstr "متن دکمه خرید/دانلود:"
-
-#: admin/view/wbg-general-settings.php:177
-msgid "Shortcode:"
-msgstr "شورت کد:"
-
-#: admin/view/wbg-search-settings.php:51
+#: admin/cls-books-gallery-admin.php:41 admin/cls-books-gallery-admin.php:42
+#: admin/view/wbg-search-settings.php:76
 msgid "Search Panel Settings"
 msgstr "تنظیمات پانل جستجو"
 
-#: admin/view/wbg-search-settings.php:74
-msgid "Button:"
-msgstr "دکمه:"
+#: admin/cls-books-gallery-admin.php:51 admin/cls-books-gallery-admin.php:52
+msgid "Book Detail Settings"
+msgstr "تنظیمات جزئیات کتاب"
 
-#: admin/view/wbg-search-settings.php:80
-msgid "Button Color:"
-msgstr "رنگ دکمه:"
+#: admin/cls-books-gallery-admin.php:61 admin/cls-books-gallery-admin.php:62
+msgid "Help & Usage"
+msgstr "راهنما و کاربری"
 
-#: admin/view/wbg-search-settings.php:89
-msgid "Button Border Color:"
-msgstr "رنگ حاشیه دکمه:"
+#: admin/cls-books-gallery-admin.php:109
+msgid "Books"
+msgstr "کتاب ها"
 
-#: admin/view/wbg-search-settings.php:98
-msgid "Button Font Color:"
-msgstr "رنگ فونت دکمه:"
+#: admin/cls-books-gallery-admin.php:110
+msgid "Book"
+msgstr "کتاب"
 
-#: admin/view/wbg-search-settings.php:106
-msgid "Update Styles"
-msgstr "بروزرسانی سبک ها"
+#: admin/cls-books-gallery-admin.php:111
+msgid "WBG Books"
+msgstr "گالری کتاب WBG"
 
-#: admin/view/wbg-search-settings.php:117
-msgid "Display Search Panel?"
-msgstr "نمایش پانل جستجو؟"
+#: admin/cls-books-gallery-admin.php:112
+msgid "Parent Book"
+msgstr "کتاب والد"
 
-#: admin/view/wbg-search-settings.php:125
-msgid "Search By Book Name?"
-msgstr "جستجو براساس نام کتاب؟"
+#: admin/cls-books-gallery-admin.php:113
+msgid "All Books"
+msgstr "همه کتاب ها"
 
-#: admin/view/wbg-search-settings.php:133
-msgid "Search By Category?"
-msgstr "جستجو براساس دسته؟"
+#: admin/cls-books-gallery-admin.php:114
+msgid "View Book"
+msgstr "رویت کتاب"
 
-#: admin/view/wbg-search-settings.php:139
-#: admin/view/wbg-search-settings.php:157
-#: admin/view/wbg-search-settings.php:175
-msgid "Order By:"
-msgstr "مرتب کردن:"
+#: admin/cls-books-gallery-admin.php:115
+msgid "Add New Book"
+msgstr "اضافه کردن کتاب جدید"
 
-#: admin/view/wbg-search-settings.php:143
-#: admin/view/wbg-search-settings.php:161
-#: admin/view/wbg-search-settings.php:179
+#: admin/cls-books-gallery-admin.php:116
+msgid "Add New"
+msgstr "افزودن جدید"
+
+#: admin/cls-books-gallery-admin.php:117
+msgid "Edit Book"
+msgstr "ویرایش کتاب"
+
+#: admin/cls-books-gallery-admin.php:118
+msgid "Update Book"
+msgstr "بروزرسانی کتاب"
+
+#: admin/cls-books-gallery-admin.php:119
+msgid "Search Book"
+msgstr "جستجوی کتاب"
+
+#: admin/cls-books-gallery-admin.php:120
+msgid "Not Found"
+msgstr "یافت نشد"
+
+#: admin/cls-books-gallery-admin.php:121
+msgid "Not found in Trash"
+msgstr "در سطل زباله یافت نشد"
+
+#: admin/cls-books-gallery-admin.php:125
+msgid "books"
+msgstr "کتاب ها"
+
+#: admin/cls-books-gallery-admin.php:126
+msgid "Description For Books"
+msgstr "شرح کتاب ها"
+
+#: admin/cls-books-gallery-admin.php:156
+msgid "Search Book Categories"
+msgstr "جستجوی دسته کتاب ها"
+
+#: admin/cls-books-gallery-admin.php:157
+msgid "All Book Categories"
+msgstr "همه دسته های کتاب"
+
+#: admin/cls-books-gallery-admin.php:158
+msgid "Parent Book Category"
+msgstr "دسته کتاب های والد"
+
+#: admin/cls-books-gallery-admin.php:159
+msgid "Parent Book Category:"
+msgstr "دسته کتاب های والد:"
+
+#: admin/cls-books-gallery-admin.php:160
+msgid "Edit Book Category"
+msgstr "ویرایش دسته کتاب"
+
+#: admin/cls-books-gallery-admin.php:161
+msgid "Update Book Category"
+msgstr "بروزرسانی دسته کتاب"
+
+#: admin/cls-books-gallery-admin.php:162
+msgid "Add New Book Category"
+msgstr "اضافه کردن دسته کتاب جدید"
+
+#: admin/cls-books-gallery-admin.php:163
+msgid "New Book Category Name"
+msgstr "نام دسته کتاب جدید"
+
+#: admin/cls-books-gallery-admin.php:164
+msgid "Book Categories"
+msgstr "دسته های کتاب"
+
+#: admin/cls-books-gallery-admin.php:181
+msgid "Book Information"
+msgstr "اطلاعات کتاب"
+
+#: admin/cls-books-gallery-admin.php:323
+msgid "Set Book Cover Here"
+msgstr "گذاشتن جلد کتاب در اینجا"
+
+#: admin/cls-books-gallery-admin.php:324
+msgid "Remove Book Cover Here"
+msgstr "برداشتن جلد کتاب از اینجا"
+
+#: admin/view/partial/wbg-book-information.php:7
+msgid "Author:"
+msgstr "مولف:"
+
+#: admin/view/partial/wbg-book-information.php:15
+msgid "Publisher:"
+msgstr "ناشر:"
+
+#: admin/view/partial/wbg-book-information.php:27
+msgid "Published On:"
+msgstr "تاریخ انتشار:"
+
+#: admin/view/partial/wbg-book-information.php:36
+msgid "ISBN:"
+msgstr "شابک:"
+
+#: admin/view/partial/wbg-book-information.php:44
+msgid "Pages:"
+msgstr "صفحات:"
+
+#: admin/view/partial/wbg-book-information.php:52
+msgid "Country:"
+msgstr "کشور:"
+
+#: admin/view/partial/wbg-book-information.php:60
+msgid "Language:"
+msgstr "زبان:"
+
+#: admin/view/partial/wbg-book-information.php:68
+msgid "Dimension:"
+msgstr "ابعاد:"
+
+#: admin/view/partial/wbg-book-information.php:76
+msgid "External Url:"
+msgstr "URL بیرونی:"
+
+#: admin/view/partial/wbg-book-information.php:85
+msgid "File Size:"
+msgstr "اندازه فایل:"
+
+#: admin/view/partial/wbg-book-information.php:96
+msgid "Status:"
+msgstr "وضعیت:"
+
+#: admin/view/partial/wbg-book-information.php:100
+msgid "Active"
+msgstr "فعال"
+
+#: admin/view/partial/wbg-book-information.php:103
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: admin/view/partial/wbg-general-settings-content.php:6
+msgid "Gallary Columns"
+msgstr "ستون های گالری"
+
+#: admin/view/partial/wbg-general-settings-content.php:9
+msgid "Desktop"
+msgstr "دسکتاپ"
+
+#: admin/view/partial/wbg-general-settings-content.php:11
+#: admin/view/partial/wbg-general-settings-content.php:19
+msgid "1"
+msgstr "1"
+
+#: admin/view/partial/wbg-general-settings-content.php:12
+#: admin/view/partial/wbg-general-settings-content.php:20
+msgid "2"
+msgstr "2"
+
+#: admin/view/partial/wbg-general-settings-content.php:13
+msgid "3"
+msgstr "3"
+
+#: admin/view/partial/wbg-general-settings-content.php:14
+msgid "4"
+msgstr "4"
+
+#: admin/view/partial/wbg-general-settings-content.php:17
+msgid "Mobile"
+msgstr "موبایل"
+
+#: admin/view/partial/wbg-general-settings-content.php:26
+msgid "Book Cover Width"
+msgstr "عرض جلد کتاب"
+
+#: admin/view/partial/wbg-general-settings-content.php:30
+msgid "Default"
+msgstr "پیش فرض"
+
+#: admin/view/partial/wbg-general-settings-content.php:33
+#: admin/view/partial/wbg-single-settings-content.php:68
+msgid "Full"
+msgstr "کامل"
+
+#: admin/view/partial/wbg-general-settings-content.php:38
+msgid "Sorting By"
+msgstr "مرتب کردن براساس"
+
+#: admin/view/partial/wbg-general-settings-content.php:42
+msgid "--Select One--"
+msgstr "--انتخاب کنید--"
+
+#: admin/view/partial/wbg-general-settings-content.php:43
+msgid "Name"
+msgstr "نام"
+
+#: admin/view/partial/wbg-general-settings-content.php:44
+#: admin/view/partial/wbg-single-settings-content.php:15
+msgid "Author"
+msgstr "مولف"
+
+#: admin/view/partial/wbg-general-settings-content.php:45
+msgid "Date"
+msgstr "تاریخ"
+
+#: admin/view/partial/wbg-general-settings-content.php:46
+#: admin/view/partial/wbg-single-settings-content.php:45
+msgid "Publisher"
+msgstr "ناشر"
+
+#: admin/view/partial/wbg-general-settings-content.php:47
+msgid "Published On"
+msgstr "تاریخ انتشار"
+
+#: admin/view/partial/wbg-general-settings-content.php:48
+#: admin/view/partial/wbg-single-settings-content.php:130
+msgid "Language"
+msgstr "زبان"
+
+#: admin/view/partial/wbg-general-settings-content.php:49
+#: admin/view/partial/wbg-single-settings-content.php:115
+msgid "Country"
+msgstr "کشور"
+
+#: admin/view/partial/wbg-general-settings-content.php:53
+msgid "Order By"
+msgstr "مرتب کردن بر اساس"
+
+#: admin/view/partial/wbg-general-settings-content.php:57
+#: admin/view/wbg-search-settings.php:194
+#: admin/view/wbg-search-settings.php:218
+#: admin/view/wbg-search-settings.php:242
+#: admin/view/wbg-search-settings.php:266
+#: admin/view/wbg-search-settings.php:290
 msgid "Ascending"
 msgstr "صعودی"
 
-#: admin/view/wbg-search-settings.php:146
-#: admin/view/wbg-search-settings.php:164
-#: admin/view/wbg-search-settings.php:182
+#: admin/view/partial/wbg-general-settings-content.php:60
+#: admin/view/wbg-search-settings.php:197
+#: admin/view/wbg-search-settings.php:221
+#: admin/view/wbg-search-settings.php:245
+#: admin/view/wbg-search-settings.php:269
+#: admin/view/wbg-search-settings.php:293
 msgid "Descending"
 msgstr "نزولی"
 
-#: admin/view/wbg-search-settings.php:151
-msgid "Search By Author?"
-msgstr "جستجو براساس مولف:"
+#: admin/view/partial/wbg-general-settings-content.php:66
+msgid "Enable Book Details Page"
+msgstr "فعال کردن صفحه جزئیات کتاب؟"
 
-#: admin/view/wbg-search-settings.php:169
-msgid "Search By Publisher?"
-msgstr "جستجو براساس ناشر؟"
+#: admin/view/partial/wbg-general-settings-content.php:76
+msgid "Open Book Details in New Tab"
+msgstr "شرح کتاب در برگه جدید باز شود"
 
-#: admin/view/wbg-search-settings.php:187
-msgid "Search Button Text:"
-msgstr "متن دکمه جستجو:"
+#: admin/view/partial/wbg-general-settings-content.php:85
+msgid "Title Word Length"
+msgstr "تعداد کلمات عنوان کتاب"
 
-#: front/view/wbg-front-view.php:166
+#: admin/view/partial/wbg-general-settings-content.php:93
+msgid "Display Category"
+msgstr "نمایش دسته"
+
+#: admin/view/partial/wbg-general-settings-content.php:100
+msgid "Category Label Text"
+msgstr "متن برچسب دسته"
+
+#: admin/view/partial/wbg-general-settings-content.php:103
+#: admin/view/partial/wbg-single-settings-content.php:30
+msgid "Category"
+msgstr "دسته"
+
+#: admin/view/partial/wbg-general-settings-content.php:109
+msgid "Display Author"
+msgstr "نمایش مولف"
+
+#: admin/view/partial/wbg-general-settings-content.php:116
+msgid "Author Label Text"
+msgstr "متن برچسب نام مولف"
+
+#: admin/view/partial/wbg-general-settings-content.php:119
+msgid "By:"
+msgstr "توسط:"
+
+#: admin/view/partial/wbg-general-settings-content.php:125
+msgid "Display Description"
+msgstr "نمایش شرح کتاب"
+
+#: admin/view/partial/wbg-general-settings-content.php:132
+msgid "Description Word Length"
+msgstr "تعداد کلمات شرح کتاب"
+
+#: admin/view/partial/wbg-general-settings-content.php:140
+msgid "Display Buynow/Download Button"
+msgstr "نمایش دکمه خرید/دانلود"
+
+#: admin/view/partial/wbg-general-settings-content.php:147
+msgid "Button Text"
+msgstr "متن دکمه"
+
+#: admin/view/partial/wbg-general-settings-content.php:150
+msgid "Download/Buynow"
+msgstr "دانلود/خرید"
+
+#: admin/view/partial/wbg-general-settings-content.php:156
+msgid "Display Total Books"
+msgstr "نمایش جمع کل کتاب ها"
+
+#: admin/view/partial/wbg-general-settings-content.php:168
+msgid "Shortcode:"
+msgstr "شورت کد:"
+
+#: admin/view/partial/wbg-general-settings-content.php:176
+#: admin/view/partial/wbg-single-settings-content.php:189
+#: admin/view/wbg-search-settings.php:313
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+#: admin/view/partial/wbg-single-settings-content.php:6
+msgid "Display Author:"
+msgstr "نمایش مولف:"
+
+#: admin/view/partial/wbg-single-settings-content.php:12
+msgid "Author Label:"
+msgstr "برچسب مولف:"
+
+#: admin/view/partial/wbg-single-settings-content.php:21
+msgid "Display Category:"
+msgstr "نمایش دسته:"
+
+#: admin/view/partial/wbg-single-settings-content.php:27
+msgid "Category Label:"
+msgstr "برچسب دسته:"
+
+#: admin/view/partial/wbg-single-settings-content.php:36
+msgid "Display Publisher:"
+msgstr "نمایش ناشر:"
+
+#: admin/view/partial/wbg-single-settings-content.php:42
+msgid "Publisher Label:"
+msgstr "برچسب ناشر:"
+
+#: admin/view/partial/wbg-single-settings-content.php:51
+msgid "Display Publish Date:"
+msgstr "نمایش تاریخ انتشار:"
+
+#: admin/view/partial/wbg-single-settings-content.php:57
+msgid "Publish Date Label:"
+msgstr "برچسب تاریخ انتشار:"
+
+#: admin/view/partial/wbg-single-settings-content.php:60
+msgid "Published"
+msgstr "منتشر شده"
+
+#: admin/view/partial/wbg-single-settings-content.php:64
+msgid "Date Format:"
+msgstr "قالب تاریخ:"
+
+#: admin/view/partial/wbg-single-settings-content.php:71
+msgid "Only Year"
+msgstr "فقط سال"
+
+#: admin/view/partial/wbg-single-settings-content.php:76
+msgid "Display ISBN:"
+msgstr "نمایش شابک:"
+
+#: admin/view/partial/wbg-single-settings-content.php:82
+msgid "ISBN Label:"
+msgstr "برچسب شابک:"
+
+#: admin/view/partial/wbg-single-settings-content.php:85
+#: admin/view/wbg-search-settings.php:179
+msgid "ISBN"
+msgstr "شابک"
+
+#: admin/view/partial/wbg-single-settings-content.php:91
+msgid "Display Pages:"
+msgstr "نمایش تعداد صفحات:"
+
+#: admin/view/partial/wbg-single-settings-content.php:97
+msgid "Pages Label:"
+msgstr "برچسب تعداد صفحات:"
+
+#: admin/view/partial/wbg-single-settings-content.php:100
+msgid "Pages"
+msgstr "صفحات"
+
+#: admin/view/partial/wbg-single-settings-content.php:106
+msgid "Display Country:"
+msgstr "نمایش کشور:"
+
+#: admin/view/partial/wbg-single-settings-content.php:112
+msgid "Country Label:"
+msgstr "برچسب کشور:"
+
+#: admin/view/partial/wbg-single-settings-content.php:121
+msgid "Display Language:"
+msgstr "نمایش زبان:"
+
+#: admin/view/partial/wbg-single-settings-content.php:127
+msgid "Language Label:"
+msgstr "برچسب زبان:"
+
+#: admin/view/partial/wbg-single-settings-content.php:136
+msgid "Display Dimension:"
+msgstr "نمایش ابعاد:"
+
+#: admin/view/partial/wbg-single-settings-content.php:142
+msgid "Dimension Label:"
+msgstr "برچسب ابعاد:"
+
+#: admin/view/partial/wbg-single-settings-content.php:145
+msgid "Dimension"
+msgstr "ابعاد"
+
+#: admin/view/partial/wbg-single-settings-content.php:151
+msgid "Display File Size:"
+msgstr "نمایش اندازه فایل:"
+
+#: admin/view/partial/wbg-single-settings-content.php:157
+msgid "File Size Label:"
+msgstr "برچسب اندازه فایل:"
+
+#: admin/view/partial/wbg-single-settings-content.php:160
+msgid "File Size"
+msgstr "اندازه فایل"
+
+#: admin/view/partial/wbg-single-settings-content.php:166
+msgid "Display Download / BuyNow Button:"
+msgstr "نمایش دکمه دانلود/خرید:"
+
+#: admin/view/partial/wbg-single-settings-content.php:174
+msgid "Display Description:"
+msgstr "نمایش شرح کتاب:"
+
+#: admin/view/partial/wbg-single-settings-content.php:180
+msgid "Description Label:"
+msgstr "برچسب شرح کتاب:"
+
+#: admin/view/partial/wbg-single-settings-content.php:183
+msgid "Description"
+msgstr "شرح کتاب"
+
+#: admin/view/wbg-details-settings.php:32
+msgid "Book Details Settings"
+msgstr "تنظیمات جزئیات کتاب"
+
+#: admin/view/wbg-details-settings.php:44
+#: admin/view/wbg-general-settings.php:94 admin/view/wbg-search-settings.php:88
+msgid "Content Settings"
+msgstr "تنظیمات محتوا"
+
+#: admin/view/wbg-details-settings.php:45
+#: admin/view/wbg-general-settings.php:95 admin/view/wbg-search-settings.php:89
+msgid "Styles Settings"
+msgstr "تنظیمات سبک"
+
+#: admin/view/wbg-details-settings.php:56
+#: admin/view/wbg-general-settings.php:105
+#: admin/view/wbg-search-settings.php:99
+msgid "Styles Settings :"
+msgstr "تنظیمات سبک:"
+
+#: admin/view/wbg-details-settings.php:57
+msgid "Coming Soon"
+msgstr "به زودی"
+
+#: admin/view/wbg-details-settings.php:62
+#: admin/view/wbg-general-settings.php:194
+#: admin/view/wbg-search-settings.php:143
+msgid "Content Settings :"
+msgstr "تنظیمات محتوا:"
+
+#: admin/view/wbg-general-settings.php:82
+msgid "Books Gallery Settings"
+msgstr "تنظیمات گالری کتابها"
+
+#: admin/view/wbg-general-settings.php:110
+msgid "Download Button:"
+msgstr "دکمه دانلود:"
+
+#: admin/view/wbg-general-settings.php:115
+#: admin/view/wbg-search-settings.php:110
+msgid "Button Color:"
+msgstr "رنگ دکمه:"
+
+#: admin/view/wbg-general-settings.php:124
+#: admin/view/wbg-search-settings.php:128
+msgid "Button Font Color:"
+msgstr "رنگ فونت دکمه:"
+
+#: admin/view/wbg-general-settings.php:133
+msgid "Title:"
+msgstr "عنوان:"
+
+#: admin/view/wbg-general-settings.php:138
+#: admin/view/wbg-general-settings.php:170
+msgid "Font Color:"
+msgstr "رنگ فونت:"
+
+#: admin/view/wbg-general-settings.php:147
+msgid "Hover Color:"
+msgstr "رنگ هاور:"
+
+#: admin/view/wbg-general-settings.php:156
+#: admin/view/wbg-general-settings.php:179
+msgid "Font Size:"
+msgstr "اندازه فونت:"
+
+#: admin/view/wbg-general-settings.php:165
+msgid "Description:"
+msgstr "شرح:"
+
+#: admin/view/wbg-general-settings.php:187
+msgid "Save Styles"
+msgstr "ذخیره سبک"
+
+#: admin/view/wbg-search-settings.php:104
+msgid "Button:"
+msgstr "دکمه:"
+
+#: admin/view/wbg-search-settings.php:119
+msgid "Button Border Color:"
+msgstr "رنگ حاشیه دکمه:"
+
+#: admin/view/wbg-search-settings.php:136
+msgid "Update Styles"
+msgstr "بروزرسانی سبک ها"
+
+#: admin/view/wbg-search-settings.php:148
+msgid "Display Search Panel?"
+msgstr "نمایش پانل جستجو؟"
+
+#: admin/view/wbg-search-settings.php:156
+msgid "Search By Book Name?"
+msgstr "جستجو براساس نام کتاب؟"
+
+#: admin/view/wbg-search-settings.php:162
+#: admin/view/wbg-search-settings.php:176
+msgid "Placeholder Text :"
+msgstr "متن پیش فرض:"
+
+#: admin/view/wbg-search-settings.php:165
 msgid "Book Name"
 msgstr "نام کتاب"
 
-#: front/view/wbg-front-view.php:175
-msgid "All Categories"
-msgstr "همه رشته ها"
+#: admin/view/wbg-search-settings.php:170
+msgid "Search By ISBN?"
+msgstr "جستجو براساس شماره شابک؟"
 
-#: front/view/wbg-front-view.php:189
+#: admin/view/wbg-search-settings.php:184
+msgid "Search By Category?"
+msgstr "جستجو براساس دسته؟"
+
+#: admin/view/wbg-search-settings.php:190
+#: admin/view/wbg-search-settings.php:214
+#: admin/view/wbg-search-settings.php:238
+#: admin/view/wbg-search-settings.php:262
+#: admin/view/wbg-search-settings.php:286
+msgid "Order By :"
+msgstr "مرتب کردن بر اساس"
+
+#: admin/view/wbg-search-settings.php:200
+#: admin/view/wbg-search-settings.php:224
+#: admin/view/wbg-search-settings.php:248
+#: admin/view/wbg-search-settings.php:272
+#: admin/view/wbg-search-settings.php:296
+msgid "Default Option :"
+msgstr "گزینه پیش فرض:"
+
+#: admin/view/wbg-search-settings.php:203
+msgid "All Categories"
+msgstr "همه دسته ها"
+
+#: admin/view/wbg-search-settings.php:208
+msgid "Search By Author?"
+msgstr "جستجو براساس مولف؟"
+
+#: admin/view/wbg-search-settings.php:227
 msgid "All Authors"
 msgstr "همه مولفان"
 
-#: front/view/wbg-front-view.php:203
+#: admin/view/wbg-search-settings.php:232
+msgid "Search By Publisher?"
+msgstr "جستجو براساس ناشر؟"
+
+#: admin/view/wbg-search-settings.php:251
 msgid "All Publishers"
 msgstr "همه ناشران"
+
+#: admin/view/wbg-search-settings.php:256
+msgid "Search By Year?"
+msgstr "جستجو براساس سال؟"
+
+#: admin/view/wbg-search-settings.php:275
+msgid "All Years"
+msgstr "تمام سالها"
+
+#: admin/view/wbg-search-settings.php:280
+msgid "Search By Language?"
+msgstr "جستجو براساس زبان؟"
+
+#: admin/view/wbg-search-settings.php:299
+msgid "All Languages"
+msgstr "همه زبانها"
+
+#: admin/view/wbg-search-settings.php:304
+msgid "Search Button Text:"
+msgstr "متن دکمه جستجو:"
+
+#: admin/view/wbg-search-settings.php:307
+msgid "Search Books"
+msgstr "جستجوی کتاب"
+
+#: front/view/wbg-front-view.php:213
+msgid "Total"
+msgstr "جمع کل"
+
+#: front/view/wbg-front-view.php:213
+msgid "Books Found!"
+msgstr "کتاب پیدا شد!"
+
+#: front/view/wbg-front-view.php:244
+msgid "img/noimage.jpg"
+msgstr "img/noimage.jpg"
+
+#: front/view/wbg-front-view.php:244
+msgid "No Image Available"
+msgstr "تصویری ندارد"
+
+#: front/view/wbg-front-view.php:325
+msgid "« "
+msgstr "«"
+
+#: front/view/wbg-front-view.php:326
+msgid " »"
+msgstr "»"
+
+#: front/view/wbg-front-view.php:336
+msgid "No books found."
+msgstr "هیچ کتابی یافت نشد."
+
+#: front/view/wbg-single-book.php:201
+msgid "Tags"
+msgstr "برچسب ها"
+
+#: front/view/wbg-single-book.php:244
+msgid "Back"
+msgstr "برگشت"
