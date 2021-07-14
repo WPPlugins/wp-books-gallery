@@ -2,13 +2,14 @@
 if ( ! defined('ABSPATH') ) exit;
 
 include_once WBG_PATH . 'common/wbg-single-settings.php';
+include_once WBG_PATH . 'common/wbg-search-settings.php';
 
 /**
 *	Front Master Class
 */
 class WBG_Front {
 
-	use Wbg_Single_Settings;
+	use Wbg_Single_Settings, Wbg_Search_Settings;
 	
 	private $wbg_version;
 
@@ -43,7 +44,7 @@ class WBG_Front {
 	}
 	
 	function wbg_load_shortcode_view( $attr ) {
-
+		
 		$output = '';
 		ob_start();
 		include WBG_PATH . 'front/view/' . $this->wbg_assets_prefix . 'front-view.php';

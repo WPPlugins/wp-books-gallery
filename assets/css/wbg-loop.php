@@ -4,9 +4,22 @@
     box-shadow: 0 3px 0px 0.5px <?php echo esc_html( $wbg_btn_border_color ); ?>;
     color: <?php echo esc_html( $wbg_btn_font_color ); ?>;
   }
+  .wbg-main-wrapper .wbg-item {
+    border: 1px solid <?php esc_html_e( $wbg_loop_book_border_color ); ?>;
+    background-color: <?php esc_html_e( $wbg_loop_book_bg_color ); ?>;
+  }
   .wbg-main-wrapper .wbg-item img {
     width: <?php echo ( 'full' === $wbg_book_cover_width ) ? '100%' : 'auto'; ?> !important;
     height: <?php echo ( 'full' === $wbg_book_cover_width ) ? 'auto' : '150px'; ?> !important;
+  }
+  .wbg-main-wrapper .wbg-item img:hover {
+    <?php
+    if ( 'rotate-360' === $wbg_book_image_animation ) {
+      ?>
+      -webkit-animation: rotation 0.8s  linear;
+      <?php
+    }
+    ?>
   }
   .wbg-main-wrapper .wbg-item a.wbg-btn {
     background: <?php esc_html_e( $wbg_download_btn_color ); ?> !important;
@@ -22,5 +35,14 @@
   .wbg-main-wrapper .wbg-item .wbg-description-content {
     font-size: <?php esc_html_e( $wbg_description_font_size ); ?>px !important;
     color: <?php esc_html_e( $wbg_description_color ); ?> !important;
+  }
+
+  @-webkit-keyframes rotation {
+        from {
+                -webkit-transform: rotate(0deg);
+        }
+        to {
+                -webkit-transform: rotate(360deg);
+        }
   }
 </style>

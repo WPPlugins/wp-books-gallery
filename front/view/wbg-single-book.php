@@ -46,9 +46,9 @@ $wbg_description_label      = isset( $wbgDetailSettings['wbg_description_label']
 // Load Styling
 include WBG_PATH . 'assets/css/wbg-single.php';
 ?>
-<secton id="wbg-book-single-section">
+<div class="wbg-book-single-section clearfix">
 
-    <div class="wbg-details-wrapper">
+    <div class="wbg-details-column wbg-details-wrapper">
 
         <?php 
         if ( have_posts() ) {
@@ -56,11 +56,17 @@ include WBG_PATH . 'assets/css/wbg-single.php';
             while ( have_posts() ) { 
                 
                 the_post(); 
+                $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
                 ?>
                 <div class="wbg-details-image">
                     <?php
-                    if ( has_post_thumbnail() ) {
-                        the_post_thumbnail('full');
+                    if ( $wbgImgUrl ) {
+                        ?>
+                        <img src="<?php echo esc_url( $wbgImgUrl ); ?>" alt="No Image Available">
+                        <?php
+                    }
+                    else if ( has_post_thumbnail() ) {
+                        the_post_thumbnail( array( 300 ) );
                     } else {
                     ?>
                         <img src="<?php echo esc_attr( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="No Image Available">
@@ -241,7 +247,7 @@ include WBG_PATH . 'assets/css/wbg-single.php';
                     
                     if ( ! $wbg_details_is_external ) {
                         ?>
-                        <a href="#" class="button wbg-btn-back" onclick="javascript:history.back()"><span class="dashicons dashicons-arrow-left-alt2"></span> <?php _e('Back', WBG_TXT_DOMAIN); ?></a>
+                        <a href="#" class="button wbg-btn-back" onclick="javascript:history.back()"><< <?php _e('Back', WBG_TXT_DOMAIN); ?></a>
                         <?php
                     }
                     ?>
@@ -254,10 +260,10 @@ include WBG_PATH . 'assets/css/wbg-single.php';
         
     </div>
 
-    <div class="wbg-sidebar-right">
+    <div class="wbg-details-column wbg-sidebar-right">
         <?php dynamic_sidebar(); ?>
     </div>
 
-</secton>
+</div>
 
 <?php get_footer(); ?>

@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
 Requires at least: 5.0
 Tested up to: 5.7.2
-Stable tag: 2.4
+Stable tag: 2.5
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -20,9 +20,11 @@ Use the shortcode: [wp_books_gallery] to display your books in your web page.
 
 WordPress Books Gallery is a simple, effective and powerful plugin to showcase your desired Books.
 
+
 <strong> How to use it: </strong>
 
 https://youtu.be/cSZ5cve2Uuw
+
 
 **🌟 Plugin Features:**
 
@@ -41,6 +43,8 @@ https://youtu.be/cSZ5cve2Uuw
 * Search By Language
 * Search By Published Year
 * Display total number of books
+* Can be used as an Amazon Affiliate Plugin
+* Can be integrated to WooCommerce and sell Books
 
 
 **✅ Options In Gallery Settings **
@@ -125,8 +129,18 @@ https://youtu.be/nR_3v1TkaZo
 **📋 Translation Ready:**
 
 * POT file included (/languages/)
-* Bengoli translation available
-* Farsi (Iran) translation available
+* Bengoli ()
+* Farsi (Iran)
+* Spanish (Spain)
+* Spanish (Ecuador)
+* Spanish (Venezuela)
+* Spanish (Mexico)
+* Swedish (Sweden)
+
+
+**👍 Thanks For Translation:**
+
+* Morovat Guivi - Farsi (Iran)
 
 
 **👨‍💻 Demo / Support/ Live Chat:**
@@ -185,10 +199,15 @@ Install WordPress Books Gallery as a regular WordPress plugin. Here are differen
 
 Please go to WGB Books menu, and add your desired books.
 
-= Only 10 books are displayed, although there are much more books. Am I missed some kind of setup? =
+= Only 10 books are displayed, although there are much more books. How Can I increase them? =
 
-Increase the default post display settings from
-Settings => Reading -> Blog pages show at most
+Well, there is a paid shortcode which will let you do this.
+To get this paid shortcode please contact us in live chat or mail us.
+
+= How To Display Pagination In Books Gallery? =
+
+Well, there is a paid shortcode which will let you do this.
+To get this paid shortcode please contact us in live chat or mail us.
 
 = Book details page is not showing anything. =
 
@@ -206,7 +225,18 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 7. WordPress Books Gallery Mobile View
 8. WordPress Books Gallery Details Page View
 
+
 == Changelog ==
+
+= 2.5 =
+* Book category hyerarchy added in search panel
+* Single book sidebar responsive issue fixed
+* Book cover image size changed - loop and single
+* 5 Translation file included - Spain, Ecuador, Venezuela, Mexico and Sweden
+* Book item border color option added
+* Book item background color option added
+* Book image hover effect added - Rotation 360
+* CSS issue fixed
 
 = 2.4 =
 * Sidebar added to single book template

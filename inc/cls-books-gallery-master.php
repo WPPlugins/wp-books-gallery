@@ -1,5 +1,5 @@
 <?php
-
+if ( ! defined( 'ABSPATH' ) ) exit;
 /**
  * Our main plugin class
  */
@@ -32,7 +32,7 @@ class WBG_Master
 	}
 
 	private function wbg_trigger_admin_hooks() {
-		$wbg_admin = new WBG_Admin($this->wbg_version());
+		$wbg_admin = new WBG_Admin( $this->wbg_version() );
 		$this->wbg_loader->add_action('admin_enqueue_scripts', $wbg_admin, WBG_PRFX . 'enqueue_assets');
 		$this->wbg_loader->add_action('init', $wbg_admin, WBG_PRFX . 'custom_post_type', 10, 1);
 		$this->wbg_loader->add_action('init', $wbg_admin, WBG_PRFX . 'taxonomy_for_books', 10, 1);

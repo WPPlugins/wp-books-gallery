@@ -71,7 +71,6 @@
     padding: 0px !important;
     line-height: 20px;
     text-align: center;
-    background: #F8F8F8;
 }
 
 .wbg-main-wrapper .wbg-item a.wbg-btn,
@@ -240,8 +239,21 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
 * Details Page css 
 ********************/
 
-.wbg-details-wrapper {
+.wbg-book-single-section {
     width: 100%;
+    margin: 80px auto;
+    min-height: 100px;
+}
+
+.wbg-details-column {
+    float: left;
+}
+
+.wbg-details-wrapper {
+    padding-right: 40px;
+    width: -webkit-calc(100% - 300px);
+    width: -moz-calc(100% - 300px);
+    width: calc(100% - 300px);
     display: grid;
     grid-template-columns: 300px auto;
     grid-gap: 10px;
@@ -307,10 +319,20 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
     padding: 0 8px;
 }
 
+.wbg-sidebar-right {
+    width: 300px;
+}
+
 
 /*********************
 * Details Page Ended 
 **********************/
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
 
 
 /* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
@@ -360,11 +382,17 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
     .wbg-details-wrapper {
         display: block;
         width: 100%;
+        padding-right: 0px;
     }
     .wbg-details-wrapper .wbg-details-image {
         width: 100%;
         display: inline-block;
         padding: 10px;
+        margin-right: 0px;
+        text-align: left;
+    }
+    .wbg-details-wrapper .wbg-details-image img {
+        width: 300px;
     }
     .wbg-details-wrapper .wbg-details-summary {
         padding: 10px;

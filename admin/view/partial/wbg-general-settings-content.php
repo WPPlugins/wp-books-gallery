@@ -23,14 +23,25 @@
         </tr>
         <tr class="wbg_book_cover_width">
             <th scope="row">
-                <label for="wbg_book_cover_width"><?php _e('Book Cover Width', WBG_TXT_DOMAIN); ?>:</label>
+                <label for="wbg_book_cover_width"><?php _e('Image Width', WBG_TXT_DOMAIN); ?>:</label>
             </th>
             <td>
                 <input type="radio" name="wbg_book_cover_width" id="wbg_book_cover_width_d" value="default" <?php echo ( 'full' !== $wbg_book_cover_width ) ? 'checked' : ''; ?> >
-                <label for="wbg_book_cover_width_d"><span></span><?php _e( 'Default', WBG_TXT_DOMAIN ); ?></label>
+                <label for="wbg_book_cover_width_d"><span></span><?php _e( 'Small', WBG_TXT_DOMAIN ); ?></label>
                 &nbsp;&nbsp;
                 <input type="radio" name="wbg_book_cover_width" id="wbg_book_cover_width_f" value="full" <?php echo ( 'full' === $wbg_book_cover_width ) ? 'checked' : ''; ?> >
                 <label for="wbg_book_cover_width_f"><span></span><?php _e( 'Full', WBG_TXT_DOMAIN ); ?></label>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">
+                <label for="wbg_book_image_animation"><?php _e('Image Animation', WBG_TXT_DOMAIN); ?>:</label>
+            </th>
+            <td>
+                <select name="wbg_book_image_animation" class="medium-text">
+                    <option value=""><?php _e('None', WBG_TXT_DOMAIN); ?></option>
+                    <option value="rotate-360" <?php echo ( 'rotate-360' === $wbg_book_image_animation ) ? 'selected' : ''; ?> ><?php _e('Rotate 360', WBG_TXT_DOMAIN); ?></option>
+                </select>
             </td>
         </tr>
         <tr class="wbg_gallary_sorting">

@@ -1,6 +1,7 @@
 <?php
 $wbgShowGeneralMessage = false;
-if( isset( $_POST['updateGeneralSettings'] ) ) {
+
+if ( isset( $_POST['updateGeneralSettings'] ) ) {
 
     $wbg_gallary_settings_posts = $_POST;
     
@@ -22,6 +23,7 @@ if( isset( $_POST['updateGeneralSettings'] ) ) {
         'wbg_buynow_btn_txt'        => ( sanitize_text_field( $_POST['wbg_buynow_btn_txt'] ) != '' ) ? sanitize_text_field( $_POST['wbg_buynow_btn_txt'] ) : '',
         'wbg_books_order'           => isset( $_POST['wbg_books_order'] ) && filter_var( $_POST['wbg_books_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_books_order'] : 'ASC',
         'wbg_book_cover_width'      => isset( $_POST['wbg_book_cover_width'] ) && filter_var( $_POST['wbg_book_cover_width'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_book_cover_width'] : 'default',
+        'wbg_book_image_animation'  => isset( $_POST['wbg_book_image_animation'] ) && filter_var( $_POST['wbg_book_image_animation'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_book_image_animation'] : '',
         'wbg_display_total_books'   => ( isset( $_POST['wbg_display_total_books'] ) && filter_var( $_POST['wbg_display_total_books'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_total_books'] : '',
     );
 
@@ -34,6 +36,8 @@ if( isset( $_POST['updateGeneralStyles'] ) ) {
     
     $wbgGeneralStylesInfo = array(
         
+        'wbg_loop_book_border_color'    => isset( $_POST['wbg_loop_book_border_color'] ) ? sanitize_text_field( $_POST['wbg_loop_book_border_color'] ) : '#DDDDDD',
+        'wbg_loop_book_bg_color'        => isset( $_POST['wbg_loop_book_bg_color'] ) ? sanitize_text_field( $_POST['wbg_loop_book_bg_color'] ) : '#FFFFFF',
         'wbg_download_btn_color'        => isset( $_POST['wbg_download_btn_color'] ) ? sanitize_text_field( $_POST['wbg_download_btn_color'] ) : '#0274be',
         'wbg_download_btn_font_color'   => isset( $_POST['wbg_download_btn_font_color'] ) ? sanitize_text_field( $_POST['wbg_download_btn_font_color'] ) : '#FFFFFF',
         'wbg_title_color'               => isset( $_POST['wbg_title_color'] ) ? sanitize_text_field( $_POST['wbg_title_color'] ) : '#242424',
@@ -49,6 +53,7 @@ if( isset( $_POST['updateGeneralStyles'] ) ) {
 $wbgGeneralSettings         = stripslashes_deep( unserialize( get_option('wbg_general_settings') ) );
 $wbg_gallary_column         = isset( $wbgGeneralSettings['wbg_gallary_column'] ) ? $wbgGeneralSettings['wbg_gallary_column'] : 3;
 $wbg_book_cover_width       = isset( $wbgGeneralSettings['wbg_book_cover_width'] ) ? $wbgGeneralSettings['wbg_book_cover_width'] : 'default';
+$wbg_book_image_animation   = isset( $wbgGeneralSettings['wbg_book_image_animation'] ) ? $wbgGeneralSettings['wbg_book_image_animation'] : '';
 $wbg_gallary_column_mobile  = isset( $wbgGeneralSettings['wbg_gallary_column_mobile'] ) ? $wbgGeneralSettings['wbg_gallary_column_mobile'] : 1;
 $wbg_gallary_sorting        = isset( $wbgGeneralSettings['wbg_gallary_sorting'] ) ? $wbgGeneralSettings['wbg_gallary_sorting'] : 'title';
 $wbg_title_length           = isset( $wbgGeneralSettings['wbg_title_length'] ) ? $wbgGeneralSettings['wbg_title_length'] : 4;
@@ -67,6 +72,8 @@ $wbg_author_label_txt       = isset( $wbgGeneralSettings['wbg_author_label_txt']
 
 // Styling
 $wbgGeneralStyling          = stripslashes_deep( unserialize( get_option('wbg_general_styles') ) );
+$wbg_loop_book_border_color = isset( $wbgGeneralStyling['wbg_loop_book_border_color'] ) ? $wbgGeneralStyling['wbg_loop_book_border_color'] : '#DDDDDD';
+$wbg_loop_book_bg_color     = isset( $wbgGeneralStyling['wbg_loop_book_bg_color'] ) ? $wbgGeneralStyling['wbg_loop_book_bg_color'] : '#FFFFFF';
 $wbg_download_btn_color     = isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be';
 $wbg_download_btn_font_color    = isset( $wbgGeneralStyling['wbg_download_btn_font_color'] ) ? $wbgGeneralStyling['wbg_download_btn_font_color'] : '#FFFFFF';
 $wbg_title_color            = isset( $wbgGeneralStyling['wbg_title_color'] ) ? $wbgGeneralStyling['wbg_title_color'] : '#242424';
@@ -103,92 +110,10 @@ $wbg_description_font_size  = isset( $wbgGeneralStyling['wbg_description_font_si
                     case 'styles':
                         ?>
                         <h3><?php _e('Styles Settings :', WBG_TXT_DOMAIN); ?></h3>
-                        <form name="wbg_general_style_form" role="form" class="form-horizontal" method="post" action="" id="wbg-general-style-form">
-                            <table class="wbg-general-style-settings-table">
-                                <tr class="wbg_download_btn">
-                                    <th scope="row" colspan="2">
-                                        <hr><label><?php esc_html_e('Download Button:', WBG_TXT_DOMAIN); ?></label><hr>
-                                    </th>
-                                </tr>
-                                <tr class="wbg_download_btn_color">
-                                    <th scope="row">
-                                        <label for="wbg_download_btn_color"><?php esc_html_e('Button Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_download_btn_color" id="wbg_download_btn_color" value="<?php echo esc_attr( $wbg_download_btn_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_download_btn_font_color">
-                                    <th scope="row">
-                                        <label for="wbg_download_btn_font_color"><?php esc_html_e('Button Font Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_download_btn_font_color" id="wbg_download_btn_font_color" value="<?php echo esc_attr( $wbg_download_btn_font_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_download_btn">
-                                    <th scope="row" colspan="2">
-                                        <hr><label><?php _e('Title:', WBG_TXT_DOMAIN); ?></label><hr>
-                                    </th>
-                                </tr>
-                                <tr class="wbg_title_color">
-                                    <th scope="row">
-                                        <label for="wbg_title_color"><?php _e('Font Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_title_color" id="wbg_title_color" value="<?php esc_attr_e( $wbg_title_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_title_hover_color">
-                                    <th scope="row">
-                                        <label for="wbg_title_hover_color"><?php _e('Hover Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_title_hover_color" id="wbg_title_hover_color" value="<?php esc_attr_e( $wbg_title_hover_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_title_font_size">
-                                    <th scope="row">
-                                        <label for="wbg_title_font_size"><?php _e('Font Size:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input type="number" class="medium-text" min="12" max="50" name="wbg_title_font_size" id="wbg_title_font_size" value="<?php esc_attr_e( $wbg_title_font_size ); ?>">
-                                        <code>px</code>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <th scope="row" colspan="2">
-                                        <hr><label><?php _e('Description:', WBG_TXT_DOMAIN); ?></label><hr>
-                                    </th>
-                                </tr>
-                                <tr">
-                                    <th scope="row">
-                                        <label><?php _e('Font Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_description_color" id="wbg_description_color" value="<?php esc_attr_e( $wbg_description_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_description_font_size">
-                                    <th scope="row">
-                                        <label for="wbg_description_font_size"><?php _e('Font Size:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input type="number" class="medium-text" min="10" max="30" name="wbg_description_font_size" id="wbg_description_font_size" value="<?php esc_attr_e( $wbg_description_font_size ); ?>">
-                                        <code>px</code>
-                                    </td>
-                                </tr>
-                            </table>
-                            <p class="submit"><button id="updateGeneralStyles" name="updateGeneralStyles" class="button button-primary"><?php _e('Save Styles', WBG_TXT_DOMAIN); ?></button></p>
-
-                        </form>
                         <?php
+                        include_once WBG_PATH . 'admin/view/partial/wbg-general-settings-styles.php';
                         break;
+
                     default:
                         ?>
                         <h3><?php _e('Content Settings :', WBG_TXT_DOMAIN); ?></h3>

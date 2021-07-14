@@ -2,13 +2,14 @@
 if ( ! defined('ABSPATH') ) exit;
 
 include_once WBG_PATH . 'common/wbg-single-settings.php';
+include_once WBG_PATH . 'common/wbg-search-settings.php';
 
 /**
 *	Admin Panel Master Class
 */
 class WBG_Admin {
 
-	use Wbg_Single_Settings;
+	use Wbg_Single_Settings, Wbg_Search_Settings;
 
 	private $wbg_version;
 	private $wbg_assets_prefix;
@@ -150,6 +151,7 @@ class WBG_Admin {
 	}
 
 	function wbg_taxonomy_for_books() {
+
 		$labels = array(
 			'name' 				=> __('Book Categories', WBG_TXT_DOMAIN),
 			'singular_name' 	=> __('Book Category', WBG_TXT_DOMAIN),
@@ -170,8 +172,12 @@ class WBG_Admin {
 			'show_ui' 			=> true,
 			'show_admin_column' => true,
 			'query_var' 		=> true,
+			'sort'				=> true,
 			'rewrite' 			=> array('slug' => 'book-category'),
 		));
+
+		do_action( 'wbg_register_taxonomy' );
+
 	}
 
 	function wbg_book_details_metaboxes() {
@@ -184,6 +190,8 @@ class WBG_Admin {
 			'normal',
 			'high'
 		);
+
+		do_action( 'wbg_add_metaboxes' );
 	}
 
 	function wbg_book_details_content() {
