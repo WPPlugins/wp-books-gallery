@@ -42,6 +42,7 @@ $wbg_filesize_label         = isset( $wbgDetailSettings['wbg_filesize_label'] ) 
 $wbg_display_download_button    = isset( $wbgDetailSettings['wbg_display_download_button'] ) ? $wbgDetailSettings['wbg_display_download_button'] : '1';
 $wbg_display_description    = isset( $wbgDetailSettings['wbg_display_description'] ) ? $wbgDetailSettings['wbg_display_description'] : '1';
 $wbg_description_label      = isset( $wbgDetailSettings['wbg_description_label'] ) ? $wbgDetailSettings['wbg_description_label'] : 'Description';
+$wbg_display_sidebar        = isset( $wbgDetailSettings['wbg_display_sidebar'] ) ? $wbgDetailSettings['wbg_display_sidebar'] : 1;
 
 // Load Styling
 include WBG_PATH . 'assets/css/wbg-single.php';
@@ -66,7 +67,11 @@ include WBG_PATH . 'assets/css/wbg-single.php';
                         <?php
                     }
                     else if ( has_post_thumbnail() ) {
-                        the_post_thumbnail( array( 300 ) );
+
+                        $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
+                        ?>
+                        <img src="<?php echo esc_url( $feat_image ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="300">
+                        <?php
                     } else {
                     ?>
                         <img src="<?php echo esc_attr( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="No Image Available">
@@ -247,7 +252,7 @@ include WBG_PATH . 'assets/css/wbg-single.php';
                     
                     if ( ! $wbg_details_is_external ) {
                         ?>
-                        <a href="#" class="button wbg-btn-back" onclick="javascript:history.back()"><< <?php _e('Back', WBG_TXT_DOMAIN); ?></a>
+                        <a href="#" class="button wbg-btn-back" onclick="javascript:history.back()" style="padding:10px 15px;"><< <?php _e('Back', WBG_TXT_DOMAIN); ?></a>
                         <?php
                     }
                     ?>
@@ -259,10 +264,16 @@ include WBG_PATH . 'assets/css/wbg-single.php';
         ?>
         
     </div>
-
-    <div class="wbg-details-column wbg-sidebar-right">
-        <?php dynamic_sidebar(); ?>
-    </div>
+    
+    <?php
+    if ( $wbg_display_sidebar ) {
+        ?>
+        <div class="wbg-details-column wbg-sidebar-right">
+            <?php dynamic_sidebar(); ?>
+        </div>
+        <?php
+    }
+    ?>
 
 </div>
 

@@ -31,8 +31,9 @@ trait Wbg_Single_Settings {
             'wbg_display_filesize'      => ( isset( $_POST['wbg_display_filesize'] ) && filter_var( $_POST['wbg_display_filesize'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_filesize'] : '',
             'wbg_filesize_label'        => ( sanitize_text_field( $_POST['wbg_filesize_label'] ) != '' ) ? sanitize_text_field( $_POST['wbg_filesize_label'] ) : 'File Size',
             'wbg_display_download_button'   => ( isset( $_POST['wbg_display_download_button'] ) && filter_var( $_POST['wbg_display_download_button'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_download_button'] : '',
-            'wbg_display_description'       => ( isset( $_POST['wbg_display_description'] ) && filter_var( $_POST['wbg_display_description'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_description'] : '',
-            'wbg_description_label'         => ( sanitize_text_field( $_POST['wbg_description_label'] ) != '' ) ? sanitize_text_field( $_POST['wbg_description_label'] ) : 'Description',
+            'wbg_display_description'   => ( isset( $_POST['wbg_display_description'] ) && filter_var( $_POST['wbg_display_description'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_description'] : '',
+            'wbg_description_label'     => ( sanitize_text_field( $_POST['wbg_description_label'] ) != '' ) ? sanitize_text_field( $_POST['wbg_description_label'] ) : 'Description',
+            'wbg_display_sidebar'       => ( isset( $_POST['wbg_display_sidebar'] ) && filter_var( $_POST['wbg_display_sidebar'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_sidebar'] : '',
         );
 
         return update_option( 'wbg_detail_settings', serialize( $wbgSingleSettingsInfo ) );

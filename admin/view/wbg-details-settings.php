@@ -25,6 +25,7 @@ $wbg_display_publisher      = isset( $wbgDetailSettings['wbg_display_publisher']
 $wbg_publisher_label        = isset( $wbgDetailSettings['wbg_publisher_label'] ) ? $wbgDetailSettings['wbg_publisher_label'] : '';
 $wbg_display_publish_date   = isset( $wbgDetailSettings['wbg_display_publish_date'] ) ? $wbgDetailSettings['wbg_display_publish_date'] : 1;
 $wbg_publish_date_label     = isset( $wbgDetailSettings['wbg_publish_date_label'] ) ? $wbgDetailSettings['wbg_publish_date_label'] : '';
+$wbg_display_sidebar        = isset( $wbgDetailSettings['wbg_display_sidebar'] ) ? $wbgDetailSettings['wbg_display_sidebar'] : 1;
 ?>
 <div id="wph-wrap-all" class="wrap wbg-settings-page">
     

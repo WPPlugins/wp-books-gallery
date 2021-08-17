@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
 Requires at least: 5.0
 Tested up to: 5.7.2
-Stable tag: 2.5
+Stable tag: 2.6
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -227,6 +227,12 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 
 
 == Changelog ==
+
+= 2.6 =
+* Bug/Notice error fixed for front image
+* Bug/Notice error fixed for single image
+* Show-Hide sidebar in single page
+* Code optimized
 
 = 2.5 =
 * Book category hyerarchy added in search panel

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WBG Bangla\n"
 "POT-Creation-Date: 2020-10-12 21:52+0600\n"
-"PO-Revision-Date: 2021-07-09 10:53+0000\n"
+"PO-Revision-Date: 2021-07-14 07:07+0000\n"
 "Last-Translator: Hossni Mubarak\n"
 "Language-Team: Bengali (Bangladesh)\n"
 "MIME-Version: 1.0\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "X-Loco-Version: 2.5.0; wp-5.6"
 
-#: front/view/wbg-front-view.php:350
+#: front/view/wbg-front-view.php:359
 msgid " »"
 msgstr ""
 
@@ -112,7 +112,7 @@ msgstr "লেখক লেবেলঃ"
 msgid "Author:"
 msgstr "লেখকঃ"
 
-#: front/view/wbg-single-book.php:250
+#: front/view/wbg-single-book.php:255
 msgid "Back"
 msgstr "ফিরে যান"
 
@@ -136,7 +136,7 @@ msgstr "বইয়ের বিভাগ"
 msgid "Book Detail Settings"
 msgstr "বইয়ের বিশদ বিন্যাস"
 
-#: admin/view/wbg-details-settings.php:32
+#: admin/view/wbg-details-settings.php:33
 msgid "Book Details Settings"
 msgstr "বইয়ের বিশদ বিন্যাস"
 
@@ -219,17 +219,17 @@ msgstr "শ্রেনীর লেবেলের লেখা"
 msgid "Category Label:"
 msgstr "শ্রেনীর লেবেলঃ"
 
-#: admin/view/wbg-details-settings.php:57
+#: admin/view/wbg-details-settings.php:58
 msgid "Coming Soon"
 msgstr "শীগ্রই আসছে"
 
-#: admin/view/wbg-details-settings.php:44
+#: admin/view/wbg-details-settings.php:45
 #: admin/view/wbg-general-settings.php:101
 #: admin/view/wbg-search-settings.php:92
 msgid "Content Settings"
 msgstr "বিষয়বস্তু বিন্যাস"
 
-#: admin/view/wbg-details-settings.php:62
+#: admin/view/wbg-details-settings.php:63
 #: admin/view/wbg-general-settings.php:119
 #: admin/view/wbg-search-settings.php:147
 #| msgid "Content Settings"
@@ -351,7 +351,8 @@ msgid "Display Dimension:"
 msgstr "মাত্রা দেখানঃ"
 
 #: admin/view/partial/wbg-single-settings-content.php:166
-msgid "Display Download / BuyNow Button:"
+#| msgid "Display Download / BuyNow Button:"
+msgid "Display Download/BuyNow Button:"
 msgstr "কেনা/ডাউনলোড বোতাম দেখানঃ"
 
 #: admin/view/partial/wbg-single-settings-content.php:151
@@ -382,6 +383,10 @@ msgstr "প্রকাশক দেখানঃ"
 #| msgid "Display Search Panel?"
 msgid "Display Search Panel"
 msgstr "খোঁজার প্যানেল দেখাবেন"
+
+#: admin/view/partial/wbg-single-settings-content.php:189
+msgid "Display Sidebar:"
+msgstr "সাইডবার দেখান"
 
 #: admin/view/partial/wbg-general-settings-content.php:167
 msgid "Display Total Books"
@@ -468,7 +473,7 @@ msgstr "ছবির এনিমেশন"
 msgid "Image Width"
 msgstr "ছবির প্রস্থ"
 
-#: front/view/wbg-front-view.php:269
+#: front/view/wbg-front-view.php:278
 msgid "img/noimage.jpg"
 msgstr ""
 
@@ -515,11 +520,14 @@ msgstr "নাম"
 msgid "New Book Category Name"
 msgstr "নতুন বইয়ের শ্রেনীর নাম"
 
-#: front/view/wbg-front-view.php:360
+#: front/view/wbg-front-view.php:369
 msgid "No books found."
 msgstr "কোন বই পাওয়া যায়নি।"
 
-#: front/view/wbg-front-view.php:269
+#: front/view/wbg-front-view.php:246 front/view/wbg-front-view.php:253
+#: front/view/wbg-front-view.php:256 front/view/wbg-front-view.php:267
+#: front/view/wbg-front-view.php:274 front/view/wbg-front-view.php:278
+#: front/view/wbg-single-book.php:73
 msgid "No Image Available"
 msgstr "কোন ছবি পাওয়া যায়নি"
 
@@ -624,7 +632,7 @@ msgstr "৩৬০ ডিগ্রী ঘুরবে"
 #: admin/view/partial/wbg-general-settings-content.php:187
 #: admin/view/partial/wbg-general-settings-styles.php:111
 #: admin/view/partial/wbg-search-settings-content.php:218
-#: admin/view/partial/wbg-single-settings-content.php:189
+#: admin/view/partial/wbg-single-settings-content.php:197
 msgid "Save Settings"
 msgstr "সেটিংস সেভ করুন"
 
@@ -706,20 +714,20 @@ msgstr "বিন্যাস করন"
 msgid "Status:"
 msgstr "অবস্থাঃ"
 
-#: admin/view/wbg-details-settings.php:45
+#: admin/view/wbg-details-settings.php:46
 #: admin/view/wbg-general-settings.php:102
 #: admin/view/wbg-search-settings.php:93
 msgid "Styles Settings"
 msgstr "ডিজাইন বিন্যাস"
 
-#: admin/view/wbg-details-settings.php:56
+#: admin/view/wbg-details-settings.php:57
 #: admin/view/wbg-general-settings.php:112
 #: admin/view/wbg-search-settings.php:103
 #| msgid "Styles Settings"
 msgid "Styles Settings :"
 msgstr "ডিজাইন বিন্যাস"
 
-#: front/view/wbg-single-book.php:207
+#: front/view/wbg-single-book.php:212
 msgid "Tags"
 msgstr "ট্যাগস"
 
@@ -757,6 +765,6 @@ msgstr "বই দেখুন"
 msgid "WBG Books"
 msgstr ""
 
-#: front/view/wbg-front-view.php:349
+#: front/view/wbg-front-view.php:358
 msgid "« "
 msgstr ""

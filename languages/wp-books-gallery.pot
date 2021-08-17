@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP Books Gallery\n"
-"POT-Creation-Date: 2021-07-09 16:48+0600\n"
+"POT-Creation-Date: 2021-07-14 13:06+0600\n"
 "PO-Revision-Date: 2020-10-12 21:14+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -393,7 +393,7 @@ msgstr ""
 #: admin/view/partial/wbg-general-settings-content.php:187
 #: admin/view/partial/wbg-general-settings-styles.php:111
 #: admin/view/partial/wbg-search-settings-content.php:218
-#: admin/view/partial/wbg-single-settings-content.php:189
+#: admin/view/partial/wbg-single-settings-content.php:197
 msgid "Save Settings"
 msgstr ""
 
@@ -631,7 +631,7 @@ msgid "File Size"
 msgstr ""
 
 #: admin/view/partial/wbg-single-settings-content.php:166
-msgid "Display Download / BuyNow Button:"
+msgid "Display Download/BuyNow Button:"
 msgstr ""
 
 #: admin/view/partial/wbg-single-settings-content.php:174
@@ -642,33 +642,37 @@ msgstr ""
 msgid "Description Label:"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:32
+#: admin/view/partial/wbg-single-settings-content.php:189
+msgid "Display Sidebar:"
+msgstr ""
+
+#: admin/view/wbg-details-settings.php:33
 msgid "Book Details Settings"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:44
+#: admin/view/wbg-details-settings.php:45
 #: admin/view/wbg-general-settings.php:101
 #: admin/view/wbg-search-settings.php:92
 msgid "Content Settings"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:45
+#: admin/view/wbg-details-settings.php:46
 #: admin/view/wbg-general-settings.php:102
 #: admin/view/wbg-search-settings.php:93
 msgid "Styles Settings"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:56
+#: admin/view/wbg-details-settings.php:57
 #: admin/view/wbg-general-settings.php:112
 #: admin/view/wbg-search-settings.php:103
 msgid "Styles Settings :"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:57
+#: admin/view/wbg-details-settings.php:58
 msgid "Coming Soon"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:62
+#: admin/view/wbg-details-settings.php:63
 #: admin/view/wbg-general-settings.php:119
 #: admin/view/wbg-search-settings.php:147
 msgid "Content Settings :"
@@ -706,30 +710,33 @@ msgstr ""
 msgid "Books Found!"
 msgstr ""
 
-#: front/view/wbg-front-view.php:269
-msgid "img/noimage.jpg"
-msgstr ""
-
-#: front/view/wbg-front-view.php:269
+#: front/view/wbg-front-view.php:246 front/view/wbg-front-view.php:253
+#: front/view/wbg-front-view.php:256 front/view/wbg-front-view.php:267
+#: front/view/wbg-front-view.php:274 front/view/wbg-front-view.php:278
+#: front/view/wbg-single-book.php:73
 msgid "No Image Available"
 msgstr ""
 
-#: front/view/wbg-front-view.php:349
+#: front/view/wbg-front-view.php:278
+msgid "img/noimage.jpg"
+msgstr ""
+
+#: front/view/wbg-front-view.php:358
 msgid "« "
 msgstr ""
 
-#: front/view/wbg-front-view.php:350
+#: front/view/wbg-front-view.php:359
 msgid " »"
 msgstr ""
 
-#: front/view/wbg-front-view.php:360
+#: front/view/wbg-front-view.php:369
 msgid "No books found."
 msgstr ""
 
-#: front/view/wbg-single-book.php:207
+#: front/view/wbg-single-book.php:212
 msgid "Tags"
 msgstr ""
 
-#: front/view/wbg-single-book.php:250
+#: front/view/wbg-single-book.php:255
 msgid "Back"
 msgstr ""

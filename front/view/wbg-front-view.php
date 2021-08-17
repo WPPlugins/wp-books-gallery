@@ -243,13 +243,17 @@ if ( $wbgBooks->have_posts() ) {
                 <?php
                   if ( $wbgImgUrl ) {
                     ?>
-                    <img src="<?php echo esc_url( $wbgImgUrl ); ?>" alt="No Image Available">
+                    <img src="<?php echo esc_url( $wbgImgUrl ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="200">
                     <?php
                   }
                   else if ( has_post_thumbnail() ) {
-                    the_post_thumbnail( array( 200 ) );
+                    //the_post_thumbnail( array( 200 ) );
+                    $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
+                    ?>
+                    <img src="<?php echo esc_url( $feat_image ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="200">
+                    <?php
                   } else { ?>
-                    <img src="<?php echo esc_attr( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="No Image Available">
+                    <img src="<?php echo esc_attr( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="200">
                   <?php
                   }
                 ?>
@@ -260,13 +264,18 @@ if ( $wbgBooks->have_posts() ) {
 
               if ( $wbgImgUrl ) {
                 ?>
-                <img src="<?php echo esc_url( $wbgImgUrl ); ?>" alt="No Image Available">
+                <img src="<?php echo esc_url( $wbgImgUrl ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="200">
                 <?php
               }
               else if ( has_post_thumbnail() ) {
-                the_post_thumbnail('full');
+                
+                $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
+                  ?>
+                    <img src="<?php echo esc_url( $feat_image ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="200">
+                  <?php
+
               } else { ?>
-                <img src="<?php esc_attr_e( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>">
+                <img src="<?php esc_attr_e( WBG_ASSETS . 'img/noimage.jpg' ); ?>" alt="<?php _e( 'No Image Available', WBG_TXT_DOMAIN ); ?>" width="200">
               <?php
               }
               ?>
