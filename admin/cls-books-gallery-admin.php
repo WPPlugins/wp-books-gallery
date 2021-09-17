@@ -1,5 +1,7 @@
 <?php
-if ( ! defined('ABSPATH') ) exit;
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 include_once WBG_PATH . 'common/wbg-single-settings.php';
 include_once WBG_PATH . 'common/wbg-search-settings.php';
@@ -7,9 +9,9 @@ include_once WBG_PATH . 'common/wbg-search-settings.php';
 /**
 *	Admin Panel Master Class
 */
-class WBG_Admin {
-
-	use Wbg_Single_Settings, Wbg_Search_Settings;
+class WBG_Admin 
+{
+	use Wbg_Core, Wbg_Gallery_Settings_Content, Wbg_Single_Settings, Wbg_Search_Settings;
 
 	private $wbg_version;
 	private $wbg_assets_prefix;
@@ -55,16 +57,6 @@ class WBG_Admin {
 			'wbg-details-settings',
 			array($this, WBG_PRFX . 'details_settings'),
 			7
-		);
-
-		add_submenu_page(
-			$wbg_cpt_menu,
-			__('Help & Usage', WBG_TXT_DOMAIN),
-			__('Help & Usage', WBG_TXT_DOMAIN),
-			'manage_options',
-			'wbg-get-help',
-			array( $this, WBG_PRFX . 'get_help' ),
-			8
 		);
 	}
 
@@ -275,6 +267,16 @@ class WBG_Admin {
 	
 		$tab = isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null;
 		
+		$wbgShowGeneralMessage = false;
+
+		if ( isset( $_POST['updateGeneralSettings'] ) ) {
+
+			$wbgShowGeneralMessage = $this->wbg_set_gallery_settings_content( $_POST );
+
+		}
+
+		$wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
+
 		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'general-settings.php';
 	}
 
@@ -307,11 +309,6 @@ class WBG_Admin {
 		$wbgDetailSettings	= $this->get_single_settings();
 
 		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'details-settings.php';
-	}
-
-	function wbg_get_help() {
-
-		require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'help-usage.php';
 	}
 
 	public static function wbg_display_notification($type, $msg) { 

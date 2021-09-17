@@ -1,4 +1,37 @@
-<?php if ( ! defined('ABSPATH') ) exit; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+if ( isset( $_POST['updateGeneralStyles'] ) ) {
+    
+    $wbgGeneralStylesInfo = array(
+        
+        'wbg_loop_book_border_color'    => isset( $_POST['wbg_loop_book_border_color'] ) ? sanitize_text_field( $_POST['wbg_loop_book_border_color'] ) : '#DDDDDD',
+        'wbg_loop_book_bg_color'        => isset( $_POST['wbg_loop_book_bg_color'] ) ? sanitize_text_field( $_POST['wbg_loop_book_bg_color'] ) : '#FFFFFF',
+        'wbg_download_btn_color'        => isset( $_POST['wbg_download_btn_color'] ) ? sanitize_text_field( $_POST['wbg_download_btn_color'] ) : '#0274be',
+        'wbg_download_btn_font_color'   => isset( $_POST['wbg_download_btn_font_color'] ) ? sanitize_text_field( $_POST['wbg_download_btn_font_color'] ) : '#FFFFFF',
+        'wbg_title_color'               => isset( $_POST['wbg_title_color'] ) ? sanitize_text_field( $_POST['wbg_title_color'] ) : '#242424',
+        'wbg_title_hover_color'         => isset( $_POST['wbg_title_hover_color'] ) ? sanitize_text_field( $_POST['wbg_title_hover_color'] ) : '#999999',
+        'wbg_title_font_size'           => ( isset( $_POST['wbg_title_font_size'] ) && filter_var( $_POST['wbg_title_font_size'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_title_font_size'] : 12,
+        'wbg_description_color'         => isset( $_POST['wbg_description_color'] ) ? sanitize_text_field( $_POST['wbg_description_color'] ) : '#242424',
+        'wbg_description_font_size'     => ( isset( $_POST['wbg_description_font_size'] ) && filter_var( $_POST['wbg_description_font_size'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_description_font_size'] : 12,
+    );
+    
+    $wbgShowGeneralMessage = update_option( 'wbg_general_styles', serialize( $wbgGeneralStylesInfo ) );
+}
+
+$wbgGeneralStyling          = stripslashes_deep( unserialize( get_option('wbg_general_styles') ) );
+$wbg_loop_book_border_color = isset( $wbgGeneralStyling['wbg_loop_book_border_color'] ) ? $wbgGeneralStyling['wbg_loop_book_border_color'] : '#DDDDDD';
+$wbg_loop_book_bg_color     = isset( $wbgGeneralStyling['wbg_loop_book_bg_color'] ) ? $wbgGeneralStyling['wbg_loop_book_bg_color'] : '#FFFFFF';
+$wbg_download_btn_color     = isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be';
+$wbg_download_btn_font_color    = isset( $wbgGeneralStyling['wbg_download_btn_font_color'] ) ? $wbgGeneralStyling['wbg_download_btn_font_color'] : '#FFFFFF';
+$wbg_title_color            = isset( $wbgGeneralStyling['wbg_title_color'] ) ? $wbgGeneralStyling['wbg_title_color'] : '#242424';
+$wbg_title_hover_color      = isset( $wbgGeneralStyling['wbg_title_hover_color'] ) ? $wbgGeneralStyling['wbg_title_hover_color'] : '#999999';
+$wbg_title_font_size        = isset( $wbgGeneralStyling['wbg_title_font_size'] ) ? $wbgGeneralStyling['wbg_title_font_size'] : 12;
+$wbg_description_color      = isset( $wbgGeneralStyling['wbg_description_color'] ) ? $wbgGeneralStyling['wbg_description_color'] : '#242424';
+$wbg_description_font_size  = isset( $wbgGeneralStyling['wbg_description_font_size'] ) ? $wbgGeneralStyling['wbg_description_font_size'] : 12;
+?>
 <form name="wbg_general_style_form" role="form" class="form-horizontal" method="post" action="" id="wbg-general-style-form">
     
     <table class="wbg-general-style-settings-table">

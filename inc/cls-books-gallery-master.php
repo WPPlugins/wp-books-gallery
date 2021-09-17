@@ -1,5 +1,11 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) exit;
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+require_once WBG_PATH . 'common/wbg-core.php';
+require_once WBG_PATH . 'common/gallery-content.php';
+
 /**
  * Our main plugin class
  */

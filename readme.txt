@@ -1,29 +1,30 @@
 === WordPress Books Gallery ===
-Contributors: mhmrajib, hmplugin
+Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library
 Requires at least: 5.0
-Tested up to: 5.7.2
-Stable tag: 2.6
+Tested up to: 5.8.1
+Stable tag: 2.7
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
+WordPress Books Gallery plugin will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
 
 == Description ==
 
-This [WordPress Books Gallery](https://hmplugin.com/wordpress-plugins/wordpress-books-gallery-plugin/) plugin will build a beautiful mobile-friendly Book Store/Gallery in a few minutes.
+[__Live Demo__](https://demo.hmplugin.com/wp-books-gallery/) | [__Upgrade to Pro!__](https://booksgallery.hmplugin.com/) | [__Live Chat__](https://booksgallery.hmplugin.com/) | [__Support__](https://booksgallery.hmplugin.com/contact/)
 
-When you click on a book, it will open with a details page, where you will find Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc. 
+[youtube https://youtu.be/cSZ5cve2Uuw]
+
+= Overview =
+
+**WordPress Books Gallery** is the **Best Books Showcase & Library Plugin for WordPress** which will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
+
+When you click on a book, it will open with a detail page, where you will find Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc. 
 Use the shortcode: [wp_books_gallery] to display your books in your web page.
 
 WordPress Books Gallery is a simple, effective and powerful plugin to showcase your desired Books.
-
-
-<strong> How to use it: </strong>
-
-https://youtu.be/cSZ5cve2Uuw
 
 
 **🌟 Plugin Features:**
@@ -126,6 +127,14 @@ https://youtu.be/nR_3v1TkaZo
 <pre> [wp_books_gallery category="Noble"] </pre>
 
 
+**🌟 Pro Features - Basic Plan:**
+
+* Diisplay All Books
+* Enable Paginnaton
+
+[Get the pro](https://booksgallery.hmplugin.com/)
+
+
 **📋 Translation Ready:**
 
 * POT file included (/languages/)
@@ -141,10 +150,6 @@ https://youtu.be/nR_3v1TkaZo
 **👍 Thanks For Translation:**
 
 * Morovat Guivi - Farsi (Iran)
-
-
-**👨‍💻 Demo / Support/ Live Chat:**
-[WordPress Books Gallery: Demo](https://demo.hmplugin.com/wp-books-gallery/)
 
 
 **👍 Feedback/Rating:**
@@ -195,23 +200,39 @@ Install WordPress Books Gallery as a regular WordPress plugin. Here are differen
 
 == Frequently Asked Questions ==
 
-= I have installed the plugin. What next? =
+= How Can I Display Books? =
+After activating the plugin, you will see “WGB Books” in WordPress Admin Dashboard.
 
-Please go to WGB Books menu, and add your desired books.
+Go to “Add New Book” and add your Books as many as you want.
 
-= Only 10 books are displayed, although there are much more books. How Can I increase them? =
+Now you need to insert the shortcode [wp_books_gallery] at any page through TinyMCE editor.
 
-Well, there is a paid shortcode which will let you do this.
-To get this paid shortcode please contact us in live chat or mail us.
+= Only 10 books are showing, although there are much more books. How Can I increase them? =
+You need to upgrade to the Pro vesion to display molre than 10 books with pagination. If you’re interested to get the Pro, Please go to [Upgrade to Pro!](https://booksgallery.hmplugin.com/) Page.
 
 = How To Display Pagination In Books Gallery? =
-
-Well, there is a paid shortcode which will let you do this.
-To get this paid shortcode please contact us in live chat or mail us.
+You need to upgrade to the Pro vesion to display molre than 10 books with pagination. If you’re interested to get the Pro, Please go to [Upgrade to Pro!](https://booksgallery.hmplugin.com/) Page.
 
 = Book details page is not showing anything. =
-
 Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
+
+= Is the Plugin fully responsive? =
+Yes, this plugin is fully responsive. You can control to show the number of books columns on different devices (Desktop, mobile etc.).
+
+= Do I need coding skills to showcase Books? =
+Not at all! This plugin is very easy to use. No more pain writing any shortcode attributes to display Books on your website. With just a few clicks, you can amazingly showcase your Books using the Shortcode [wp_books_gallery].
+
+= Will it automatically use my existing Books when Upgrade to Pro? =
+Yes. If you already have Books in the free version, you will automatically get the Books to use in the Pro version.
+
+= Should I purchase the Pro version? =
+Pro version includes tons of amazing and useful features. If you’re interested to get the Pro, Please go to [Upgrade to Pro!](https://booksgallery.hmplugin.com/) Page.
+
+= Can I have a Free Trial of that Pro version? =
+Yes you can! Please go to [Upgrade to Pro!](https://booksgallery.hmplugin.com/) Page.
+
+= Is it translation ready? =
+Yes, this plugin is fully Translation ready, supporting .pot language files! You can easily translate into your language with loco translator.
 
 
 == Screenshots ==
@@ -227,6 +248,12 @@ Please go to Settings -> Permalinks. Just Save Changes and refresh the page.
 
 
 == Changelog ==
+
+= 2.7 =
+* Show all books fixed
+* Code optimized/organized
+* CSS improved
+* Freenius integrated
 
 = 2.6 =
 * Bug/Notice error fixed for front image

@@ -9,7 +9,7 @@ include_once WBG_PATH . 'common/wbg-search-settings.php';
 */
 class WBG_Front {
 
-	use Wbg_Single_Settings, Wbg_Search_Settings;
+	use Wbg_Core, Wbg_Gallery_Settings_Content, Wbg_Single_Settings, Wbg_Search_Settings;
 	
 	private $wbg_version;
 
@@ -27,7 +27,7 @@ class WBG_Front {
 							$this->wbg_version,
 							FALSE );
 
-		if ( !wp_script_is( 'jquery' ) ) {
+		if ( ! wp_script_is( 'jquery' ) ) {
 			wp_enqueue_script('jquery');
 		}
 		
@@ -45,6 +45,19 @@ class WBG_Front {
 	
 	function wbg_load_shortcode_view( $attr ) {
 		
+		global $wpdb, $post;
+
+		$wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
+		//print_r( $wpsdGallerySettingsContent );
+		foreach ( $wpsdGallerySettingsContent as $gscKey => $gscValue ) {
+			
+			if ( isset( $wpsdGallerySettingsContent[$gscKey] ) ) {
+
+				${"" . $gscKey}  = $gscValue;
+			
+			}
+		}
+
 		$output = '';
 		ob_start();
 		include WBG_PATH . 'front/view/' . $this->wbg_assets_prefix . 'front-view.php';

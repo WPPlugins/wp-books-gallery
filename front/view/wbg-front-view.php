@@ -1,29 +1,9 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) exit;
-
-global $wpdb, $post;
-
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 // Gallery Settings Content
-$wbgGeneralSettings           = stripslashes_deep( unserialize( get_option('wbg_general_settings') ) );
-$wbgGalleryColumn             = ( $wbgGeneralSettings['wbg_gallary_column'] != '' ) ? $wbgGeneralSettings['wbg_gallary_column'] : 3;
-$wbg_book_cover_width         = isset( $wbgGeneralSettings['wbg_book_cover_width'] ) ? $wbgGeneralSettings['wbg_book_cover_width'] : 'default';
-$wbg_book_image_animation   = isset( $wbgGeneralSettings['wbg_book_image_animation'] ) ? $wbgGeneralSettings['wbg_book_image_animation'] : '';
-$wbg_gallary_column_mobile    = isset( $wbgGeneralSettings['wbg_gallary_column_mobile'] ) ? $wbgGeneralSettings['wbg_gallary_column_mobile'] : 1;
-$wbg_gallary_sorting          = isset( $wbgGeneralSettings['wbg_gallary_sorting'] ) ? $wbgGeneralSettings['wbg_gallary_sorting'] : 'title';
-$wbgTitleLength               = ( $wbgGeneralSettings['wbg_title_length'] != '' ) ? $wbgGeneralSettings['wbg_title_length'] : 4;
-$wbgDetailsExternal           = ( $wbgGeneralSettings['wbg_details_is_external'] == 1 ) ? ' target="_blank"' : '';
-$wbg_display_details_page     = isset( $wbgGeneralSettings['wbg_display_details_page'] ) ? $wbgGeneralSettings['wbg_display_details_page'] : '1';
-$wbg_display_category         = isset( $wbgGeneralSettings['wbg_display_category'] ) ? $wbgGeneralSettings['wbg_display_category'] : '1';
-$wbgCatLbl                    = ( $wbgGeneralSettings['wbg_cat_label_txt'] != '' ) ? $wbgGeneralSettings['wbg_cat_label_txt'] : '';
-$wbg_display_author           = isset( $wbgGeneralSettings['wbg_display_author'] ) ? $wbgGeneralSettings['wbg_display_author'] : '1';
-$wbgAuthorLbl                 = ( $wbgGeneralSettings['wbg_author_label_txt'] != '' ) ? $wbgGeneralSettings['wbg_author_label_txt'] : '';
-$wbg_display_description      = isset( $wbgGeneralSettings['wbg_display_description'] ) ? $wbgGeneralSettings['wbg_display_description'] : '1';
-$wbg_description_length       = isset( $wbgGeneralSettings['wbg_description_length'] ) ? $wbgGeneralSettings['wbg_description_length'] : 20;
-$wbg_display_buynow           = isset( $wbgGeneralSettings['wbg_display_buynow'] ) ? $wbgGeneralSettings['wbg_display_buynow'] : '1';
-$wbg_buynow_btn_txt           = isset( $wbgGeneralSettings['wbg_buynow_btn_txt'] ) ? $wbgGeneralSettings['wbg_buynow_btn_txt'] : 'Button';
-$wbg_books_order              = isset( $wbgGeneralSettings['wbg_books_order'] ) ? $wbgGeneralSettings['wbg_books_order'] : 'ASC';
-$wbg_display_total_books      = isset( $wbgGeneralSettings['wbg_display_total_books'] ) ? $wbgGeneralSettings['wbg_display_total_books'] : '';
-$wbgp_display_book_format     = isset( $wbgSearchSettings['wbgp_display_book_format'] ) ? $wbgSearchSettings['wbgp_display_book_format'] : null;
+$wbg_details_is_external      = $wbg_details_is_external ? ' target="_blank"' : '';
 
 // Gallery Settings Styling
 $wbgGeneralStyling            = stripslashes_deep( unserialize( get_option('wbg_general_styles') ) );
@@ -60,6 +40,7 @@ $wbg_search_year_default        = isset( $wbgSearchSettings['wbg_search_year_def
 $wbg_search_language_default    = isset( $wbgSearchSettings['wbg_search_language_default'] ) ? $wbgSearchSettings['wbg_search_language_default'] : 'All Languages';
 $wbg_display_search_isbn_placeholder    = isset( $wbgSearchSettings['wbg_display_search_isbn_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_isbn_placeholder'] : 'ISBN';
 $wbg_display_search_title_placeholder   = isset( $wbgSearchSettings['wbg_display_search_title_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_title_placeholder'] : 'Book Name';
+$wbgp_display_book_format     = isset( $wbgSearchSettings['wbgp_display_book_format'] ) ? $wbgSearchSettings['wbgp_display_book_format'] : null;
 
 // Search Panel Settings Styles
 $wbgSearchStyles      = stripslashes_deep( unserialize( get_option('wbg_search_styles') ) );
@@ -68,16 +49,11 @@ $wbg_btn_border_color = isset( $wbgSearchStyles['wbg_btn_border_color'] ) ? $wbg
 $wbg_btn_font_color   = isset( $wbgSearchStyles['wbg_btn_font_color'] ) ? $wbgSearchStyles['wbg_btn_font_color'] : '#FFFFFF';
 
 // Shortcoded Options
-$wbgCategory        = isset( $attr['category'] ) ? $attr['category'] : '';
-$wbgDisplay         = isset( $attr['display'] ) ? $attr['display'] : 10;
-$wbgPagination      = isset( $attr['pagination'] ) ? $attr['pagination'] : false;
-$wbgSearch          = isset( $attr['search'] ) ? $attr['search'] : true; // true-false
-$wbg_display_total_books = isset( $attr['total'] ) ? $attr['total'] : 1; // 0-1
-
-// Pagination
-$wbg_display_pagination = isset( $wbgGeneralSettings['wbgp_display_pagination'] ) ? $wbgGeneralSettings['wbgp_display_pagination'] : $wbgPagination;
-$wbgPagination          = $wbg_display_pagination ? true : false;
-$wbgDisplay             = isset( $wbgGeneralSettings['wbgp_books_per_page'] ) ? $wbgGeneralSettings['wbgp_books_per_page'] : $wbgDisplay;
+$wbgCategory              = isset( $attr['category'] ) ? $attr['category'] : '';
+$wbgDisplay               = isset( $attr['display'] ) ? $attr['display'] : $wbg_books_per_page;
+$wbgPagination            = isset( $attr['pagination'] ) ? $attr['pagination'] : $wbg_display_pagination; // true/0
+$wbgSearch                = isset( $attr['search'] ) ? $attr['search'] : true; // true-false
+$wbg_display_total_books  = isset( $attr['display-total'] ) ? $attr['display-total'] : $wbg_display_total_books; // 0-1
 
 if ( is_front_page() ) {
  
@@ -117,12 +93,12 @@ $wbg_front_search_query_array = array(
 $wbgBooksArr = apply_filters( 'wbg_front_search_query_array', $wbg_front_search_query_array );
 
 // If display params found in shortcode
-if( $wbgDisplay != '' ) {
+if ( $wbgDisplay != '' ) {
   $wbgBooksArr['posts_per_page'] = $wbgDisplay;
 }
 
 // If Pagination found in shortcode
-if( $wbgPagination == 'true' ) {
+if ( $wbgPagination ) {
   $wbgBooksArr['paged'] = $wbgPaged;
 }
 
@@ -219,15 +195,19 @@ if ( ( $wbg_display_search_panel ) && ( 'false' !== $wbgSearch ) ) {
 $wbgBooks = new WP_Query( $wbgBooksArr );
 
 if ( $wbgBooks->have_posts() ) { 
- 
+  
   if ( $wbg_display_total_books ) {
+    $wbg_prev_posts = ( $wbgPaged - 1 ) * $wbgBooks->query_vars['posts_per_page'];
+    $wbg_from       = 1 + $wbg_prev_posts;
+    $wbg_to         = count( $wbgBooks->posts ) + $wbg_prev_posts;
+    $wbg_of         = $wbgBooks->found_posts;
     ?>
-    <h2 class="wbg-total-books-title"><?php printf( '%s <strong>%d</strong> %s' , __( 'Total', WBG_TXT_DOMAIN ), $wbgBooks->found_posts, __( 'Books Found!', WBG_TXT_DOMAIN ) ); ?></h2>
+    <h2 class="wbg-total-books-title"><?php _e( 'Showing', WBG_TXT_DOMAIN ); ?> <span><?php printf( '%s-%s of %s', $wbg_from, $wbg_to, $wbg_of ); ?></span> <?php _e( 'Books', WBG_TXT_DOMAIN ); ?></h2>
     <?php
   }
   ?>
 
-  <div class="wbg-main-wrapper <?php echo esc_attr( 'wbg-product-column-' . $wbgGalleryColumn ); ?> <?php echo esc_attr( 'wbg-product-column-mobile-' . $wbg_gallary_column_mobile ); ?>">
+  <div class="wbg-main-wrapper <?php echo esc_attr( 'wbg-product-column-' . $wbg_gallary_column ); ?> <?php echo esc_attr( 'wbg-product-column-mobile-' . $wbg_gallary_column_mobile ); ?>">
       <?php
         while( $wbgBooks->have_posts() ) {
           $wbgBooks->the_post();
@@ -239,7 +219,7 @@ if ( $wbgBooks->have_posts() ) {
             // Book cover and title started
             if ( $wbg_display_details_page ) {
               ?>
-              <a class="wgb-item-link" href="<?php echo esc_url( get_the_permalink( $post->ID ) ); ?>" <?php esc_attr_e( $wbgDetailsExternal ); ?>>
+              <a class="wgb-item-link" href="<?php echo esc_url( get_the_permalink( $post->ID ) ); ?>" <?php esc_attr_e( $wbg_details_is_external ); ?>>
                 <?php
                   if ( $wbgImgUrl ) {
                     ?>
@@ -257,7 +237,7 @@ if ( $wbgBooks->have_posts() ) {
                   <?php
                   }
                 ?>
-                <?php echo wp_trim_words( get_the_title(), $wbgTitleLength, '...' ); ?>
+                <?php echo wp_trim_words( get_the_title(), $wbg_title_length, '...' ); ?>
               </a>
               <?php
             } else {
@@ -279,7 +259,7 @@ if ( $wbgBooks->have_posts() ) {
               <?php
               }
               ?>
-              <h3 class="wgb-item-link"><?php echo wp_trim_words( get_the_title(), $wbgTitleLength, '...' ); ?></h3>
+              <h3 class="wgb-item-link"><?php echo wp_trim_words( get_the_title(), $wbg_title_length, '...' ); ?></h3>
               <?php
             }
             // Book cover and title ended
@@ -299,7 +279,7 @@ if ( $wbgBooks->have_posts() ) {
             
             if( '1' == $wbg_display_category ) { ?>
               <span>
-                  <?php echo esc_html( $wbgCatLbl ); ?>
+                  <?php echo esc_html( $wbg_cat_label_txt ); ?>
                   <?php
                   $wbgCatArray = array();
                   $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array('fields' => 'all') );
@@ -314,7 +294,7 @@ if ( $wbgBooks->have_posts() ) {
               <span>
                   <?php
                   $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
-                  echo (  '' !== $wbgAuthor ) ? esc_html( $wbgAuthorLbl ) . '  ' . esc_html( $wbgAuthor ) : '';
+                  echo (  '' !== $wbgAuthor ) ? esc_html( $wbg_author_label_txt ) . '  ' . esc_html( $wbgAuthor ) : '';
                   ?>
               </span>
             <?php } ?>
@@ -338,33 +318,12 @@ if ( $wbgBooks->have_posts() ) {
         }
       ?>
   </div>
+
   <?php 
-  if ( $wbgPagination == 'true' ) {
-    ?>
-    <div class="wbg-pagination">
-        <?php
-        $wbgTotalPages = $wbgBooks->max_num_pages;
-
-        if ( $wbgTotalPages > 1 ) {
-
-          $wbgPaginateBig = 999999999; // need an unlikely integer
-          $wbgPaginateArgs = array(
-              'base' => str_replace( $wbgPaginateBig, '%#%', esc_url( get_pagenum_link( $wbgPaginateBig ) ) ),
-              'format' => '?page=%#%',
-              'total' => $wbgTotalPages,
-              'current' => max( 1, $wbgPaged ),
-              'end_size' => 1,
-              'mid_size' => 2,
-              'prev_text' => __('« '),
-              'next_text' => __(' »'),
-              'type' => 'list',
-          );
-          echo paginate_links( $wbgPaginateArgs );
-        }
-        ?>
-    </div>
-    <?php 
+  if ( $wbgPagination ) {
+    $this->loop_fotter_content( $wbgBooks->max_num_pages, $wbgPaged );
   }
+
 } else {
   ?><p class="wbg-no-books-found"><?php _e('No books found.', WBG_TXT_DOMAIN); ?></p><?php
 }
