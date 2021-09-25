@@ -1,15 +1,15 @@
-=== WordPress Books Gallery ===
+=== WordPress Books Gallery - Best Books Showcase & Library Plugin ===
 Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
-Tags: book, gallery, store, Books, library
+Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online
 Requires at least: 5.0
-Tested up to: 5.8.1
-Stable tag: 2.7
+Tested up to: 5.8
+Stable tag: 2.8
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-WordPress Books Gallery plugin will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
+WordPress Books Gallery is the Best Books Showcase & Library Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
 
 == Description ==
 
@@ -129,8 +129,16 @@ https://youtu.be/nR_3v1TkaZo
 
 **🌟 Pro Features - Basic Plan:**
 
-* Diisplay All Books
-* Enable Paginnaton
+* Unlimited Books
+* Enable Paginaton
+* Book Cost Type: Free / Premium
+* Display Book Price: Regular and Discount
+* 115 Currency Available
+* Display Price at Gallery Page
+* Two Separate Book Links: Free Download and Buy From
+* Show-Hde Seacrh Panel via Shortcode
+* Display Books of an Author via Shortcode
+
 
 [Get the pro](https://booksgallery.hmplugin.com/)
 
@@ -248,6 +256,12 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 
 == Changelog ==
+
+= 2.8 =
+
+* Usage & Tutorial Page Added
+* Download button Url open in new tab
+* Minor fixing
 
 = 2.7 =
 * Show all books fixed

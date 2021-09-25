@@ -19,7 +19,6 @@ if ( !function_exists( 'wbg_fs' ) ) {
                 'type'           => 'plugin',
                 'public_key'     => 'pk_0a8ec2eb28cd4919f2bed771a51da',
                 'is_premium'     => false,
-                'premium_suffix' => 'Basic',
                 'has_addons'     => false,
                 'has_paid_plans' => true,
                 'trial'          => array(
@@ -27,7 +26,8 @@ if ( !function_exists( 'wbg_fs' ) ) {
                 'is_require_payment' => true,
             ),
                 'menu'           => array(
-                'slug' => 'edit.php?post_type=books',
+                'slug'       => 'edit.php?post_type=books',
+                'first-path' => 'edit.php?post_type=books&page=wbg-get-help',
             ),
                 'is_live'        => true,
             ) );

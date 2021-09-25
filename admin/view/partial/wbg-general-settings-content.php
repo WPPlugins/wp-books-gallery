@@ -367,6 +367,26 @@ if ( wbg_fs()->is_not_paying() ) {
 ?>
             </td>
         </tr>
+        <tr>
+            <th scope="row">
+                <label><?php 
+_e( 'Currency', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+        </tr>
 
         <?php 
 do_action( 'wbg_admin_general_settings_after_display_total_books' );

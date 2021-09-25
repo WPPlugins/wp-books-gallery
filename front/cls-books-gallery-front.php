@@ -1,14 +1,13 @@
 <?php
-if ( ! defined('ABSPATH') ) exit;
-
-include_once WBG_PATH . 'common/wbg-single-settings.php';
-include_once WBG_PATH . 'common/wbg-search-settings.php';
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
-*	Front Master Class
+*	Master Class: Front
 */
-class WBG_Front {
-
+class WBG_Front 
+{
 	use Wbg_Core, Wbg_Gallery_Settings_Content, Wbg_Single_Settings, Wbg_Search_Settings;
 	
 	private $wbg_version;
@@ -21,8 +20,8 @@ class WBG_Front {
 	
 	function wbg_front_assets() {
 		
-		wp_enqueue_style(	'wbg-front-style',
-							WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'front-style.css',
+		wp_enqueue_style(	'wbg-front',
+							WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'front.css',
 							array(),
 							$this->wbg_version,
 							FALSE );
@@ -31,8 +30,8 @@ class WBG_Front {
 			wp_enqueue_script('jquery');
 		}
 		
-		wp_enqueue_script(  'wbg-front-script',
-							WBG_ASSETS . 'js/wbg-front-script.js',
+		wp_enqueue_script(  'wbg-front',
+							WBG_ASSETS . 'js/wbg-front.js',
 							array('jquery'),
 							$this->wbg_version,
 							TRUE );

@@ -1,4 +1,8 @@
-<?php if ( ! defined('ABSPATH') ) exit; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <form name="wbg_search_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-search-settings-form">
     <table class="wbg-search-settings-table">
         <tr class="wbg_display_search_panel">

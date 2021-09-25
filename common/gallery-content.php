@@ -21,7 +21,7 @@ trait Wbg_Gallery_Settings_Content
 
     }
 
-    protected function wbg_get_gallery_settings_content() {
+    public function wbg_get_gallery_settings_content() {
 
         $this->fields   = $this->wbg_gallery_option_fileds_content();
 		$this->settings = stripslashes_deep( unserialize( get_option('wbg_general_settings') ) );
@@ -131,6 +131,11 @@ trait Wbg_Gallery_Settings_Content
                 'name'      => 'wbg_display_pagination',
                 'type'      => 'boolean',
                 'default'   => false,
+            ],
+            [
+                'name'      => 'wbgp_currency',
+                'type'      => 'string',
+                'default'   => 'USD',
             ],
         ];
     }

@@ -1,7 +1,10 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) exit;
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
-* Trait For Search Settings
+* Trait: Search Settings
 */
 trait Wbg_Search_Settings {
 

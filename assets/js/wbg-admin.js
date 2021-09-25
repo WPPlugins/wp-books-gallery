@@ -17,6 +17,19 @@
         changeYear: true,
     });
 
+    $('.wbg-search-settings-table').sortable({
+        items: '.wbg_list_item',
+        opacity: 0.6,
+        cursor: 'move',
+        axis: 'y',
+        update: function() {
+            var order = $(this).sortable('serialize') + '&action=search_item_order';
+            $.post(ajaxurl, order, function() {
+                //alert('test');
+            });
+        }
+    });
+
     $('.wbg-closebtn').on('click', function() {
         this.parentElement.style.display = 'none';
     });
