@@ -241,6 +241,7 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
 
 .wbg-book-single-section {
     width: 100%;
+    max-width: 1200px;
     margin: 80px auto;
     min-height: 100px;
 }

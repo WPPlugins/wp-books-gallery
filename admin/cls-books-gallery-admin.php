@@ -35,7 +35,7 @@ class WBG_Admin
             'manage_options',
             'wbg-general-settings',
             array( $this, WBG_PRFX . 'general_settings' ),
-            5
+            7
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -44,7 +44,7 @@ class WBG_Admin
             'manage_options',
             'wbg-search-panel-settings',
             array( $this, WBG_PRFX . 'search_panel_settings' ),
-            6
+            8
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -53,7 +53,7 @@ class WBG_Admin
             'manage_options',
             'wbg-details-settings',
             array( $this, WBG_PRFX . 'details_settings' ),
-            7
+            9
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -62,7 +62,7 @@ class WBG_Admin
             'manage_options',
             'wbg-get-help',
             array( $this, WBG_PRFX . 'get_help' ),
-            8
+            10
         );
     }
     
@@ -72,8 +72,8 @@ class WBG_Admin
     function wbg_enqueue_assets()
     {
         wp_enqueue_style(
-            $this->wbg_assets_prefix . 'admin-style',
-            WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'admin-style.css',
+            $this->wbg_assets_prefix . 'admin',
+            WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'admin.css',
             array(),
             $this->wbg_version,
             FALSE
@@ -125,7 +125,7 @@ class WBG_Admin
             'description'         => __( 'Description For Books', WBG_TXT_DOMAIN ),
             'labels'              => $labels,
             'supports'            => array( 'title', 'editor', 'thumbnail' ),
-            'public'              => true,
+            'public'              => false,
             'hierarchical'        => true,
             'show_ui'             => true,
             'show_in_menu'        => true,
@@ -186,6 +186,16 @@ class WBG_Admin
             'books',
             'normal',
             'high'
+        );
+        // Changing Featured Image Text
+        remove_meta_box( 'postimagediv', 'books', 'side' );
+        add_meta_box(
+            'postimagediv',
+            __( 'Book Cover Image', WBG_TXT_DOMAIN ),
+            'post_thumbnail_meta_box',
+            'books',
+            'side',
+            'default'
         );
         do_action( 'wbg_add_metaboxes' );
     }

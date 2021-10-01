@@ -27,10 +27,16 @@ if ( isset( $_POST['updateSearchSettings'] ) ) {
         'wbg_search_language_default'   => isset( $_POST['wbg_search_language_default'] ) ? sanitize_text_field( $_POST['wbg_search_language_default'] ) : 'All Languages',
         'wbg_display_search_isbn_placeholder'   => isset( $_POST['wbg_display_search_isbn_placeholder'] ) ? sanitize_text_field( $_POST['wbg_display_search_isbn_placeholder'] ) : 'ISBN',
         'wbg_display_search_title_placeholder'  => isset( $_POST['wbg_display_search_title_placeholder'] ) ? sanitize_text_field( $_POST['wbg_display_search_title_placeholder'] ) : 'Book Name',
+        'wbgp_display_book_format'			=> ( isset( $_POST['wbgp_display_book_format'] ) && filter_var( $_POST['wbgp_display_book_format'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbgp_display_book_format'] : null,
+	    'wbgp_book_format_order'			=> isset( $_POST['wbgp_book_format_order'] ) && filter_var( $_POST['wbgp_book_format_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbgp_book_format_order'] : 'asc',
+		'wbgp_book_format_default_option'	=> isset( $_POST['wbgp_book_format_default_option'] ) ? sanitize_text_field( $_POST['wbgp_book_format_default_option'] ) : null,
+        'wbgp_display_book_series'			=> ( isset( $_POST['wbgp_display_book_series'] ) && filter_var( $_POST['wbgp_display_book_series'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbgp_display_book_series'] : null,
+	    'wbgp_book_series_order'			=> isset( $_POST['wbgp_book_series_order'] ) && filter_var( $_POST['wbgp_book_series_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbgp_book_series_order'] : 'asc',
+		'wbgp_book_series_default_option'	=> isset( $_POST['wbgp_book_series_default_option'] ) ? sanitize_text_field( $_POST['wbgp_book_series_default_option'] ) : null,
     );
     
-    $wbgSearchSettingsInfo  = apply_filters( 'wbg_search_settings', $wbg_search_settings_params, $wbg_search_settings_posts );
-    $wbgShowSearchMessage   = update_option( 'wbg_search_settings', serialize( $wbgSearchSettingsInfo ) );
+    $wbgSearchSettingsInfo  = apply_filters('wbg_search_settings', $wbg_search_settings_params, $wbg_search_settings_posts);
+    $wbgShowSearchMessage   = update_option('wbg_search_settings', $wbgSearchSettingsInfo);
 }
 
 if ( isset( $_POST['updateSearchStyles'] ) ) {
@@ -43,30 +49,6 @@ if ( isset( $_POST['updateSearchStyles'] ) ) {
     
     $wbgShowSearchMessage = update_option( 'wbg_search_styles', serialize( $wbgSearchStylesInfo ) );
 }
-
-// Search Content Settings Data
-$wbgSearchSettings	            = $this->get_search_settings();
-$wbg_display_search_panel       = isset( $wbgSearchSettings['wbg_display_search_panel'] ) ? $wbgSearchSettings['wbg_display_search_panel'] : '1';
-$wbg_display_search_title       = isset( $wbgSearchSettings['wbg_display_search_title'] ) ? $wbgSearchSettings['wbg_display_search_title'] : '1';
-$wbg_display_search_title_placeholder = isset( $wbgSearchSettings['wbg_display_search_title_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_title_placeholder'] : 'Book Name';
-$wbg_display_search_category    = isset( $wbgSearchSettings['wbg_display_search_category'] ) ? $wbgSearchSettings['wbg_display_search_category'] : '1';
-$wbg_display_search_author      = isset( $wbgSearchSettings['wbg_display_search_author'] ) ? $wbgSearchSettings['wbg_display_search_author'] : '1';
-$wbg_display_search_publisher   = isset( $wbgSearchSettings['wbg_display_search_publisher'] ) ? $wbgSearchSettings['wbg_display_search_publisher'] : '1';
-$wbg_search_btn_txt             = isset( $wbgSearchSettings['wbg_search_btn_txt'] ) ? $wbgSearchSettings['wbg_search_btn_txt'] : 'Search Books';
-$wbg_display_category_order     = isset( $wbgSearchSettings['wbg_display_category_order'] ) ? $wbgSearchSettings['wbg_display_category_order'] : 'asc';
-$wbg_display_author_order       = isset( $wbgSearchSettings['wbg_display_author_order'] ) ? $wbgSearchSettings['wbg_display_author_order'] : 'asc';
-$wbg_display_publisher_order    = isset( $wbgSearchSettings['wbg_display_publisher_order'] ) ? $wbgSearchSettings['wbg_display_publisher_order'] : 'asc';
-$wbg_display_search_year        = isset( $wbgSearchSettings['wbg_display_search_year'] ) ? $wbgSearchSettings['wbg_display_search_year'] : '1';
-$wbg_display_year_order         = isset( $wbgSearchSettings['wbg_display_year_order'] ) ? $wbgSearchSettings['wbg_display_year_order'] : 'asc';
-$wbg_display_search_language    = isset( $wbgSearchSettings['wbg_display_search_language'] ) ? $wbgSearchSettings['wbg_display_search_language'] : 1;
-$wbg_display_language_order     = isset( $wbgSearchSettings['wbg_display_language_order'] ) ? $wbgSearchSettings['wbg_display_language_order'] : 'asc';
-$wbg_display_search_isbn        = isset( $wbgSearchSettings['wbg_display_search_isbn'] ) ? $wbgSearchSettings['wbg_display_search_isbn'] : 1;
-$wbg_search_category_default    = isset( $wbgSearchSettings['wbg_search_category_default'] ) ? $wbgSearchSettings['wbg_search_category_default'] : 'All Categories';
-$wbg_search_author_default      = isset( $wbgSearchSettings['wbg_search_author_default'] ) ? $wbgSearchSettings['wbg_search_author_default'] : 'All Authors';
-$wbg_search_publishers_default  = isset( $wbgSearchSettings['wbg_search_publishers_default'] ) ? $wbgSearchSettings['wbg_search_publishers_default'] : 'All Publishers';
-$wbg_search_year_default        = isset( $wbgSearchSettings['wbg_search_year_default'] ) ? $wbgSearchSettings['wbg_search_year_default'] : 'All Years';
-$wbg_search_language_default    = isset( $wbgSearchSettings['wbg_search_language_default'] ) ? $wbgSearchSettings['wbg_search_language_default'] : 'All Languages';
-$wbg_display_search_isbn_placeholder    = isset( $wbgSearchSettings['wbg_display_search_isbn_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_isbn_placeholder'] : 'ISBN';
 
 // Search Style Data
 $wbgSearchStyles                = stripslashes_deep( unserialize( get_option('wbg_search_styles') ) );
@@ -143,9 +125,6 @@ $wbg_btn_font_color             = isset( $wbgSearchStyles['wbg_btn_font_color'] 
                         <?php
                         break;
                     default:
-                        ?>
-                        <h3><?php _e('Content Settings :', WBG_TXT_DOMAIN); ?></h3>
-                        <?php
                         include WBG_PATH . 'admin/view/partial/wbg-search-settings-content.php';
                         break;
                 } 

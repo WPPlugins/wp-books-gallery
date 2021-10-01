@@ -1,224 +1,400 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
+
+if ( !defined( 'ABSPATH' ) ) {
+    exit;
 }
+// Search Content Settings Data
+$wbgSearchSettings = $this->get_search_settings();
+$wbg_display_search_panel = ( isset( $wbgSearchSettings['wbg_display_search_panel'] ) ? $wbgSearchSettings['wbg_display_search_panel'] : '1' );
+$wbg_display_search_title = ( isset( $wbgSearchSettings['wbg_display_search_title'] ) ? $wbgSearchSettings['wbg_display_search_title'] : '1' );
+$wbg_display_search_title_placeholder = ( isset( $wbgSearchSettings['wbg_display_search_title_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_title_placeholder'] : 'Book Name' );
+$wbg_display_search_category = ( isset( $wbgSearchSettings['wbg_display_search_category'] ) ? $wbgSearchSettings['wbg_display_search_category'] : '1' );
+$wbg_display_search_author = ( isset( $wbgSearchSettings['wbg_display_search_author'] ) ? $wbgSearchSettings['wbg_display_search_author'] : '1' );
+$wbg_display_search_publisher = ( isset( $wbgSearchSettings['wbg_display_search_publisher'] ) ? $wbgSearchSettings['wbg_display_search_publisher'] : '1' );
+$wbg_search_btn_txt = ( isset( $wbgSearchSettings['wbg_search_btn_txt'] ) ? $wbgSearchSettings['wbg_search_btn_txt'] : 'Search Books' );
+$wbg_display_category_order = ( isset( $wbgSearchSettings['wbg_display_category_order'] ) ? $wbgSearchSettings['wbg_display_category_order'] : 'asc' );
+$wbg_display_author_order = ( isset( $wbgSearchSettings['wbg_display_author_order'] ) ? $wbgSearchSettings['wbg_display_author_order'] : 'asc' );
+$wbg_display_publisher_order = ( isset( $wbgSearchSettings['wbg_display_publisher_order'] ) ? $wbgSearchSettings['wbg_display_publisher_order'] : 'asc' );
+$wbg_display_search_year = ( isset( $wbgSearchSettings['wbg_display_search_year'] ) ? $wbgSearchSettings['wbg_display_search_year'] : '1' );
+$wbg_display_year_order = ( isset( $wbgSearchSettings['wbg_display_year_order'] ) ? $wbgSearchSettings['wbg_display_year_order'] : 'asc' );
+$wbg_display_search_language = ( isset( $wbgSearchSettings['wbg_display_search_language'] ) ? $wbgSearchSettings['wbg_display_search_language'] : 1 );
+$wbg_display_language_order = ( isset( $wbgSearchSettings['wbg_display_language_order'] ) ? $wbgSearchSettings['wbg_display_language_order'] : 'asc' );
+$wbg_display_search_isbn = ( isset( $wbgSearchSettings['wbg_display_search_isbn'] ) ? $wbgSearchSettings['wbg_display_search_isbn'] : 1 );
+$wbg_search_category_default = ( isset( $wbgSearchSettings['wbg_search_category_default'] ) ? $wbgSearchSettings['wbg_search_category_default'] : 'All Categories' );
+$wbg_search_author_default = ( isset( $wbgSearchSettings['wbg_search_author_default'] ) ? $wbgSearchSettings['wbg_search_author_default'] : 'All Authors' );
+$wbg_search_publishers_default = ( isset( $wbgSearchSettings['wbg_search_publishers_default'] ) ? $wbgSearchSettings['wbg_search_publishers_default'] : 'All Publishers' );
+$wbg_search_year_default = ( isset( $wbgSearchSettings['wbg_search_year_default'] ) ? $wbgSearchSettings['wbg_search_year_default'] : 'All Years' );
+$wbg_search_language_default = ( isset( $wbgSearchSettings['wbg_search_language_default'] ) ? $wbgSearchSettings['wbg_search_language_default'] : 'All Languages' );
+$wbg_display_search_isbn_placeholder = ( isset( $wbgSearchSettings['wbg_display_search_isbn_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_isbn_placeholder'] : 'ISBN' );
+$wbgp_display_book_format = ( isset( $wbgSearchSettings['wbgp_display_book_format'] ) ? $wbgSearchSettings['wbgp_display_book_format'] : null );
+$wbgp_book_format_order = ( isset( $wbgSearchSettings['wbgp_book_format_order'] ) ? $wbgSearchSettings['wbgp_book_format_order'] : 'asc' );
+$wbgp_book_format_default_option = ( isset( $wbgSearchSettings['wbgp_book_format_default_option'] ) ? $wbgSearchSettings['wbgp_book_format_default_option'] : 'All Formates' );
+$wbgp_display_book_series = ( isset( $wbgSearchSettings['wbgp_display_book_series'] ) ? $wbgSearchSettings['wbgp_display_book_series'] : null );
+$wbgp_book_series_order = ( isset( $wbgSearchSettings['wbgp_book_series_order'] ) ? $wbgSearchSettings['wbgp_book_series_order'] : 'asc' );
+$wbgp_book_series_default_option = ( isset( $wbgSearchSettings['wbgp_book_series_default_option'] ) ? $wbgSearchSettings['wbgp_book_series_default_option'] : 'All Series' );
 ?>
 <form name="wbg_search_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-search-settings-form">
     <table class="wbg-search-settings-table">
         <tr class="wbg_display_search_panel">
             <th scope="row" style="text-align: right;">
-                <label for="wbg_display_search_panel"><?php _e('Display Search Panel', WBG_TXT_DOMAIN); ?>?</label>
+                <label for="wbg_display_search_panel"><?php 
+_e( 'Display Search Panel', WBG_TXT_DOMAIN );
+?>?</label>
             </th>
             <td>
-                <input type="checkbox" name="wbg_display_search_panel" class="wbg_display_search_panel" id="wbg_display_search_panel" value="1" <?php echo ( '1' === $wbg_display_search_panel ) ? 'checked' : ''; ?>>
+                <input type="checkbox" name="wbg_display_search_panel" class="wbg_display_search_panel" id="wbg_display_search_panel" value="1" <?php 
+echo  ( '1' === $wbg_display_search_panel ? 'checked' : '' ) ;
+?>>
             </td>
         </tr>
-        <?php
-        $search_dad_list = $this->get_search_items();
-
-        foreach ( $search_dad_list as $search_item ) {
-                
-            if ( 'title' === $search_item ) {
-                ?>
+        <?php 
+$search_dad_list = $this->get_search_items();
+foreach ( $search_dad_list as $search_item ) {
+    //echo $search_item;
+    
+    if ( 'title' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_title">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_title"><?php _e('Search By Book Name', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_title"><?php 
+        _e( 'Display Book Name', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_title" class="wbg_display_search_title" id="wbg_display_search_title" value="1" <?php echo ( '1' === $wbg_display_search_title ) ? 'checked' : ''; ?> >
+                        <input type="checkbox" name="wbg_display_search_title" class="wbg_display_search_title" id="wbg_display_search_title" value="1" <?php 
+        echo  ( '1' === $wbg_display_search_title ? 'checked' : '' ) ;
+        ?> >
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_search_title_placeholder"><?php _e('Placeholder Text', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_search_title_placeholder"><?php 
+        _e( 'Placeholder Text', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_display_search_title_placeholder" placeholder="<?php _e('Book Name', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php esc_attr_e( $wbg_display_search_title_placeholder ); ?>">
+                        <input type="text" name="wbg_display_search_title_placeholder" placeholder="<?php 
+        _e( 'Book Name', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        esc_attr_e( $wbg_display_search_title_placeholder );
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // title ends
-
-            if ( 'isbn' === $search_item ) {
-                ?>
+                <?php 
+    }
+    
+    // title ends
+    
+    if ( 'isbn' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_isbn">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_isbn"><?php _e('Search By ISBN', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_isbn"><?php 
+        _e( 'Display ISBN', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_isbn" class="wbg_display_search_isbn" id="wbg_display_search_isbn" value="1" <?php echo ( $wbg_display_search_isbn ) ? 'checked' : ''; ?>>
+                        <input type="checkbox" name="wbg_display_search_isbn" class="wbg_display_search_isbn" id="wbg_display_search_isbn" value="1" <?php 
+        echo  ( $wbg_display_search_isbn ? 'checked' : '' ) ;
+        ?>>
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_search_isbn_placeholder"><?php _e('Placeholder Text', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_search_isbn_placeholder"><?php 
+        _e( 'Placeholder Text', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_display_search_isbn_placeholder" placeholder="<?php _e('ISBN', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php esc_attr_e( $wbg_display_search_isbn_placeholder ); ?>">
+                        <input type="text" name="wbg_display_search_isbn_placeholder" placeholder="<?php 
+        _e( 'ISBN', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        esc_attr_e( $wbg_display_search_isbn_placeholder );
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // isbn ends
-
-            if ( 'category' === $search_item ) {
-                ?>
+                <?php 
+    }
+    
+    // isbn ends
+    
+    if ( 'category' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_category">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_category"><?php _e('Search By Category', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_category"><?php 
+        _e( 'Display Category', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_category" class="wbg_display_search_category" id="wbg_display_search_category" value="1" <?php echo ( '1' === $wbg_display_search_category ) ? 'checked' : ''; ?> >
+                        <input type="checkbox" name="wbg_display_search_category" class="wbg_display_search_category" id="wbg_display_search_category" value="1" <?php 
+        echo  ( '1' === $wbg_display_search_category ? 'checked' : '' ) ;
+        ?> >
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_category_order"><?php _e('Order By', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_category_order"><?php 
+        _e( 'Order By', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="radio" name="wbg_display_category_order" class="wbg_display_category_order" id="wbg_display_category_order_asc" value="asc" <?php echo ( 'desc' !== $wbg_display_category_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_category_order_asc"><span></span><?php _e( 'Ascending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_category_order" class="wbg_display_category_order" id="wbg_display_category_order_asc" value="asc" <?php 
+        echo  ( 'desc' !== $wbg_display_category_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_category_order_asc"><span></span><?php 
+        _e( 'Ascending', WBG_TXT_DOMAIN );
+        ?></label>
                             &nbsp;&nbsp;
-                        <input type="radio" name="wbg_display_category_order" class="wbg_display_category_order" id="wbg_display_category_order_desc" value="desc" <?php echo ( 'desc' === $wbg_display_category_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_category_order_desc"><span></span><?php _e( 'Descending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_category_order" class="wbg_display_category_order" id="wbg_display_category_order_desc" value="desc" <?php 
+        echo  ( 'desc' === $wbg_display_category_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_category_order_desc"><span></span><?php 
+        _e( 'Descending', WBG_TXT_DOMAIN );
+        ?></label>
                     </td>
                     <th>
-                        <label for="wbg_search_category_default"><?php _e('Default Option', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_search_category_default"><?php 
+        _e( 'Default Option', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_search_category_default" placeholder="<?php _e('All Categories', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php echo esc_attr( $wbg_search_category_default ); ?>">
+                        <input type="text" name="wbg_search_category_default" placeholder="<?php 
+        _e( 'All Categories', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        echo  esc_attr( $wbg_search_category_default ) ;
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // category ends
-
-            if ( 'year' === $search_item ) {
-                ?>
+                <?php 
+    }
+    
+    // category ends
+    
+    if ( 'year' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_year">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_year"><?php _e('Search By Year', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_year"><?php 
+        _e( 'Display Year', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_year" class="wbg_display_search_year" id="wbg_display_search_year" value="1" <?php echo $wbg_display_search_year ? 'checked' : ''; ?> >
+                        <input type="checkbox" name="wbg_display_search_year" class="wbg_display_search_year" id="wbg_display_search_year" value="1" <?php 
+        echo  ( $wbg_display_search_year ? 'checked' : '' ) ;
+        ?> >
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_year_order"><?php _e('Order By', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_year_order"><?php 
+        _e( 'Order By', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="radio" name="wbg_display_year_order" class="wbg_display_year_order" id="wbg_display_year_order_asc" value="asc" <?php echo ( 'desc' !== $wbg_display_year_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_year_order_asc"><span></span><?php _e( 'Ascending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_year_order" class="wbg_display_year_order" id="wbg_display_year_order_asc" value="asc" <?php 
+        echo  ( 'desc' !== $wbg_display_year_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_year_order_asc"><span></span><?php 
+        _e( 'Ascending', WBG_TXT_DOMAIN );
+        ?></label>
                             &nbsp;&nbsp;
-                        <input type="radio" name="wbg_display_year_order" class="wbg_display_year_order" id="wbg_display_year_order_desc" value="desc" <?php echo ( 'desc' === $wbg_display_year_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_year_order_desc"><span></span><?php _e( 'Descending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_year_order" class="wbg_display_year_order" id="wbg_display_year_order_desc" value="desc" <?php 
+        echo  ( 'desc' === $wbg_display_year_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_year_order_desc"><span></span><?php 
+        _e( 'Descending', WBG_TXT_DOMAIN );
+        ?></label>
                     </td>
                     <th>
-                        <label for="wbg_search_year_default"><?php _e('Default Option', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_search_year_default"><?php 
+        _e( 'Default Option', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_search_year_default" placeholder="<?php _e('All Years', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php esc_attr_e( $wbg_search_year_default ); ?>">
+                        <input type="text" name="wbg_search_year_default" placeholder="<?php 
+        _e( 'All Years', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        esc_attr_e( $wbg_search_year_default );
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // year ends
-
-            if ( 'language' === $search_item ) {
-                ?>
+                <?php 
+    }
+    
+    // year ends
+    
+    if ( 'language' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_language">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_language"><?php _e('Search By Language', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_language"><?php 
+        _e( 'Display Language', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_language" class="wbg_display_search_language" id="wbg_display_search_language" value="1" <?php echo $wbg_display_search_language ? 'checked' : ''; ?> >
+                        <input type="checkbox" name="wbg_display_search_language" class="wbg_display_search_language" id="wbg_display_search_language" value="1" <?php 
+        echo  ( $wbg_display_search_language ? 'checked' : '' ) ;
+        ?> >
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_language_order"><?php _e('Order By', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_language_order"><?php 
+        _e( 'Order By', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="radio" name="wbg_display_language_order" class="wbg_display_language_order" id="wbg_display_language_order_asc" value="asc" <?php echo ( 'desc' !== $wbg_display_language_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_language_order_asc"><span></span><?php _e( 'Ascending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_language_order" class="wbg_display_language_order" id="wbg_display_language_order_asc" value="asc" <?php 
+        echo  ( 'desc' !== $wbg_display_language_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_language_order_asc"><span></span><?php 
+        _e( 'Ascending', WBG_TXT_DOMAIN );
+        ?></label>
                             &nbsp;&nbsp;
-                        <input type="radio" name="wbg_display_language_order" class="wbg_display_language_order" id="wbg_display_language_order_desc" value="desc" <?php echo ( 'desc' === $wbg_display_language_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_language_order_desc"><span></span><?php _e( 'Descending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_language_order" class="wbg_display_language_order" id="wbg_display_language_order_desc" value="desc" <?php 
+        echo  ( 'desc' === $wbg_display_language_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_language_order_desc"><span></span><?php 
+        _e( 'Descending', WBG_TXT_DOMAIN );
+        ?></label>
                     </td>
                     <th>
-                        <label for="wbg_search_language_default"><?php _e('Default Option', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_search_language_default"><?php 
+        _e( 'Default Option', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_search_language_default" placeholder="<?php _e('All Languages', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php esc_attr_e( $wbg_search_language_default ); ?>">
+                        <input type="text" name="wbg_search_language_default" placeholder="<?php 
+        _e( 'All Languages', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        esc_attr_e( $wbg_search_language_default );
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // language ends
-            
-            if ( 'author' === $search_item ) {
-                ?>
+                <?php 
+    }
+    
+    // language ends
+    
+    if ( 'author' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_author">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_author"><?php _e('Search By Author', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_author"><?php 
+        _e( 'Display Author', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_author" class="wbg_display_search_author" id="wbg_display_search_author" value="1" <?php echo ( '1' === $wbg_display_search_author ) ? 'checked' : ''; ?> >
+                        <input type="checkbox" name="wbg_display_search_author" class="wbg_display_search_author" id="wbg_display_search_author" value="1" <?php 
+        echo  ( '1' === $wbg_display_search_author ? 'checked' : '' ) ;
+        ?> >
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_author_order"><?php _e('Order By', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_author_order"><?php 
+        _e( 'Order By', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="radio" name="wbg_display_author_order" class="wbg_display_author_order" id="wbg_display_author_order_asc" value="asc" <?php echo ( 'desc' !== $wbg_display_author_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_author_order_asc"><span></span><?php _e( 'Ascending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_author_order" class="wbg_display_author_order" id="wbg_display_author_order_asc" value="asc" <?php 
+        echo  ( 'desc' !== $wbg_display_author_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_author_order_asc"><span></span><?php 
+        _e( 'Ascending', WBG_TXT_DOMAIN );
+        ?></label>
                             &nbsp;&nbsp;
-                        <input type="radio" name="wbg_display_author_order" class="wbg_display_author_order" id="wbg_display_author_order_desc" value="desc" <?php echo ( 'desc' === $wbg_display_author_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_author_order_desc"><span></span><?php _e( 'Descending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_author_order" class="wbg_display_author_order" id="wbg_display_author_order_desc" value="desc" <?php 
+        echo  ( 'desc' === $wbg_display_author_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_author_order_desc"><span></span><?php 
+        _e( 'Descending', WBG_TXT_DOMAIN );
+        ?></label>
                     </td>
                     <th>
-                        <label for="wbg_search_author_default"><?php _e('Default Option', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_search_author_default"><?php 
+        _e( 'Default Option', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_search_author_default" placeholder="<?php _e('All Authors', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php echo esc_attr( $wbg_search_author_default ); ?>">
+                        <input type="text" name="wbg_search_author_default" placeholder="<?php 
+        _e( 'All Authors', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        echo  esc_attr( $wbg_search_author_default ) ;
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // author ends
-
-            if ( 'publisher' === $search_item ) {
-                ?>
+                <?php 
+    }
+    
+    // author ends
+    
+    if ( 'publisher' === $search_item ) {
+        ?>
                 <tr class="wbg_list_item" id="wbg_search_sort_items_publisher">
                     <th scope="row" style="text-align: right;">
-                        <label for="wbg_display_search_publisher"><?php _e('Search By Publisher', WBG_TXT_DOMAIN); ?>?</label>
+                        <label for="wbg_display_search_publisher"><?php 
+        _e( 'Display Publisher', WBG_TXT_DOMAIN );
+        ?>?</label>
                     </th>
                     <td>
-                        <input type="checkbox" name="wbg_display_search_publisher" class="wbg_display_search_publisher" id="wbg_display_search_publisher" value="1" <?php echo ( '1' === $wbg_display_search_publisher ) ? 'checked' : ''; ?> >
+                        <input type="checkbox" name="wbg_display_search_publisher" class="wbg_display_search_publisher" id="wbg_display_search_publisher" value="1" <?php 
+        echo  ( '1' === $wbg_display_search_publisher ? 'checked' : '' ) ;
+        ?> >
                     </td>
                     <th style="text-align: right;">
-                        <label for="wbg_display_publisher_order"><?php _e('Order By', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_display_publisher_order"><?php 
+        _e( 'Order By', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="radio" name="wbg_display_publisher_order" class="wbg_display_publisher_order" id="wbg_display_publisher_order_asc" value="asc" <?php echo ( 'desc' !== $wbg_display_publisher_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_publisher_order_asc"><span></span><?php _e( 'Ascending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_publisher_order" class="wbg_display_publisher_order" id="wbg_display_publisher_order_asc" value="asc" <?php 
+        echo  ( 'desc' !== $wbg_display_publisher_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_publisher_order_asc"><span></span><?php 
+        _e( 'Ascending', WBG_TXT_DOMAIN );
+        ?></label>
                             &nbsp;&nbsp;
-                        <input type="radio" name="wbg_display_publisher_order" class="wbg_display_publisher_order" id="wbg_display_publisher_order_desc" value="desc" <?php echo ( 'desc' === $wbg_display_publisher_order ) ? 'checked' : ''; ?> >
-                        <label for="wbg_display_publisher_order_desc"><span></span><?php _e( 'Descending', WBG_TXT_DOMAIN ); ?></label>
+                        <input type="radio" name="wbg_display_publisher_order" class="wbg_display_publisher_order" id="wbg_display_publisher_order_desc" value="desc" <?php 
+        echo  ( 'desc' === $wbg_display_publisher_order ? 'checked' : '' ) ;
+        ?> >
+                        <label for="wbg_display_publisher_order_desc"><span></span><?php 
+        _e( 'Descending', WBG_TXT_DOMAIN );
+        ?></label>
                     </td>
                     <th>
-                        <label for="wbg_search_publishers_default"><?php _e('Default Option', WBG_TXT_DOMAIN); ?>:</label>
+                        <label for="wbg_search_publishers_default"><?php 
+        _e( 'Default Option', WBG_TXT_DOMAIN );
+        ?>:</label>
                     </th>
                     <td>
-                        <input type="text" name="wbg_search_publishers_default" placeholder="<?php _e('All Publishers', WBG_TXT_DOMAIN); ?>" class="medium-text" value="<?php esc_attr_e( $wbg_search_publishers_default ); ?>">
+                        <input type="text" name="wbg_search_publishers_default" placeholder="<?php 
+        _e( 'All Publishers', WBG_TXT_DOMAIN );
+        ?>" class="medium-text" value="<?php 
+        esc_attr_e( $wbg_search_publishers_default );
+        ?>">
                     </td>
                 </tr>
-                <?php
-            } // publisher ends
+                <?php 
+    }
+    
+    apply_filters( 'wbg_admin_search_load_items', $search_item );
+}
+// foreach ( $search_dad_list as $search_item )
+?>
 
-            apply_filters( 'wbg_admin_search_load_items', $search_item );
-
-        } // foreach ( $search_dad_list as $search_item )
-        ?>
-
-        <?php do_action( 'wbg_admin_search_settings_before_search_button_text' ); ?>
+        <?php 
+do_action( 'wbg_admin_search_settings_before_search_button_text' );
+?>
 
         <tr class="wbg_cat_label_txt">
             <th scope="row" style="text-align: right;">
-                <label for="wbg_search_btn_txt"><?php _e('Search Button Text', WBG_TXT_DOMAIN); ?>:</label>
+                <label for="wbg_search_btn_txt"><?php 
+_e( 'Search Button Text', WBG_TXT_DOMAIN );
+?>:</label>
             </th>
             <td colspan="2">
-                <input type="text" name="wbg_search_btn_txt" placeholder="<?php _e('Search Books', WBG_TXT_DOMAIN); ?>" class="medium-text"
-                    value="<?php esc_attr_e( $wbg_search_btn_txt ); ?>">
+                <input type="text" name="wbg_search_btn_txt" placeholder="<?php 
+_e( 'Search Books', WBG_TXT_DOMAIN );
+?>" class="medium-text"
+                    value="<?php 
+esc_attr_e( $wbg_search_btn_txt );
+?>">
             </td>
         </tr>
     </table>
     
-    <p class="submit"><button id="updateSearchSettings" name="updateSearchSettings" class="button button-primary"><?php _e('Save Settings', WBG_TXT_DOMAIN); ?></button></p>
+    <p class="submit"><button id="updateSearchSettings" name="updateSearchSettings" class="button button-primary"><?php 
+_e( 'Save Settings', WBG_TXT_DOMAIN );
+?></button></p>
 
 </form>

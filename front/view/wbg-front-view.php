@@ -6,7 +6,7 @@ if ( !defined( 'ABSPATH' ) ) {
 // Gallery Settings Content
 $wbg_details_is_external = ( $wbg_details_is_external ? ' target="_blank"' : '' );
 // Gallery Settings Styling
-$wbgGeneralStyling = stripslashes_deep( unserialize( get_option( 'wbg_general_styles' ) ) );
+$wbgGeneralStyling = get_option( 'wbg_general_styles' );
 $wbg_loop_book_border_color = ( isset( $wbgGeneralStyling['wbg_loop_book_border_color'] ) ? $wbgGeneralStyling['wbg_loop_book_border_color'] : '#DDDDDD' );
 $wbg_loop_book_bg_color = ( isset( $wbgGeneralStyling['wbg_loop_book_bg_color'] ) ? $wbgGeneralStyling['wbg_loop_book_bg_color'] : '#FFFFFF' );
 $wbg_download_btn_color = ( isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be' );
@@ -17,7 +17,7 @@ $wbg_title_font_size = ( isset( $wbgGeneralStyling['wbg_title_font_size'] ) ? $w
 $wbg_description_color = ( isset( $wbgGeneralStyling['wbg_description_color'] ) ? $wbgGeneralStyling['wbg_description_color'] : '#242424' );
 $wbg_description_font_size = ( isset( $wbgGeneralStyling['wbg_description_font_size'] ) ? $wbgGeneralStyling['wbg_description_font_size'] : 12 );
 // Search Panel Settings
-$wbgSearchSettings = stripslashes_deep( unserialize( get_option( 'wbg_search_settings' ) ) );
+$wbgSearchSettings = get_option( 'wbg_search_settings' );
 $wbg_display_search_panel = ( isset( $wbgSearchSettings['wbg_display_search_panel'] ) ? $wbgSearchSettings['wbg_display_search_panel'] : '1' );
 $wbg_display_search_title = ( isset( $wbgSearchSettings['wbg_display_search_title'] ) ? $wbgSearchSettings['wbg_display_search_title'] : '1' );
 $wbg_display_search_category = ( isset( $wbgSearchSettings['wbg_display_search_category'] ) ? $wbgSearchSettings['wbg_display_search_category'] : '1' );
@@ -39,9 +39,8 @@ $wbg_search_year_default = ( isset( $wbgSearchSettings['wbg_search_year_default'
 $wbg_search_language_default = ( isset( $wbgSearchSettings['wbg_search_language_default'] ) ? $wbgSearchSettings['wbg_search_language_default'] : 'All Languages' );
 $wbg_display_search_isbn_placeholder = ( isset( $wbgSearchSettings['wbg_display_search_isbn_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_isbn_placeholder'] : 'ISBN' );
 $wbg_display_search_title_placeholder = ( isset( $wbgSearchSettings['wbg_display_search_title_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_title_placeholder'] : 'Book Name' );
-$wbgp_display_book_format = ( isset( $wbgSearchSettings['wbgp_display_book_format'] ) ? $wbgSearchSettings['wbgp_display_book_format'] : null );
 // Search Panel Settings Styles
-$wbgSearchStyles = stripslashes_deep( unserialize( get_option( 'wbg_search_styles' ) ) );
+$wbgSearchStyles = get_option( 'wbg_search_styles' );
 $wbg_btn_color = ( isset( $wbgSearchStyles['wbg_btn_color'] ) ? $wbgSearchStyles['wbg_btn_color'] : '#0274be' );
 $wbg_btn_border_color = ( isset( $wbgSearchStyles['wbg_btn_border_color'] ) ? $wbgSearchStyles['wbg_btn_border_color'] : '#317081' );
 $wbg_btn_font_color = ( isset( $wbgSearchStyles['wbg_btn_font_color'] ) ? $wbgSearchStyles['wbg_btn_font_color'] : '#FFFFFF' );

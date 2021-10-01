@@ -18,10 +18,10 @@ if ( isset( $_POST['updateGeneralStyles'] ) ) {
         'wbg_description_font_size'     => ( isset( $_POST['wbg_description_font_size'] ) && filter_var( $_POST['wbg_description_font_size'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_description_font_size'] : 12,
     );
     
-    $wbgShowGeneralMessage = update_option( 'wbg_general_styles', serialize( $wbgGeneralStylesInfo ) );
+    $wbgShowGeneralMessage = update_option('wbg_general_styles', $wbgGeneralStylesInfo);
 }
 
-$wbgGeneralStyling          = stripslashes_deep( unserialize( get_option('wbg_general_styles') ) );
+$wbgGeneralStyling          = get_option('wbg_general_styles');
 $wbg_loop_book_border_color = isset( $wbgGeneralStyling['wbg_loop_book_border_color'] ) ? $wbgGeneralStyling['wbg_loop_book_border_color'] : '#DDDDDD';
 $wbg_loop_book_bg_color     = isset( $wbgGeneralStyling['wbg_loop_book_bg_color'] ) ? $wbgGeneralStyling['wbg_loop_book_bg_color'] : '#FFFFFF';
 $wbg_download_btn_color     = isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be';

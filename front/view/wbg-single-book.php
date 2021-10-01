@@ -17,7 +17,7 @@ foreach ( $wpsdGallerySettingsContent as $gscKey => $gscValue ) {
 }
 $wbgpCurrencySymbol = $wbg_front_new->wbg_get_currency_symbol( $wbgp_currency );
 // Gallery Settings Styling
-$wbgGeneralStyling = stripslashes_deep( unserialize( get_option( 'wbg_general_styles' ) ) );
+$wbgGeneralStyling = get_option( 'wbg_general_styles' );
 $wbg_download_btn_color = ( isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be' );
 $wbg_download_btn_font_color = ( isset( $wbgGeneralStyling['wbg_download_btn_font_color'] ) ? $wbgGeneralStyling['wbg_download_btn_font_color'] : '#FFFFFF' );
 // Detail Settings
@@ -25,11 +25,11 @@ $wbgDetailSettings = stripslashes_deep( unserialize( get_option( 'wbg_detail_set
 $wbgAuthorInfo = ( isset( $wbgDetailSettings['wbg_author_info'] ) ? $wbgDetailSettings['wbg_author_info'] : 1 );
 $wbgAuthorLabel = ( isset( $wbgDetailSettings['wbg_author_label'] ) ? $wbgDetailSettings['wbg_author_label'] : 'Author' );
 $wbgDisplayCategory = ( isset( $wbgDetailSettings['wbg_display_category'] ) ? $wbgDetailSettings['wbg_display_category'] : 1 );
-$wbgCategoryLabel = ( $wbgDetailSettings['wbg_category_label'] != '' ? $wbgDetailSettings['wbg_category_label'] : 'Category' );
+$wbgCategoryLabel = ( isset( $wbgDetailSettings['wbg_category_label'] ) ? $wbgDetailSettings['wbg_category_label'] : 'Category' );
 $wbgDisplayPublisher = ( isset( $wbgDetailSettings['wbg_display_publisher'] ) ? $wbgDetailSettings['wbg_display_publisher'] : 1 );
-$wbgPublisherLabel = ( $wbgDetailSettings['wbg_publisher_label'] != '' ? $wbgDetailSettings['wbg_publisher_label'] : 'Publisher' );
+$wbgPublisherLabel = ( isset( $wbgDetailSettings['wbg_publisher_label'] ) ? $wbgDetailSettings['wbg_publisher_label'] : 'Publisher' );
 $wbg_display_publish_date = ( isset( $wbgDetailSettings['wbg_display_publish_date'] ) ? $wbgDetailSettings['wbg_display_publish_date'] : 1 );
-$wbg_publish_date_label = ( $wbgDetailSettings['wbg_publish_date_label'] != '' ? $wbgDetailSettings['wbg_publish_date_label'] : 'Published' );
+$wbg_publish_date_label = ( isset( $wbgDetailSettings['wbg_publish_date_label'] ) ? $wbgDetailSettings['wbg_publish_date_label'] : 'Published' );
 $wbg_publish_date_format = ( isset( $wbgDetailSettings['wbg_publish_date_format'] ) ? $wbgDetailSettings['wbg_publish_date_format'] : 'full' );
 $wbg_display_isbn = ( isset( $wbgDetailSettings['wbg_display_isbn'] ) ? $wbgDetailSettings['wbg_display_isbn'] : '1' );
 $wbg_isbn_label = ( isset( $wbgDetailSettings['wbg_isbn_label'] ) ? $wbgDetailSettings['wbg_isbn_label'] : 'ISBN' );
@@ -96,6 +96,8 @@ if ( have_posts() ) {
                     <h5 class="wbg-details-book-title"><?php 
         the_title();
         ?></h5>
+                    <?php 
+        ?>
                     <?php 
         
         if ( 1 == $wbgAuthorInfo ) {
