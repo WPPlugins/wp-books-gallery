@@ -5,8 +5,9 @@ if ( !defined( 'ABSPATH' ) ) {
 }
 require_once WBG_PATH . 'common/wbg-core.php';
 require_once WBG_PATH . 'common/gallery-content.php';
-include_once WBG_PATH . 'common/wbg-single-settings.php';
-include_once WBG_PATH . 'common/wbg-search-settings.php';
+include_once WBG_PATH . 'common/search-content.php';
+include_once WBG_PATH . 'common/search-styles.php';
+include_once WBG_PATH . 'common/single-content.php';
 /**
  * Class: Main
  */

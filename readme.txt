@@ -1,10 +1,10 @@
 === WordPress Books Gallery - Best Books Showcase & Library Plugin ===
 Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
-Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online
+Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.0
 Tested up to: 5.8
-Stable tag: 2.9
+Stable tag: 3.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -13,7 +13,7 @@ WordPress Books Gallery is the Best Books Showcase & Library Plugin for WordPres
 
 == Description ==
 
-[__Live Demo__](https://demo.hmplugin.com/wp-books-gallery/) | [__Upgrade to Pro!__](https://booksgallery.hmplugin.com/) | [__Live Chat__](https://booksgallery.hmplugin.com/) | [__Support__](https://booksgallery.hmplugin.com/contact/)
+[__Live Demo__](https://booksgallery.hmplugin.com/demo/) | [__Upgrade to Pro!__](https://booksgallery.hmplugin.com/) | [__Live Chat__](https://booksgallery.hmplugin.com/) | [__Support__](https://booksgallery.hmplugin.com/contact/)
 
 [youtube https://youtu.be/cSZ5cve2Uuw]
 
@@ -48,7 +48,7 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Can be integrated to WooCommerce and sell Books
 
 
-**✅ Options In Gallery Settings **
+**✅ Options In Gallery Settings**
 
 * Number of showing Gallery columns 2,3 and 4
 * Number of showing Gallery columns in Mobile 1 or 2
@@ -69,7 +69,7 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * BuyNow/Download Button Text/Background Color Option
 
 
-**✅ Options In Search Panel **
+**✅ Options In Search Panel**
 
 * Show/Hide Search Panel
 * Show/Hide Search By Book Name
@@ -89,7 +89,7 @@ WordPress Books Gallery is a simple, effective and powerful plugin to showcase y
 * Set Default Option for Search Dropdown Items
 
 
-**✅ Options In Books Details Settings **
+**✅ Options In Books Details Settings**
 
 * Display Author and Author Label Text
 * Display Category and Category Label Text
@@ -148,7 +148,7 @@ https://youtu.be/nR_3v1TkaZo
 * External Book Cover Image Url
 
 
-[Get the pro](https://booksgallery.hmplugin.com/)
+[Get the pro](https://booksgallery.hmplugin.com/pricing-faq)
 
 
 **📋 Translation Ready:**
@@ -264,6 +264,12 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 
 == Changelog ==
+
+= 3.0 =
+* Search Panel Button Styling Issue fixed
+* Code Reorganized
+* Font-awesome integrated
+* Search Refresh Icon Changed
 
 = 2.9 =
 

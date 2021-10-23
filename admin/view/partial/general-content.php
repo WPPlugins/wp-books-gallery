@@ -404,7 +404,7 @@ _e( 'Shortcode:', WBG_TXT_DOMAIN );
         </tr>
     </table>
     <p class="submit"><button id="updateGeneralSettings" name="updateGeneralSettings"
-            class="button button-primary"><?php 
+            class="button button-primary wbg-button"><?php 
 _e( 'Save Settings', WBG_TXT_DOMAIN );
 ?></button></p>
 </form>

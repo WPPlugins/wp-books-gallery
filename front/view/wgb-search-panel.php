@@ -237,13 +237,13 @@ foreach ( $search_dad_list as $search_item ) {
 
     <div class="wbg-search-item">
       <input type="submit" class="button submit-btn" value="<?php 
-echo  esc_attr( $wbg_search_btn_txt ) ;
+esc_attr_e( $wbg_search_btn_txt );
 ?>">
     </div>
     <div class="wbg-search-item">
       <a href="<?php 
 echo  get_permalink( $post->ID ) ;
-?>" id="wbg-search-refresh"></a>
+?>" class="fa fa-refresh" id="wbg-search-refresh"></a>
     </div>
 
   </div>

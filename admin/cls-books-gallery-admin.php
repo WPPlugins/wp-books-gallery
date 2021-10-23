@@ -11,8 +11,9 @@ class WBG_Admin
     use 
         Wbg_Core,
         Wbg_Gallery_Settings_Content,
-        Wbg_Single_Settings,
-        Wbg_Search_Settings
+        Wbg_Search_Content_Settings,
+        Wbg_Search_Styles_Settings,
+        Wbg_Single_Content_Settings
     ;
     private  $wbg_version ;
     private  $wbg_assets_prefix ;
@@ -71,6 +72,18 @@ class WBG_Admin
      */
     function wbg_enqueue_assets()
     {
+        // You need styling for the datepicker. For simplicity I've linked to Google's hosted jQuery UI CSS.
+        wp_register_style( 'jquery-ui', '//code.jquery.com/ui/1.11.2/themes/smoothness/jquery-ui.css' );
+        wp_enqueue_style( 'jquery-ui' );
+        wp_enqueue_style( 'wp-color-picker' );
+        wp_enqueue_script( 'wp-color-picker' );
+        wp_enqueue_style(
+            $this->wbg_assets_prefix . 'font-awesome',
+            WBG_ASSETS . 'css/font-awesome/css/font-awesome.min.css',
+            array(),
+            $this->wbg_version,
+            FALSE
+        );
         wp_enqueue_style(
             $this->wbg_assets_prefix . 'admin',
             WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'admin.css',
@@ -78,11 +91,6 @@ class WBG_Admin
             $this->wbg_version,
             FALSE
         );
-        // You need styling for the datepicker. For simplicity I've linked to Google's hosted jQuery UI CSS.
-        wp_register_style( 'jquery-ui', '//code.jquery.com/ui/1.11.2/themes/smoothness/jquery-ui.css' );
-        wp_enqueue_style( 'jquery-ui' );
-        wp_enqueue_style( 'wp-color-picker' );
-        wp_enqueue_script( 'wp-color-picker' );
         if ( !wp_script_is( 'jquery' ) ) {
             wp_enqueue_script( 'jquery' );
         }
@@ -125,7 +133,7 @@ class WBG_Admin
             'description'         => __( 'Description For Books', WBG_TXT_DOMAIN ),
             'labels'              => $labels,
             'supports'            => array( 'title', 'editor', 'thumbnail' ),
-            'public'              => false,
+            'public'              => true,
             'hierarchical'        => true,
             'show_ui'             => true,
             'show_in_menu'        => true,
@@ -276,7 +284,18 @@ class WBG_Admin
             return;
         }
         $tab = ( isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null );
-        require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'search-settings.php';
+        $wbgShowMessage = false;
+        // Content
+        if ( isset( $_POST['updateSearchContent'] ) ) {
+            $wbgShowMessage = $this->wbg_set_search_content_settings( $_POST );
+        }
+        $wbgSearchContent = $this->wbg_get_search_content_settings();
+        // Style
+        if ( isset( $_POST['updateSearchStyles'] ) ) {
+            $wbgShowMessage = $this->wbg_set_search_styles_settings( $_POST );
+        }
+        $wbgSearchStyles = $this->wbg_get_search_styles_settings();
+        require_once WBG_PATH . 'admin/view/wbg-search-settings.php';
     }
     
     function wbg_details_settings()
@@ -285,11 +304,11 @@ class WBG_Admin
             return;
         }
         $tab = ( isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null );
-        $wbgShowDetailMessage = false;
-        if ( isset( $_POST['updateDetailSettings'] ) ) {
-            $wbgShowDetailMessage = $this->set_single_settings( $_POST );
+        $wbgShowMessage = false;
+        if ( isset( $_POST['updateDetailsContent'] ) ) {
+            $wbgShowMessage = $this->wbg_set_single_content_settings( $_POST );
         }
-        $wbgDetailSettings = $this->get_single_settings();
+        $wbgDetailsContent = $this->wbg_get_single_content_settings();
         require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'details-settings.php';
     }
     

@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 */
 class WBG_Front 
 {
-	use Wbg_Core, Wbg_Gallery_Settings_Content, Wbg_Single_Settings, Wbg_Search_Settings;
+	use Wbg_Core, Wbg_Gallery_Settings_Content, Wbg_Search_Content_Settings, Wbg_Search_Styles_Settings, Wbg_Single_Content_Settings;
 	
 	private $wbg_version;
 
@@ -19,6 +19,14 @@ class WBG_Front
 	}
 	
 	function wbg_front_assets() {
+		
+		wp_enqueue_style(
+			$this->wbg_assets_prefix . 'font-awesome', 
+			WBG_ASSETS .'css/font-awesome/css/font-awesome.min.css',
+			array(),
+			$this->wbg_version,
+			FALSE
+		);
 		
 		wp_enqueue_style(	'wbg-front',
 							WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'front.css',
@@ -46,8 +54,9 @@ class WBG_Front
 		
 		global $wpdb, $post;
 
+		// Gallery Content
 		$wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
-		//print_r( $wpsdGallerySettingsContent );
+
 		foreach ( $wpsdGallerySettingsContent as $gscKey => $gscValue ) {
 			
 			if ( isset( $wpsdGallerySettingsContent[$gscKey] ) ) {
@@ -55,6 +64,32 @@ class WBG_Front
 				${"" . $gscKey}  = $gscValue;
 			
 			}
+		}
+
+		// Search Content
+		$wbgSearchContent = $this->wbg_get_search_content_settings();
+
+		foreach ( $wbgSearchContent as $sc_name => $sc_value ) {
+
+			if ( isset( $wbgSearchContent[$sc_name] ) ) {
+		
+				${"" . $sc_name} = $sc_value;
+		
+			}
+		
+		}
+
+		// Search Styling
+		$wbgSearchStyles = $this->wbg_get_search_styles_settings();
+		
+		foreach ( $wbgSearchStyles as $ss_name => $ss_value ) {
+
+			if ( isset( $wbgSearchStyles[$ss_name] ) ) {
+
+				${"" . $ss_name} = $ss_value;
+				
+			}
+
 		}
 
 		$output = '';

@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div id="wph-wrap-all" class="wrap wbg-settings-page">
 
     <div class="settings-banner">
-        <h2><?php _e('Books Gallery Settings', WBG_TXT_DOMAIN); ?></h2>
+        <h2><i class="fa fa-book" aria-hidden="true"></i>&nbsp;<?php _e('Gallery Settings', WBG_TXT_DOMAIN); ?></h2>
     </div>
 
     <?php 
@@ -18,27 +18,25 @@ if ( ! defined( 'ABSPATH' ) ) {
     <div class="hmacs-wrap">
 
         <nav class="nav-tab-wrapper">
-            <a href="?post_type=books&page=wbg-general-settings&tab=content" class="nav-tab <?php if ( $tab !== 'styles' ) { ?>nav-tab-active<?php } ?>"><?php _e('Content Settings', WBG_TXT_DOMAIN); ?></a>
-            <a href="?post_type=books&page=wbg-general-settings&tab=styles" class="nav-tab <?php if ( $tab === 'styles' ) { ?>nav-tab-active<?php } ?>"><?php _e('Styles Settings', WBG_TXT_DOMAIN); ?></a>
+            <a href="?post_type=books&page=wbg-general-settings&tab=content" class="nav-tab <?php if ( $tab !== 'styles' ) { ?>nav-tab-active<?php } ?>">
+                <i class="fa fa-cog" aria-hidden="true">&nbsp;</i><?php _e('Content', WBG_TXT_DOMAIN); ?>
+            </a>
+            <a href="?post_type=books&page=wbg-general-settings&tab=styles" class="nav-tab <?php if ( $tab === 'styles' ) { ?>nav-tab-active<?php } ?>">
+                <i class="fa fa-paint-brush" aria-hidden="true"></i>&nbsp;<?php _e('Styles', WBG_TXT_DOMAIN); ?>
+            </a>
         </nav>
 
-        <div class="hmacs_personal_wrap hmacs_personal_help" style="width: 845px; float: left; margin-top: 5px;">
+        <div class="hmacs_personal_wrap hmacs_personal_help" style="width: 75%; float: left;">
             
             <div class="tab-content">
                 <?php 
                 switch ( $tab ) {
                     case 'styles':
-                        ?>
-                        <h3><?php _e('Styles Settings :', WBG_TXT_DOMAIN); ?></h3>
-                        <?php
-                        include_once WBG_PATH . 'admin/view/partial/wbg-general-settings-styles.php';
+                        include_once WBG_PATH . 'admin/view/partial/general-styles.php';
                         break;
 
                     default:
-                        ?>
-                        <h3><?php _e('Content Settings :', WBG_TXT_DOMAIN); ?></h3>
-                        <?php
-                        include_once WBG_PATH . 'admin/view/partial/wbg-general-settings-content.php';
+                        include_once WBG_PATH . 'admin/view/partial/general-content.php';
                         break;
                 } 
                 ?>

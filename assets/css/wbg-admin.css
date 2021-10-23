@@ -20,7 +20,8 @@ table.wbg-search-style-settings-table tr th {
     font-weight: 600;
 }
 
-table.wbg-search-settings-table tr td {
+table.wbg-search-settings-table tr td,
+table.wbg-details-settings-table tr td {
     border: 1px solid #DDD;
     background: #EAEAEA;
 }
@@ -77,6 +78,58 @@ input#wbg_shortcode {
     line-height: 32px;
     padding-bottom: 4px;
     width: 200px;
+}
+
+
+/* Nav Tab */
+
+.settings-banner h2 {
+    color: #5E24DD;
+    font-size: 28px;
+}
+
+.nav-tab-wrapper {
+    border-bottom: 0px solid #5E24DD;
+}
+
+.nav-tab {
+    border: 0px;
+    border-top: 2px solid #5E24DD;
+    border: 1px solid #e5e5e5;
+    background-color: #FFF;
+    color: #5E24DD;
+    padding: 10px 30px;
+    font-size: 16px;
+    border-bottom: 0;
+    margin-left: 0;
+}
+
+.nav-tab:hover {
+    background-color: #5E24DD;
+    color: #FFF;
+    border-bottom: 0px;
+}
+
+.nav-tab-active {
+    background-color: #5E24DD;
+    color: #FFF;
+}
+
+.button.wbg-button,
+.button.wbg-button:active {
+    background: #5E24DD;
+    color: #FFF;
+    border: 0px solid #5E24DD;
+    border-radius: 5px;
+    padding: 6px 20px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.button.wbg-button:hover {
+    border: 1px solid #5E24DD;
+    background: #FFF;
+    color: #5E24DD;
 }
 
 

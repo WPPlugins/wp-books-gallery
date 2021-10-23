@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP Books Gallery\n"
-"POT-Creation-Date: 2021-08-17 21:05+0600\n"
+"POT-Creation-Date: 2021-10-01 22:09+0600\n"
 "PO-Revision-Date: 2020-10-12 21:14+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -22,716 +22,782 @@ msgstr ""
 "X-Poedit-SearchPath-5: admin\n"
 "X-Poedit-SearchPath-6: front\n"
 
-#: admin/cls-books-gallery-admin.php:34 admin/cls-books-gallery-admin.php:35
+#: admin/cls-books-gallery-admin.php:31 admin/cls-books-gallery-admin.php:32
+#: admin/view/wbg-general-settings.php:9
 msgid "Gallery Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:44 admin/cls-books-gallery-admin.php:45
-#: admin/view/wbg-search-settings.php:80
+#: admin/cls-books-gallery-admin.php:41 admin/cls-books-gallery-admin.php:42
+#: admin/view/wbg-search-settings.php:9
 msgid "Search Panel Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:54 admin/cls-books-gallery-admin.php:55
+#: admin/cls-books-gallery-admin.php:51 admin/cls-books-gallery-admin.php:52
 msgid "Book Detail Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:102 front/view/wbg-front-view.php:205
+#: admin/cls-books-gallery-admin.php:61 admin/cls-books-gallery-admin.php:62
+msgid "Usage & Tutorial"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:122 front/view/wbg-front-view.php:191
 msgid "Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:103
+#: admin/cls-books-gallery-admin.php:123
 msgid "Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:104
+#: admin/cls-books-gallery-admin.php:124
 msgid "WBG Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:105
+#: admin/cls-books-gallery-admin.php:125
 msgid "Parent Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:106
+#: admin/cls-books-gallery-admin.php:126
 msgid "All Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:107
+#: admin/cls-books-gallery-admin.php:127
 msgid "View Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:108
+#: admin/cls-books-gallery-admin.php:128
 msgid "Add New Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:109
+#: admin/cls-books-gallery-admin.php:129
 msgid "Add New"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:110
+#: admin/cls-books-gallery-admin.php:130
 msgid "Edit Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:111
+#: admin/cls-books-gallery-admin.php:131
 msgid "Update Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:112
+#: admin/cls-books-gallery-admin.php:132
 msgid "Search Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:113
+#: admin/cls-books-gallery-admin.php:133
 msgid "Not Found"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:114
+#: admin/cls-books-gallery-admin.php:134
 msgid "Not found in Trash"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:118
+#: admin/cls-books-gallery-admin.php:138
 msgid "books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:119
+#: admin/cls-books-gallery-admin.php:139
 msgid "Description For Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:148 admin/cls-books-gallery-admin.php:158
+#: admin/cls-books-gallery-admin.php:168 admin/cls-books-gallery-admin.php:178
 msgid "Book Categories"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:149
+#: admin/cls-books-gallery-admin.php:169
 msgid "Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:150
+#: admin/cls-books-gallery-admin.php:170
 msgid "Search Book Categories"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:151
+#: admin/cls-books-gallery-admin.php:171
 msgid "All Book Categories"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:152
+#: admin/cls-books-gallery-admin.php:172
 msgid "Parent Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:153
+#: admin/cls-books-gallery-admin.php:173
 msgid "Parent Book Category:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:154
+#: admin/cls-books-gallery-admin.php:174
 msgid "Edit Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:155
+#: admin/cls-books-gallery-admin.php:175
 msgid "Update Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:156
+#: admin/cls-books-gallery-admin.php:176
 msgid "Add New Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:157
+#: admin/cls-books-gallery-admin.php:177
 msgid "New Book Category Name"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:179
+#: admin/cls-books-gallery-admin.php:196
+msgid "Search Book Formates"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:197
+msgid "All Book Formates"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:198
+msgid "Parent Book Format"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:199
+msgid "Parent Book Format:"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:200
+msgid "Edit Book Format"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:201
+msgid "Update Book Format"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:202
+msgid "Add New Book Format"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:203
+msgid "New Book Formate"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:204
+msgid "Book Formates"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:221
+msgid "Search Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:222
+msgid "All Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:223
+msgid "Parent Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:224
+msgid "Parent Book Series:"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:225
+msgid "Edit Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:226
+msgid "Update Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:227
+msgid "Add New Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:228
+msgid "New Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:229
+msgid "Book Series"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:251
 msgid "Book Information"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:328
+#: admin/cls-books-gallery-admin.php:262
+msgid "Book Cover Image"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:273
+msgid "Book External Image Url"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:431
 msgid "Set Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:329
+#: admin/cls-books-gallery-admin.php:432
 msgid "Remove Book Cover Here"
 msgstr ""
 
-#: admin/view/partial/wbg-book-information.php:7
-msgid "Author:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:15
-msgid "Publisher:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:27
-msgid "Published On:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:36
-msgid "ISBN:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:44
-msgid "Pages:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:52
-msgid "Country:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:60
-msgid "Language:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:68
-msgid "Dimension:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:76
-msgid "External Url:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:85
-msgid "File Size:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:96
-msgid "Status:"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:100
-msgid "Active"
-msgstr ""
-
-#: admin/view/partial/wbg-book-information.php:103
-msgid "Inactive"
-msgstr ""
-
-#: admin/view/partial/wbg-general-settings-content.php:20
+#: admin/view/partial/general-content.php:20
 msgid "Gallary Columns"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:23
+#: admin/view/partial/general-content.php:23
 msgid "Desktop"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:25
-#: admin/view/partial/wbg-general-settings-content.php:33
+#: admin/view/partial/general-content.php:25
+#: admin/view/partial/general-content.php:33
 msgid "1"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:26
-#: admin/view/partial/wbg-general-settings-content.php:34
+#: admin/view/partial/general-content.php:26
+#: admin/view/partial/general-content.php:34
 msgid "2"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:27
+#: admin/view/partial/general-content.php:27
 msgid "3"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:28
+#: admin/view/partial/general-content.php:28
 msgid "4"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:31
+#: admin/view/partial/general-content.php:31
 msgid "Mobile"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:40
+#: admin/view/partial/general-content.php:40
 msgid "Image Width"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:44
+#: admin/view/partial/general-content.php:44
 msgid "Small"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:47
-#: admin/view/partial/wbg-single-settings-content.php:68
+#: admin/view/partial/general-content.php:47
+#: admin/view/partial/single-content.php:79
 msgid "Full"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:52
+#: admin/view/partial/general-content.php:52
 msgid "Image Animation"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:56
+#: admin/view/partial/general-content.php:56
 msgid "None"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:57
+#: admin/view/partial/general-content.php:57
 msgid "Rotate 360"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:63
+#: admin/view/partial/general-content.php:63
 msgid "Sorting By"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:67
+#: admin/view/partial/general-content.php:67
 msgid "Select One"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:68
+#: admin/view/partial/general-content.php:68
 msgid "Name"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:69
-#: admin/view/partial/wbg-single-settings-content.php:15
+#: admin/view/partial/general-content.php:69
+#: admin/view/partial/wbg-book-information.php:27
 msgid "Author"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:70
+#: admin/view/partial/general-content.php:70
 msgid "Date"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:71
-#: admin/view/partial/wbg-single-settings-content.php:45
+#: admin/view/partial/general-content.php:71
+#: admin/view/partial/wbg-book-information.php:35
 msgid "Publisher"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:72
+#: admin/view/partial/general-content.php:72
+#: admin/view/partial/wbg-book-information.php:46
 msgid "Published On"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:73
-#: admin/view/partial/wbg-single-settings-content.php:130
+#: admin/view/partial/general-content.php:73
+#: admin/view/partial/wbg-book-information.php:78
 msgid "Language"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:74
-#: admin/view/partial/wbg-single-settings-content.php:115
+#: admin/view/partial/general-content.php:74
+#: admin/view/partial/wbg-book-information.php:70
 msgid "Country"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:78
-#: admin/view/partial/wbg-search-settings-content.php:65
-#: admin/view/partial/wbg-search-settings-content.php:94
-#: admin/view/partial/wbg-search-settings-content.php:123
-#: admin/view/partial/wbg-search-settings-content.php:152
-#: admin/view/partial/wbg-search-settings-content.php:181
+#: admin/view/partial/general-content.php:78
+#: admin/view/partial/search-content-settings.php:85
+#: admin/view/partial/search-content-settings.php:114
+#: admin/view/partial/search-content-settings.php:143
+#: admin/view/partial/search-content-settings.php:172
+#: admin/view/partial/search-content-settings.php:201
+#: admin/view/partial/search-content-settings.php:232
+#: admin/view/partial/search-content-settings.php:261
 msgid "Order By"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:82
-#: admin/view/partial/wbg-search-settings-content.php:69
-#: admin/view/partial/wbg-search-settings-content.php:98
-#: admin/view/partial/wbg-search-settings-content.php:127
-#: admin/view/partial/wbg-search-settings-content.php:156
-#: admin/view/partial/wbg-search-settings-content.php:185
+#: admin/view/partial/general-content.php:82
+#: admin/view/partial/search-content-settings.php:89
+#: admin/view/partial/search-content-settings.php:118
+#: admin/view/partial/search-content-settings.php:147
+#: admin/view/partial/search-content-settings.php:176
+#: admin/view/partial/search-content-settings.php:205
+#: admin/view/partial/search-content-settings.php:236
+#: admin/view/partial/search-content-settings.php:265
 msgid "Ascending"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:85
-#: admin/view/partial/wbg-search-settings-content.php:72
-#: admin/view/partial/wbg-search-settings-content.php:101
-#: admin/view/partial/wbg-search-settings-content.php:130
-#: admin/view/partial/wbg-search-settings-content.php:159
-#: admin/view/partial/wbg-search-settings-content.php:188
+#: admin/view/partial/general-content.php:85
+#: admin/view/partial/search-content-settings.php:92
+#: admin/view/partial/search-content-settings.php:121
+#: admin/view/partial/search-content-settings.php:150
+#: admin/view/partial/search-content-settings.php:179
+#: admin/view/partial/search-content-settings.php:208
+#: admin/view/partial/search-content-settings.php:239
+#: admin/view/partial/search-content-settings.php:268
 msgid "Descending"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:91
+#: admin/view/partial/general-content.php:91
 msgid "Enable Book Details Page"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:101
+#: admin/view/partial/general-content.php:101
 msgid "Open Book Details in New Tab"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:110
+#: admin/view/partial/general-content.php:110
 msgid "Title Word Length"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:118
+#: admin/view/partial/general-content.php:118
+#: admin/view/partial/search-content-settings.php:79
+#: admin/view/partial/single-content.php:32
 msgid "Display Category"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:125
+#: admin/view/partial/general-content.php:125
 msgid "Category Label Text"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:128
-#: admin/view/partial/wbg-single-settings-content.php:30
+#: admin/view/partial/general-content.php:128
 msgid "Category"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:134
+#: admin/view/partial/general-content.php:134
+#: admin/view/partial/search-content-settings.php:166
+#: admin/view/partial/single-content.php:17
 msgid "Display Author"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:141
+#: admin/view/partial/general-content.php:141
 msgid "Author Label Text"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:144
+#: admin/view/partial/general-content.php:144
 msgid "By:"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:150
+#: admin/view/partial/general-content.php:150
+#: admin/view/partial/single-content.php:177
 msgid "Display Description"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:157
+#: admin/view/partial/general-content.php:157
 msgid "Description Word Length"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:165
+#: admin/view/partial/general-content.php:165
 msgid "Display Buynow/Download Button"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:172
+#: admin/view/partial/general-content.php:172
 msgid "Button Text"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:175
+#: admin/view/partial/general-content.php:175
 msgid "Download/Buynow"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:181
+#: admin/view/partial/general-content.php:181
 msgid "Display Total Books"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:191
+#: admin/view/partial/general-content.php:191
 msgid "Books Per Page"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:197
-#: admin/view/partial/wbg-general-settings-content.php:217
+#: admin/view/partial/general-content.php:197
+#: admin/view/partial/general-content.php:217
+#: admin/view/partial/general-content.php:238
+#: admin/view/partial/wbg-book-information.php:108
+#: admin/view/partial/wbg-book-information.php:136
+#: admin/view/partial/wbg-book-information.php:160
+#: admin/view/partial/wbg-book-information.php:180
 msgid "Please Upgrade Now!"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:211
+#: admin/view/partial/general-content.php:211
 msgid "Display Pagination"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:235
+#: admin/view/partial/general-content.php:232
+msgid "Currency"
+msgstr ""
+
+#: admin/view/partial/general-content.php:266
 msgid "Shortcode:"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-content.php:243
-#: admin/view/partial/wbg-general-settings-styles.php:144
-#: admin/view/partial/wbg-search-settings-content.php:218
-#: admin/view/partial/wbg-single-settings-content.php:197
+#: admin/view/partial/general-content.php:274
+#: admin/view/partial/general-styles.php:144
+#: admin/view/partial/search-content-settings.php:306
+#: admin/view/partial/search-styles-settings.php:52
+#: admin/view/partial/single-content.php:208
 msgid "Save Settings"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:40
+#: admin/view/partial/general-styles.php:40
 msgid "Book Item:"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:45
+#: admin/view/partial/general-styles.php:45
+#: admin/view/partial/search-styles-settings.php:35
 msgid "Border Color"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:54
+#: admin/view/partial/general-styles.php:54
+#: admin/view/partial/search-styles-settings.php:26
 msgid "Background Color"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:63
+#: admin/view/partial/general-styles.php:63
 msgid "Download Button"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:68
+#: admin/view/partial/general-styles.php:68
 msgid "Button Color"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:77
+#: admin/view/partial/general-styles.php:77
 msgid "Button Font Color"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:86
+#: admin/view/partial/general-styles.php:86
 msgid "Title"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:91
-#: admin/view/partial/wbg-general-settings-styles.php:123
+#: admin/view/partial/general-styles.php:91
+#: admin/view/partial/general-styles.php:123
+#: admin/view/partial/search-styles-settings.php:44
 msgid "Font Color"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:100
+#: admin/view/partial/general-styles.php:100
 msgid "Hover Color"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:109
-#: admin/view/partial/wbg-general-settings-styles.php:132
+#: admin/view/partial/general-styles.php:109
+#: admin/view/partial/general-styles.php:132
 msgid "Font Size"
 msgstr ""
 
-#: admin/view/partial/wbg-general-settings-styles.php:118
-#: admin/view/partial/wbg-single-settings-content.php:183
+#: admin/view/partial/general-styles.php:118
 msgid "Description"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:6
+#: admin/view/partial/search-content-settings.php:21
 msgid "Display Search Panel"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:21
-msgid "Search By Book Name"
+#: admin/view/partial/search-content-settings.php:29
+msgid "Search Items"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:27
-#: admin/view/partial/wbg-search-settings-content.php:46
+#: admin/view/partial/search-content-settings.php:41
+msgid "Display Book Name"
+msgstr ""
+
+#: admin/view/partial/search-content-settings.php:47
+#: admin/view/partial/search-content-settings.php:66
 msgid "Placeholder Text"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:30
+#: admin/view/partial/search-content-settings.php:50
 msgid "Book Name"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:40
-msgid "Search By ISBN"
+#: admin/view/partial/search-content-settings.php:60
+#: admin/view/partial/single-content.php:87
+msgid "Display ISBN"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:49
-#: admin/view/partial/wbg-single-settings-content.php:85
+#: admin/view/partial/search-content-settings.php:69
+#: admin/view/partial/wbg-book-information.php:54
 msgid "ISBN"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:59
-msgid "Search By Category"
-msgstr ""
-
-#: admin/view/partial/wbg-search-settings-content.php:75
-#: admin/view/partial/wbg-search-settings-content.php:104
-#: admin/view/partial/wbg-search-settings-content.php:133
-#: admin/view/partial/wbg-search-settings-content.php:162
-#: admin/view/partial/wbg-search-settings-content.php:191
+#: admin/view/partial/search-content-settings.php:95
+#: admin/view/partial/search-content-settings.php:124
+#: admin/view/partial/search-content-settings.php:153
+#: admin/view/partial/search-content-settings.php:182
+#: admin/view/partial/search-content-settings.php:211
+#: admin/view/partial/search-content-settings.php:242
+#: admin/view/partial/search-content-settings.php:271
 msgid "Default Option"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:78
+#: admin/view/partial/search-content-settings.php:98
 msgid "All Categories"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:88
-msgid "Search By Year"
+#: admin/view/partial/search-content-settings.php:108
+msgid "Display Year"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:107
+#: admin/view/partial/search-content-settings.php:127
 msgid "All Years"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:117
-msgid "Search By Language"
+#: admin/view/partial/search-content-settings.php:137
+#: admin/view/partial/single-content.php:132
+msgid "Display Language"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:136
+#: admin/view/partial/search-content-settings.php:156
 msgid "All Languages"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:146
-msgid "Search By Author"
-msgstr ""
-
-#: admin/view/partial/wbg-search-settings-content.php:165
+#: admin/view/partial/search-content-settings.php:185
 msgid "All Authors"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:175
-msgid "Search By Publisher"
+#: admin/view/partial/search-content-settings.php:195
+#: admin/view/partial/single-content.php:47
+msgid "Display Publisher"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:194
+#: admin/view/partial/search-content-settings.php:214
 msgid "All Publishers"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:209
+#: admin/view/partial/search-content-settings.php:226
+msgid "Display Book Format"
+msgstr ""
+
+#: admin/view/partial/search-content-settings.php:245
+msgid "All Formates"
+msgstr ""
+
+#: admin/view/partial/search-content-settings.php:255
+msgid "Display Series"
+msgstr ""
+
+#: admin/view/partial/search-content-settings.php:274
+msgid "All Series"
+msgstr ""
+
+#: admin/view/partial/search-content-settings.php:292
+#: admin/view/partial/search-styles-settings.php:21
+msgid "Button"
+msgstr ""
+
+#: admin/view/partial/search-content-settings.php:297
 msgid "Search Button Text"
 msgstr ""
 
-#: admin/view/partial/wbg-search-settings-content.php:212
+#: admin/view/partial/search-content-settings.php:300
 msgid "Search Books"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:6
-msgid "Display Author:"
+#: admin/view/partial/single-content.php:23
+msgid "Author Label"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:12
-msgid "Author Label:"
+#: admin/view/partial/single-content.php:38
+msgid "Category Label"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:21
-msgid "Display Category:"
+#: admin/view/partial/single-content.php:53
+msgid "Publisher Label"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:27
-msgid "Category Label:"
+#: admin/view/partial/single-content.php:62
+msgid "Display Publish Date"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:36
-msgid "Display Publisher:"
+#: admin/view/partial/single-content.php:68
+msgid "Publish Date Label"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:42
-msgid "Publisher Label:"
+#: admin/view/partial/single-content.php:75
+msgid "Date Format"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:51
-msgid "Display Publish Date:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:57
-msgid "Publish Date Label:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:60
-msgid "Published"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:64
-msgid "Date Format:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:71
+#: admin/view/partial/single-content.php:82
 msgid "Only Year"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:76
-msgid "Display ISBN:"
+#: admin/view/partial/single-content.php:93
+msgid "ISBN Label"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:82
-msgid "ISBN Label:"
+#: admin/view/partial/single-content.php:102
+msgid "Display Pages"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:91
-msgid "Display Pages:"
+#: admin/view/partial/single-content.php:108
+msgid "Pages Label"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:97
-msgid "Pages Label:"
+#: admin/view/partial/single-content.php:117
+msgid "Display Country"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:100
+#: admin/view/partial/single-content.php:123
+msgid "Country Label"
+msgstr ""
+
+#: admin/view/partial/single-content.php:138
+msgid "Language Label"
+msgstr ""
+
+#: admin/view/partial/single-content.php:147
+msgid "Display Dimension"
+msgstr ""
+
+#: admin/view/partial/single-content.php:153
+msgid "Dimension Label"
+msgstr ""
+
+#: admin/view/partial/single-content.php:162
+msgid "Display File Size"
+msgstr ""
+
+#: admin/view/partial/single-content.php:168
+msgid "File Size Label"
+msgstr ""
+
+#: admin/view/partial/single-content.php:183
+msgid "Description Label"
+msgstr ""
+
+#: admin/view/partial/single-content.php:192
+msgid "Display Download/BuyNow Button"
+msgstr ""
+
+#: admin/view/partial/single-content.php:200
+msgid "Display Sidebar"
+msgstr ""
+
+#: admin/view/partial/wbg-book-information.php:62
 msgid "Pages"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:106
-msgid "Display Country:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:112
-msgid "Country Label:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:121
-msgid "Display Language:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:127
-msgid "Language Label:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:136
-msgid "Display Dimension:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:142
-msgid "Dimension Label:"
-msgstr ""
-
-#: admin/view/partial/wbg-single-settings-content.php:145
+#: admin/view/partial/wbg-book-information.php:86
 msgid "Dimension"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:151
-msgid "Display File Size:"
+#: admin/view/partial/wbg-book-information.php:94
+msgid "Download Link"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:157
-msgid "File Size Label:"
+#: admin/view/partial/wbg-book-information.php:102
+msgid "Buy From Link"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:160
+#: admin/view/partial/wbg-book-information.php:122
 msgid "File Size"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:166
-msgid "Display Download/BuyNow Button:"
+#: admin/view/partial/wbg-book-information.php:130
+msgid "Cost Type"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:174
-msgid "Display Description:"
+#: admin/view/partial/wbg-book-information.php:143
+msgid "Free"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:180
-msgid "Description Label:"
+#: admin/view/partial/wbg-book-information.php:146
+msgid "Premium"
 msgstr ""
 
-#: admin/view/partial/wbg-single-settings-content.php:189
-msgid "Display Sidebar:"
+#: admin/view/partial/wbg-book-information.php:154
+msgid "Regular Price"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:33
-msgid "Book Details Settings"
+#: admin/view/partial/wbg-book-information.php:174
+msgid "Discount Price"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:45
-#: admin/view/wbg-general-settings.php:21 admin/view/wbg-search-settings.php:92
-msgid "Content Settings"
+#: admin/view/partial/wbg-book-information.php:197
+msgid "Status:"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:46
-#: admin/view/wbg-general-settings.php:22 admin/view/wbg-search-settings.php:93
-msgid "Styles Settings"
+#: admin/view/partial/wbg-book-information.php:201
+msgid "Active"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:57
-#: admin/view/wbg-general-settings.php:32
-#: admin/view/wbg-search-settings.php:103
-msgid "Styles Settings :"
+#: admin/view/partial/wbg-book-information.php:204
+msgid "Inactive"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:58
+#: admin/view/wbg-details-settings.php:9
+msgid "Details Settings"
+msgstr ""
+
+#: admin/view/wbg-details-settings.php:22
+#: admin/view/wbg-general-settings.php:22 admin/view/wbg-search-settings.php:22
+msgid "Content"
+msgstr ""
+
+#: admin/view/wbg-details-settings.php:25
+#: admin/view/wbg-general-settings.php:25 admin/view/wbg-search-settings.php:25
+msgid "Styles"
+msgstr ""
+
+#: admin/view/wbg-details-settings.php:36
 msgid "Coming Soon"
 msgstr ""
 
-#: admin/view/wbg-details-settings.php:63
-#: admin/view/wbg-general-settings.php:39
-#: admin/view/wbg-search-settings.php:147
-msgid "Content Settings :"
-msgstr ""
-
-#: admin/view/wbg-general-settings.php:9
-msgid "Books Gallery Settings"
-msgstr ""
-
-#: admin/view/wbg-search-settings.php:108
-msgid "Button:"
-msgstr ""
-
-#: admin/view/wbg-search-settings.php:114
-msgid "Button Color:"
-msgstr ""
-
-#: admin/view/wbg-search-settings.php:123
-msgid "Button Border Color:"
-msgstr ""
-
-#: admin/view/wbg-search-settings.php:132
-msgid "Button Font Color:"
-msgstr ""
-
-#: admin/view/wbg-search-settings.php:140
-msgid "Update Styles"
-msgstr ""
-
-#: front/view/wbg-front-view.php:205
+#: front/view/wbg-front-view.php:191
 msgid "Showing"
 msgstr ""
 
-#: front/view/wbg-front-view.php:226 front/view/wbg-front-view.php:233
-#: front/view/wbg-front-view.php:236 front/view/wbg-front-view.php:247
-#: front/view/wbg-front-view.php:254 front/view/wbg-front-view.php:258
-#: front/view/wbg-single-book.php:73
+#: front/view/wbg-front-view.php:212 front/view/wbg-front-view.php:219
+#: front/view/wbg-front-view.php:222 front/view/wbg-front-view.php:233
+#: front/view/wbg-front-view.php:240 front/view/wbg-front-view.php:244
+#: front/view/wbg-single-book.php:85
 msgid "No Image Available"
 msgstr ""
 
-#: front/view/wbg-front-view.php:258
+#: front/view/wbg-front-view.php:244
 msgid "img/noimage.jpg"
 msgstr ""
 
-#: front/view/wbg-front-view.php:328
+#: front/view/wbg-front-view.php:346 front/view/wbg-single-book.php:297
+msgid "Buy Now"
+msgstr ""
+
+#: front/view/wbg-front-view.php:365
 msgid "No books found."
 msgstr ""
 
-#: front/view/wbg-single-book.php:212
+#: front/view/wbg-single-book.php:111
+msgid "Format"
+msgstr ""
+
+#: front/view/wbg-single-book.php:122
+msgid "Series"
+msgstr ""
+
+#: front/view/wbg-single-book.php:267
 msgid "Tags"
 msgstr ""
 
-#: front/view/wbg-single-book.php:255
+#: front/view/wbg-single-book.php:324
 msgid "Back"
 msgstr ""

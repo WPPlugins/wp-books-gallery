@@ -141,6 +141,6 @@ $wbg_description_font_size  = isset( $wbgGeneralStyling['wbg_description_font_si
 
     </table>
     
-    <p class="submit"><button id="updateGeneralStyles" name="updateGeneralStyles" class="button button-primary"><?php _e('Save Settings', WBG_TXT_DOMAIN); ?></button></p>
+    <p class="submit"><button id="updateGeneralStyles" name="updateGeneralStyles" class="button button-primary wbg-button"><?php _e('Save Settings', WBG_TXT_DOMAIN); ?></button></p>
 
 </form>

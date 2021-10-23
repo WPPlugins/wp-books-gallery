@@ -1,69 +1,16 @@
 <?php
-$wbgShowSearchMessage = false;
-
-if ( isset( $_POST['updateSearchSettings'] ) ) {
-    
-    $wbg_search_settings_posts = $_POST;
-
-    $wbg_search_settings_params = array(
-        'wbg_display_search_panel'      => ( isset( $_POST['wbg_display_search_panel'] ) && filter_var( $_POST['wbg_display_search_panel'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_panel'] : '',
-        'wbg_display_search_title'      => ( isset( $_POST['wbg_display_search_title'] ) && filter_var( $_POST['wbg_display_search_title'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_title'] : '',
-        'wbg_display_search_category'   => ( isset( $_POST['wbg_display_search_category'] ) && filter_var( $_POST['wbg_display_search_category'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_category'] : '',
-        'wbg_display_search_author'     => ( isset( $_POST['wbg_display_search_author'] ) && filter_var( $_POST['wbg_display_search_author'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_author'] : '',
-        'wbg_display_search_publisher'  => ( isset( $_POST['wbg_display_search_publisher'] ) && filter_var( $_POST['wbg_display_search_publisher'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_publisher'] : '',
-        'wbg_search_btn_txt'            => isset( $_POST['wbg_search_btn_txt'] ) ? sanitize_text_field( $_POST['wbg_search_btn_txt'] ) : 'Search Books',
-        'wbg_display_category_order'    => isset( $_POST['wbg_display_category_order'] ) && filter_var( $_POST['wbg_display_category_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_display_category_order'] : 'asc',
-        'wbg_display_author_order'      => isset( $_POST['wbg_display_author_order'] ) && filter_var( $_POST['wbg_display_author_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_display_author_order'] : 'asc',
-        'wbg_display_publisher_order'   => isset( $_POST['wbg_display_publisher_order'] ) && filter_var( $_POST['wbg_display_publisher_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_display_publisher_order'] : 'asc',
-        'wbg_display_search_year'       => ( isset( $_POST['wbg_display_search_year'] ) && filter_var( $_POST['wbg_display_search_year'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_year'] : '',
-        'wbg_display_year_order'        => isset( $_POST['wbg_display_year_order'] ) && filter_var( $_POST['wbg_display_year_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_display_year_order'] : 'asc',
-        'wbg_display_search_language'   => ( isset( $_POST['wbg_display_search_language'] ) && filter_var( $_POST['wbg_display_search_language'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_language'] : '',
-        'wbg_display_language_order'    => isset( $_POST['wbg_display_language_order'] ) && filter_var( $_POST['wbg_display_language_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_display_language_order'] : 'asc',
-        'wbg_display_search_isbn'       => ( isset( $_POST['wbg_display_search_isbn'] ) && filter_var( $_POST['wbg_display_search_isbn'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbg_display_search_isbn'] : '',
-        'wbg_search_category_default'   => isset( $_POST['wbg_search_category_default'] ) ? sanitize_text_field( $_POST['wbg_search_category_default'] ) : 'All Categories',
-        'wbg_search_author_default'     => isset( $_POST['wbg_search_author_default'] ) ? sanitize_text_field( $_POST['wbg_search_author_default'] ) : 'All Authors',
-        'wbg_search_publishers_default' => isset( $_POST['wbg_search_publishers_default'] ) ? sanitize_text_field( $_POST['wbg_search_publishers_default'] ) : 'All Publishers',
-        'wbg_search_year_default'       => isset( $_POST['wbg_search_year_default'] ) ? sanitize_text_field( $_POST['wbg_search_year_default'] ) : 'All Years',
-        'wbg_search_language_default'   => isset( $_POST['wbg_search_language_default'] ) ? sanitize_text_field( $_POST['wbg_search_language_default'] ) : 'All Languages',
-        'wbg_display_search_isbn_placeholder'   => isset( $_POST['wbg_display_search_isbn_placeholder'] ) ? sanitize_text_field( $_POST['wbg_display_search_isbn_placeholder'] ) : 'ISBN',
-        'wbg_display_search_title_placeholder'  => isset( $_POST['wbg_display_search_title_placeholder'] ) ? sanitize_text_field( $_POST['wbg_display_search_title_placeholder'] ) : 'Book Name',
-        'wbgp_display_book_format'			=> ( isset( $_POST['wbgp_display_book_format'] ) && filter_var( $_POST['wbgp_display_book_format'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbgp_display_book_format'] : null,
-	    'wbgp_book_format_order'			=> isset( $_POST['wbgp_book_format_order'] ) && filter_var( $_POST['wbgp_book_format_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbgp_book_format_order'] : 'asc',
-		'wbgp_book_format_default_option'	=> isset( $_POST['wbgp_book_format_default_option'] ) ? sanitize_text_field( $_POST['wbgp_book_format_default_option'] ) : null,
-        'wbgp_display_book_series'			=> ( isset( $_POST['wbgp_display_book_series'] ) && filter_var( $_POST['wbgp_display_book_series'], FILTER_SANITIZE_NUMBER_INT ) ) ? $_POST['wbgp_display_book_series'] : null,
-	    'wbgp_book_series_order'			=> isset( $_POST['wbgp_book_series_order'] ) && filter_var( $_POST['wbgp_book_series_order'], FILTER_SANITIZE_STRING ) ? $_POST['wbgp_book_series_order'] : 'asc',
-		'wbgp_book_series_default_option'	=> isset( $_POST['wbgp_book_series_default_option'] ) ? sanitize_text_field( $_POST['wbgp_book_series_default_option'] ) : null,
-    );
-    
-    $wbgSearchSettingsInfo  = apply_filters('wbg_search_settings', $wbg_search_settings_params, $wbg_search_settings_posts);
-    $wbgShowSearchMessage   = update_option('wbg_search_settings', $wbgSearchSettingsInfo);
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
 }
-
-if ( isset( $_POST['updateSearchStyles'] ) ) {
-    
-    $wbgSearchStylesInfo = array(
-        'wbg_btn_color'                 => isset( $_POST['wbg_btn_color'] ) ? sanitize_text_field( $_POST['wbg_btn_color'] ) : '#0274be',
-        'wbg_btn_border_color'          => isset( $_POST['wbg_btn_border_color'] ) ? sanitize_text_field( $_POST['wbg_btn_border_color'] ) : '#317081',
-        'wbg_btn_font_color'            => isset( $_POST['wbg_btn_font_color'] ) ? sanitize_text_field( $_POST['wbg_btn_font_color'] ) : '#FFFFFF',
-    );
-    
-    $wbgShowSearchMessage = update_option( 'wbg_search_styles', serialize( $wbgSearchStylesInfo ) );
-}
-
-// Search Style Data
-$wbgSearchStyles                = stripslashes_deep( unserialize( get_option('wbg_search_styles') ) );
-$wbg_btn_color                  = isset( $wbgSearchStyles['wbg_btn_color'] ) ? $wbgSearchStyles['wbg_btn_color'] : '#0274be';
-$wbg_btn_border_color           = isset( $wbgSearchStyles['wbg_btn_border_color'] ) ? $wbgSearchStyles['wbg_btn_border_color'] : '#317081';
-$wbg_btn_font_color             = isset( $wbgSearchStyles['wbg_btn_font_color'] ) ? $wbgSearchStyles['wbg_btn_font_color'] : '#FFFFFF';
 ?>
 <div id="wph-wrap-all" class="wrap wbg-search-panel-settings">
     
     <div class="settings-banner">
-        <h2><?php esc_html_e('Search Panel Settings', WBG_TXT_DOMAIN); ?></h2>
+        <h2><i class="fa fa-cogs" aria-hidden="true"></i>&nbsp;<?php _e('Search Panel Settings', WBG_TXT_DOMAIN); ?></h2>
     </div>
 
     <?php 
-        if ( $wbgShowSearchMessage ) {
+        if ( $wbgShowMessage ) {
             $this->wbg_display_notification('success', 'Your information updated successfully.');
         }
     ?>
@@ -71,61 +18,24 @@ $wbg_btn_font_color             = isset( $wbgSearchStyles['wbg_btn_font_color'] 
     <div class="hmacs-wrap">
 
         <nav class="nav-tab-wrapper">
-            <a href="?post_type=books&page=wbg-search-panel-settings&tab=settings" class="nav-tab <?php if ( $tab != 'styles' ) { ?>nav-tab-active<?php } ?>"><?php _e('Content Settings', WBG_TXT_DOMAIN); ?></a>
-            <a href="?post_type=books&page=wbg-search-panel-settings&tab=styles" class="nav-tab <?php if ( $tab === 'styles' ) { ?>nav-tab-active<?php } ?>"><?php _e('Styles Settings', WBG_TXT_DOMAIN); ?></a>
+            <a href="?post_type=books&page=wbg-search-panel-settings&tab=content" class="nav-tab <?php if ( $tab != 'styles' ) { ?>nav-tab-active<?php } ?>">
+                <i class="fa fa-cog" aria-hidden="true"></i>&nbsp;<?php _e('Content', WBG_TXT_DOMAIN); ?>
+            </a>
+            <a href="?post_type=books&page=wbg-search-panel-settings&tab=styles" class="nav-tab <?php if ( $tab === 'styles' ) { ?>nav-tab-active<?php } ?>">
+                <i class="fa fa-paint-brush" aria-hidden="true"></i>&nbsp;<?php _e('Styles', WBG_TXT_DOMAIN); ?>
+            </a>
         </nav>
 
-        <div class="hmacs_personal_wrap hmacs_personal_help" style="width: 895px; float: left; margin-top: 5px;">
+        <div class="hmacs_personal_wrap hmacs_personal_help" style="width: 75%; float: left;">
             
             <div class="tab-content">
                 <?php 
                 switch ( $tab ) {
                     case 'styles':
-                        ?>
-                        <h3><?php _e('Styles Settings :', WBG_TXT_DOMAIN); ?></h3>
-                        <form name="wbg_search_style_form" role="form" class="form-horizontal" method="post" action="" id="wbg-search-style-form">
-                            <table class="wbg-search-style-settings-table">
-                                <tr class="wbg_btn_color">
-                                    <th scope="row" colspan="2">
-                                        <label for="button_style_panel"><?php esc_html_e('Button:', WBG_TXT_DOMAIN); ?></label>
-                                        <hr>
-                                    </th>
-                                </tr>
-                                <tr class="wbg_btn_color">
-                                    <th scope="row">
-                                        <label for="wbg_btn_color"><?php esc_html_e('Button Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_btn_color" id="wbg_btn_color" value="<?php echo esc_attr( $wbg_btn_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_btn_border_color">
-                                    <th scope="row">
-                                        <label for="wbg_btn_border_color"><?php esc_html_e('Button Border Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_btn_border_color" id="wbg_btn_border_color" value="<?php echo esc_attr( $wbg_btn_border_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                                <tr class="wbg_btn_font_color">
-                                    <th scope="row">
-                                        <label for="wbg_btn_font_color"><?php esc_html_e('Button Font Color:', WBG_TXT_DOMAIN); ?></label>
-                                    </th>
-                                    <td>
-                                        <input class="wbg-wp-color" type="text" name="wbg_btn_font_color" id="wbg_btn_font_color" value="<?php echo esc_attr( $wbg_btn_font_color ); ?>">
-                                        <div id="colorpicker"></div>
-                                    </td>
-                                </tr>
-                            </table>
-                            <p class="submit"><button id="updateSearchStyles" name="updateSearchStyles" class="button button-primary"><?php esc_attr_e('Update Styles', WBG_TXT_DOMAIN); ?></button></p>
-
-                        </form>
-                        <?php
+                        include WBG_PATH . 'admin/view/partial/search-styles-settings.php';
                         break;
                     default:
-                        include WBG_PATH . 'admin/view/partial/wbg-search-settings-content.php';
+                        include WBG_PATH . 'admin/view/partial/search-content-settings.php';
                         break;
                 } 
                 ?>

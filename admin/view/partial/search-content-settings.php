@@ -3,35 +3,12 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
-// Search Content Settings Data
-$wbgSearchSettings = $this->get_search_settings();
-$wbg_display_search_panel = ( isset( $wbgSearchSettings['wbg_display_search_panel'] ) ? $wbgSearchSettings['wbg_display_search_panel'] : '1' );
-$wbg_display_search_title = ( isset( $wbgSearchSettings['wbg_display_search_title'] ) ? $wbgSearchSettings['wbg_display_search_title'] : '1' );
-$wbg_display_search_title_placeholder = ( isset( $wbgSearchSettings['wbg_display_search_title_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_title_placeholder'] : 'Book Name' );
-$wbg_display_search_category = ( isset( $wbgSearchSettings['wbg_display_search_category'] ) ? $wbgSearchSettings['wbg_display_search_category'] : '1' );
-$wbg_display_search_author = ( isset( $wbgSearchSettings['wbg_display_search_author'] ) ? $wbgSearchSettings['wbg_display_search_author'] : '1' );
-$wbg_display_search_publisher = ( isset( $wbgSearchSettings['wbg_display_search_publisher'] ) ? $wbgSearchSettings['wbg_display_search_publisher'] : '1' );
-$wbg_search_btn_txt = ( isset( $wbgSearchSettings['wbg_search_btn_txt'] ) ? $wbgSearchSettings['wbg_search_btn_txt'] : 'Search Books' );
-$wbg_display_category_order = ( isset( $wbgSearchSettings['wbg_display_category_order'] ) ? $wbgSearchSettings['wbg_display_category_order'] : 'asc' );
-$wbg_display_author_order = ( isset( $wbgSearchSettings['wbg_display_author_order'] ) ? $wbgSearchSettings['wbg_display_author_order'] : 'asc' );
-$wbg_display_publisher_order = ( isset( $wbgSearchSettings['wbg_display_publisher_order'] ) ? $wbgSearchSettings['wbg_display_publisher_order'] : 'asc' );
-$wbg_display_search_year = ( isset( $wbgSearchSettings['wbg_display_search_year'] ) ? $wbgSearchSettings['wbg_display_search_year'] : '1' );
-$wbg_display_year_order = ( isset( $wbgSearchSettings['wbg_display_year_order'] ) ? $wbgSearchSettings['wbg_display_year_order'] : 'asc' );
-$wbg_display_search_language = ( isset( $wbgSearchSettings['wbg_display_search_language'] ) ? $wbgSearchSettings['wbg_display_search_language'] : 1 );
-$wbg_display_language_order = ( isset( $wbgSearchSettings['wbg_display_language_order'] ) ? $wbgSearchSettings['wbg_display_language_order'] : 'asc' );
-$wbg_display_search_isbn = ( isset( $wbgSearchSettings['wbg_display_search_isbn'] ) ? $wbgSearchSettings['wbg_display_search_isbn'] : 1 );
-$wbg_search_category_default = ( isset( $wbgSearchSettings['wbg_search_category_default'] ) ? $wbgSearchSettings['wbg_search_category_default'] : 'All Categories' );
-$wbg_search_author_default = ( isset( $wbgSearchSettings['wbg_search_author_default'] ) ? $wbgSearchSettings['wbg_search_author_default'] : 'All Authors' );
-$wbg_search_publishers_default = ( isset( $wbgSearchSettings['wbg_search_publishers_default'] ) ? $wbgSearchSettings['wbg_search_publishers_default'] : 'All Publishers' );
-$wbg_search_year_default = ( isset( $wbgSearchSettings['wbg_search_year_default'] ) ? $wbgSearchSettings['wbg_search_year_default'] : 'All Years' );
-$wbg_search_language_default = ( isset( $wbgSearchSettings['wbg_search_language_default'] ) ? $wbgSearchSettings['wbg_search_language_default'] : 'All Languages' );
-$wbg_display_search_isbn_placeholder = ( isset( $wbgSearchSettings['wbg_display_search_isbn_placeholder'] ) ? $wbgSearchSettings['wbg_display_search_isbn_placeholder'] : 'ISBN' );
-$wbgp_display_book_format = ( isset( $wbgSearchSettings['wbgp_display_book_format'] ) ? $wbgSearchSettings['wbgp_display_book_format'] : null );
-$wbgp_book_format_order = ( isset( $wbgSearchSettings['wbgp_book_format_order'] ) ? $wbgSearchSettings['wbgp_book_format_order'] : 'asc' );
-$wbgp_book_format_default_option = ( isset( $wbgSearchSettings['wbgp_book_format_default_option'] ) ? $wbgSearchSettings['wbgp_book_format_default_option'] : 'All Formates' );
-$wbgp_display_book_series = ( isset( $wbgSearchSettings['wbgp_display_book_series'] ) ? $wbgSearchSettings['wbgp_display_book_series'] : null );
-$wbgp_book_series_order = ( isset( $wbgSearchSettings['wbgp_book_series_order'] ) ? $wbgSearchSettings['wbgp_book_series_order'] : 'asc' );
-$wbgp_book_series_default_option = ( isset( $wbgSearchSettings['wbgp_book_series_default_option'] ) ? $wbgSearchSettings['wbgp_book_series_default_option'] : 'All Series' );
+//print_r( $wbgSearchContent );
+foreach ( $wbgSearchContent as $option_name => $option_value ) {
+    if ( isset( $wbgSearchContent[$option_name] ) ) {
+        ${"" . $option_name} = $option_value;
+    }
+}
 ?>
 <form name="wbg_search_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-search-settings-form">
     <table class="wbg-search-settings-table">
@@ -46,6 +23,13 @@ _e( 'Display Search Panel', WBG_TXT_DOMAIN );
 echo  ( '1' === $wbg_display_search_panel ? 'checked' : '' ) ;
 ?>>
             </td>
+        </tr>
+        <tr>
+            <th scope="row" colspan="6">
+                <hr><span>&nbsp;<?php 
+_e( 'Search Items', WBG_TXT_DOMAIN );
+?></span><hr>
+            </th>
         </tr>
         <?php 
 $search_dad_list = $this->get_search_items();
@@ -376,6 +360,14 @@ foreach ( $search_dad_list as $search_item ) {
 do_action( 'wbg_admin_search_settings_before_search_button_text' );
 ?>
 
+        
+        <tr>
+            <th scope="row" colspan="6">
+                <hr><span>&nbsp;<?php 
+_e( 'Button', WBG_TXT_DOMAIN );
+?></span><hr>
+            </th>
+        </tr>
         <tr class="wbg_cat_label_txt">
             <th scope="row" style="text-align: right;">
                 <label for="wbg_search_btn_txt"><?php 
@@ -393,7 +385,7 @@ esc_attr_e( $wbg_search_btn_txt );
         </tr>
     </table>
     
-    <p class="submit"><button id="updateSearchSettings" name="updateSearchSettings" class="button button-primary"><?php 
+    <p class="submit"><button id="updateSearchContent" name="updateSearchContent" class="button button-primary wbg-button"><?php 
 _e( 'Save Settings', WBG_TXT_DOMAIN );
 ?></button></p>
 

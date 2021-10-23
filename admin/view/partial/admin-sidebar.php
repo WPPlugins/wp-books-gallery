@@ -1,4 +1,9 @@
-<div class="hmacs-admin-sidebar" style="width: 277px; float: left; margin-top: 5px;">
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
+<div class="hmacs-admin-sidebar" style="width: 20%; float: left; margin-top: 5px;">
     <div class="postbox">
         <h3 class="hndle"><span>Support / Bug / Customization</span></h3>
         <div class="inside centered">
