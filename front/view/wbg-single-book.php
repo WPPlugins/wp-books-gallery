@@ -20,33 +20,14 @@ $wbgpCurrencySymbol = $wbg_front_new->wbg_get_currency_symbol( $wbgp_currency );
 $wbgGeneralStyling = get_option( 'wbg_general_styles' );
 $wbg_download_btn_color = ( isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be' );
 $wbg_download_btn_font_color = ( isset( $wbgGeneralStyling['wbg_download_btn_font_color'] ) ? $wbgGeneralStyling['wbg_download_btn_font_color'] : '#FFFFFF' );
-// Detail Settings
-$wbgDetailSettings = stripslashes_deep( unserialize( get_option( 'wbg_detail_settings' ) ) );
-$wbgAuthorInfo = ( isset( $wbgDetailSettings['wbg_author_info'] ) ? $wbgDetailSettings['wbg_author_info'] : 1 );
-$wbgAuthorLabel = ( isset( $wbgDetailSettings['wbg_author_label'] ) ? $wbgDetailSettings['wbg_author_label'] : 'Author' );
-$wbgDisplayCategory = ( isset( $wbgDetailSettings['wbg_display_category'] ) ? $wbgDetailSettings['wbg_display_category'] : 1 );
-$wbgCategoryLabel = ( isset( $wbgDetailSettings['wbg_category_label'] ) ? $wbgDetailSettings['wbg_category_label'] : 'Category' );
-$wbgDisplayPublisher = ( isset( $wbgDetailSettings['wbg_display_publisher'] ) ? $wbgDetailSettings['wbg_display_publisher'] : 1 );
-$wbgPublisherLabel = ( isset( $wbgDetailSettings['wbg_publisher_label'] ) ? $wbgDetailSettings['wbg_publisher_label'] : 'Publisher' );
-$wbg_display_publish_date = ( isset( $wbgDetailSettings['wbg_display_publish_date'] ) ? $wbgDetailSettings['wbg_display_publish_date'] : 1 );
-$wbg_publish_date_label = ( isset( $wbgDetailSettings['wbg_publish_date_label'] ) ? $wbgDetailSettings['wbg_publish_date_label'] : 'Published' );
-$wbg_publish_date_format = ( isset( $wbgDetailSettings['wbg_publish_date_format'] ) ? $wbgDetailSettings['wbg_publish_date_format'] : 'full' );
-$wbg_display_isbn = ( isset( $wbgDetailSettings['wbg_display_isbn'] ) ? $wbgDetailSettings['wbg_display_isbn'] : '1' );
-$wbg_isbn_label = ( isset( $wbgDetailSettings['wbg_isbn_label'] ) ? $wbgDetailSettings['wbg_isbn_label'] : 'ISBN' );
-$wbg_display_page = ( isset( $wbgDetailSettings['wbg_display_page'] ) ? $wbgDetailSettings['wbg_display_page'] : '1' );
-$wbg_page_label = ( isset( $wbgDetailSettings['wbg_page_label'] ) ? $wbgDetailSettings['wbg_page_label'] : 'Pages' );
-$wbg_display_country = ( isset( $wbgDetailSettings['wbg_display_country'] ) ? $wbgDetailSettings['wbg_display_country'] : '1' );
-$wbg_country_label = ( isset( $wbgDetailSettings['wbg_country_label'] ) ? $wbgDetailSettings['wbg_country_label'] : 'Country' );
-$wbg_display_language = ( isset( $wbgDetailSettings['wbg_display_language'] ) ? $wbgDetailSettings['wbg_display_language'] : '1' );
-$wbg_language_label = ( isset( $wbgDetailSettings['wbg_language_label'] ) ? $wbgDetailSettings['wbg_language_label'] : 'Language' );
-$wbg_display_dimension = ( isset( $wbgDetailSettings['wbg_display_dimension'] ) ? $wbgDetailSettings['wbg_display_dimension'] : '1' );
-$wbg_dimension_label = ( isset( $wbgDetailSettings['wbg_dimension_label'] ) ? $wbgDetailSettings['wbg_dimension_label'] : 'Dimension' );
-$wbg_display_filesize = ( isset( $wbgDetailSettings['wbg_display_filesize'] ) ? $wbgDetailSettings['wbg_display_filesize'] : '1' );
-$wbg_filesize_label = ( isset( $wbgDetailSettings['wbg_filesize_label'] ) ? $wbgDetailSettings['wbg_filesize_label'] : 'File Size' );
-$wbg_display_download_button = ( isset( $wbgDetailSettings['wbg_display_download_button'] ) ? $wbgDetailSettings['wbg_display_download_button'] : '1' );
-$wbg_display_description = ( isset( $wbgDetailSettings['wbg_display_description'] ) ? $wbgDetailSettings['wbg_display_description'] : '1' );
-$wbg_description_label = ( isset( $wbgDetailSettings['wbg_description_label'] ) ? $wbgDetailSettings['wbg_description_label'] : 'Description' );
-$wbg_display_sidebar = ( isset( $wbgDetailSettings['wbg_display_sidebar'] ) ? $wbgDetailSettings['wbg_display_sidebar'] : 1 );
+// Detail Content Settings
+$wbgDetailsContent = $wbg_front_new->wbg_get_single_content_settings();
+//print_r( $wbgDetailsContent );
+foreach ( $wbgDetailsContent as $dc_name => $dc_value ) {
+    if ( isset( $wbgDetailsContent[$dc_name] ) ) {
+        ${"" . $dc_name} = $dc_value;
+    }
+}
 // Load Styling
 include WBG_PATH . 'assets/css/wbg-single.php';
 ?>
@@ -58,7 +39,26 @@ include WBG_PATH . 'assets/css/wbg-single.php';
 if ( have_posts() ) {
     while ( have_posts() ) {
         the_post();
+        $wbgFormat = wp_get_post_terms( $post->ID, 'book_format', array(
+            'fields' => 'all',
+        ) );
+        $wbgSeries = wp_get_post_terms( $post->ID, 'book_series', array(
+            'fields' => 'all',
+        ) );
+        $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array(
+            'fields' => 'all',
+        ) );
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
+        $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
+        $wbgPublisher = get_post_meta( $post->ID, 'wbg_publisher', true );
+        $wbgPublished = get_post_meta( $post->ID, 'wbg_published_on', true );
+        $wbgIsbn = get_post_meta( $post->ID, 'wbg_isbn', true );
+        $wbgPages = get_post_meta( $post->ID, 'wbg_pages', true );
+        $wbgCountry = get_post_meta( $post->ID, 'wbg_country', true );
+        $wbgLanguage = get_post_meta( $post->ID, 'wbg_language', true );
+        $wbgDimension = get_post_meta( $post->ID, 'wbg_dimension', true );
+        $wbgFilesize = get_post_meta( $post->ID, 'wbg_filesize', true );
+        $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
         ?>
                 <div class="wbg-details-image">
                     <?php 
@@ -92,6 +92,7 @@ if ( have_posts() ) {
         
         ?>
                 </div>
+                <!-- Details Section Started -->
                 <div class="wbg-details-summary">
                     <h5 class="wbg-details-book-title"><?php 
         the_title();
@@ -99,35 +100,31 @@ if ( have_posts() ) {
                     <?php 
         ?>
                     <?php 
-        
-        if ( 1 == $wbgAuthorInfo ) {
-            ?>
-                        <span>
-                            <b><?php 
-            esc_html_e( $wbgAuthorLabel );
-            ?>:</b>
-                            <?php 
-            $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
+        if ( $wbg_author_info ) {
+            
             if ( !empty($wbgAuthor) ) {
-                echo  $wbgAuthor ;
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_author_label );
+                ?>:</b>
+                                <?php 
+                esc_html_e( $wbgAuthor );
+                ?>
+                            </span>
+                            <?php 
             }
-            ?>
-                        </span>
-                        <?php 
+        
         }
         
-        
-        if ( 1 == $wbgDisplayCategory ) {
+        if ( $wbg_display_category ) {
             ?>
                         <span>
                             <b><?php 
-            echo  esc_html( $wbgCategoryLabel ) ;
+            esc_html_e( $wbg_category_label );
             ?>:</b>
                             <?php 
             $wbgCatArray = array();
-            $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array(
-                'fields' => 'all',
-            ) );
             foreach ( $wbgCategory as $cat ) {
                 $wbgCatArray[] = $cat->name . '';
             }
@@ -137,164 +134,140 @@ if ( have_posts() ) {
                         <?php 
         }
         
-        ?>
-                    <?php 
-        
-        if ( 1 == $wbgDisplayPublisher ) {
-            ?>
-                    <span>
-                        <b><?php 
-            echo  esc_html( $wbgPublisherLabel ) ;
-            ?>:</b>
-                        <?php 
-            $wbgPublisher = get_post_meta( $post->ID, 'wbg_publisher', true );
+        if ( $wbg_display_publisher ) {
+            
             if ( !empty($wbgPublisher) ) {
-                echo  $wbgPublisher ;
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_publisher_label );
+                ?>:</b>
+                                <?php 
+                esc_html_e( $wbgPublisher );
+                ?>
+                            </span>
+                            <?php 
             }
-            ?>
-                    </span>
-                    <?php 
+        
         }
-        
-        ?>
-                    <?php 
-        
-        if ( 1 == intval( $wbg_display_publish_date ) ) {
-            ?>
-                    <span>
-                        <b><?php 
-            echo  esc_html( $wbg_publish_date_label ) ;
-            ?>:</b>
-                        <?php 
-            $wbgPublished = get_post_meta( $post->ID, 'wbg_published_on', true );
+        if ( $wbg_display_publish_date ) {
+            
             if ( !empty($wbgPublished) ) {
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_publish_date_label );
+                ?>:</b>
+                                <?php 
                 
                 if ( 'full' === $wbg_publish_date_format ) {
                     echo  date( 'd M, Y', strtotime( $wbgPublished ) ) ;
                 } else {
                     echo  date( 'Y', strtotime( $wbgPublished ) ) ;
                 }
+                
+                ?>
+                            </span>
+                        <?php 
+            }
+        
+        }
+        if ( $wbg_display_isbn ) {
             
-            }
-            ?>
-                    </span>
-                    <?php 
-        }
-        
-        ?>
-                    <?php 
-        
-        if ( '1' == $wbg_display_isbn ) {
-            ?>
-                        <span>
-                            <b><?php 
-            echo  esc_html( $wbg_isbn_label ) ;
-            ?>:</b>
-                            <?php 
-            $wbgIsbn = get_post_meta( $post->ID, 'wbg_isbn', true );
             if ( !empty($wbgIsbn) ) {
-                echo  $wbgIsbn ;
-            }
-            ?>
-                        </span>
-                    <?php 
-        }
-        
-        ?>
-                    <?php 
-        
-        if ( '1' == $wbg_display_page ) {
-            ?>
-                        <span>
-                            <b><?php 
-            echo  esc_html( $wbg_page_label ) ;
-            ?>:</b>
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_isbn_label );
+                ?>:</b>
+                                <?php 
+                esc_html_e( $wbgIsbn );
+                ?>
+                            </span>
                             <?php 
-            $wbgPages = get_post_meta( $post->ID, 'wbg_pages', true );
+            }
+        
+        }
+        if ( $wbg_display_page ) {
+            
             if ( !empty($wbgPages) ) {
+                ?>
+                        <span>
+                            <b><?php 
+                esc_html_e( $wbg_page_label );
+                ?>:</b>
+                            <?php 
                 esc_html_e( $wbgPages );
-            }
-            ?>
+                ?>
                         </span>
-                    <?php 
+                        <?php 
+            }
+        
         }
-        
-        ?>
-                    <?php 
-        
-        if ( '1' == $wbg_display_country ) {
-            ?>
-                        <span>
-                            <b><?php 
-            echo  esc_html( $wbg_country_label ) ;
-            ?>:</b>
-                            <?php 
-            $wbgCountry = get_post_meta( $post->ID, 'wbg_country', true );
+        if ( $wbg_display_country ) {
+            
             if ( !empty($wbgCountry) ) {
-                echo  $wbgCountry ;
-            }
-            ?>
-                        </span>
-                    <?php 
-        }
-        
-        ?>
-                    <?php 
-        
-        if ( '1' == $wbg_display_language ) {
-            ?>
+                ?>
                         <span>
                             <b><?php 
-            echo  esc_html( $wbg_language_label ) ;
-            ?>:</b>
+                esc_html_e( $wbg_country_label );
+                ?>:</b>
                             <?php 
-            $wbgLanguage = get_post_meta( $post->ID, 'wbg_language', true );
+                esc_html_e( $wbgCountry );
+                ?>
+                        </span>
+                        <?php 
+            }
+        
+        }
+        if ( $wbg_display_language ) {
+            
             if ( !empty($wbgLanguage) ) {
-                echo  $wbgLanguage ;
-            }
-            ?>
-                        </span>
-                    <?php 
-        }
-        
-        ?>
-                    <?php 
-        
-        if ( '1' == $wbg_display_dimension ) {
-            ?>
-                        <span>
-                            <b><?php 
-            echo  esc_html( $wbg_dimension_label ) ;
-            ?>:</b>
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_language_label );
+                ?>:</b>
+                                <?php 
+                esc_html_e( $wbgLanguage );
+                ?>
+                            </span>
                             <?php 
-            $wbgDimension = get_post_meta( $post->ID, 'wbg_dimension', true );
+            }
+        
+        }
+        if ( $wbg_display_dimension ) {
+            
             if ( !empty($wbgDimension) ) {
-                echo  $wbgDimension ;
-            }
-            ?>
-                        </span>
-                    <?php 
-        }
-        
-        ?>
-                    <?php 
-        
-        if ( '1' == $wbg_display_filesize ) {
-            ?>
-                        <span>
-                            <b><?php 
-            echo  esc_html( $wbg_filesize_label ) ;
-            ?>:</b>
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_dimension_label );
+                ?>:</b>
+                                <?php 
+                esc_html_e( $wbgDimension );
+                ?>
+                            </span>
                             <?php 
-            $wbgFilesize = get_post_meta( $post->ID, 'wbg_filesize', true );
-            if ( !empty($wbgFilesize) ) {
-                echo  $wbgFilesize ;
             }
-            ?>
-                        </span>
-                    <?php 
-        }
         
+        }
+        if ( $wbg_display_filesize ) {
+            
+            if ( !empty($wbgFilesize) ) {
+                ?>
+                            <span>
+                                <b><?php 
+                esc_html_e( $wbg_filesize_label );
+                ?>:</b>
+                                <?php 
+                esc_html_e( $wbgFilesize );
+                ?>
+                            </span>
+                            <?php 
+            }
+        
+        }
         ?>
                     
                     <?php 
@@ -318,28 +291,21 @@ if ( have_posts() ) {
         ?>
                     <span>
                     <?php 
-        
-        if ( '1' == $wbg_display_download_button ) {
-            ?>
-                        <?php 
-            $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
-            if ( $wbgLink !== '' ) {
+        if ( $wbg_display_download_button ) {
+            if ( !empty($wbgLink) ) {
                 
                 if ( $wbg_buynow_btn_txt !== '' ) {
                     ?>
-                            
-                                <a href="<?php 
+                                    <a href="<?php 
                     echo  esc_url( $wbgLink ) ;
-                    ?>" target="blank" class="button wbg-btn"><?php 
-                    echo  esc_html( $wbg_buynow_btn_txt ) ;
+                    ?>" target="_blank" class="button wbg-btn"><?php 
+                    esc_html_e( $wbg_buynow_btn_txt );
                     ?></a>
-                            
-                            <?php 
+                                <?php 
                 }
             
             }
         }
-        
         ?>
                     </span>
 
@@ -353,7 +319,7 @@ if ( have_posts() ) {
                 ?>
                             <div class="wbg-details-description-title">
                                 <b><?php 
-                echo  esc_html( $wbg_description_label ) ;
+                esc_html_e( $wbg_description_label );
                 ?>:</b>
                                 <hr>
                             </div>

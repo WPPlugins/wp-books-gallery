@@ -135,7 +135,13 @@ input#wbg_shortcode {
 
 /* Common Admin Styles Started */
 
-.hmacs_personal_wrap.hmacs_personal_help {
+.wbg-wrap {
+    display: inline-block;
+    min-height: 100px;
+    clear: both;
+}
+
+.wbg_personal_wrap.wbg_personal_help {
     background: #fff;
     margin: 0 20px 20px 0;
     padding: 15px;
@@ -143,7 +149,7 @@ input#wbg_shortcode {
     box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
 }
 
-.hmacs_personal_wrap h1 {
+.wbg_personal_wrap h1 {
     font-size: 30px !important;
     text-align: center;
     border: none;
@@ -156,11 +162,11 @@ input#wbg_shortcode {
     border-radius: 3px;
 }
 
-.hmacs_personal_wrap .help-link {
+.wbg_personal_wrap .help-link {
     padding: 16px;
 }
 
-.hmacs-hlp-btn {
+.wbg-hlp-btn {
     color: #fff;
     border-radius: 3px;
     cursor: pointer;
@@ -170,27 +176,27 @@ input#wbg_shortcode {
     padding: 12px 16px;
 }
 
-.hmacs-hlp-btn:hover {
+.wbg-hlp-btn:hover {
     color: #f1f1f1;
 }
 
-.hmacs-btn-1 {
+.wbg-btn-1 {
     background-color: #49B158;
 }
 
-.hmacs-btn-2 {
+.wbg-btn-2 {
     background-color: #A62F66;
 }
 
-.hmacs-btn-3 {
+.wbg-btn-3 {
     background-color: #F25757;
 }
 
-.hmacs-btn-4 {
+.wbg-btn-4 {
     background-color: #FC368C;
 }
 
-.hmacs_personal_wrap .hire-ad {
+.wbg_personal_wrap .hire-ad {
     padding: 10px 20px;
     -moz-border-radius: 3px;
     -webkit-border-radius: 3px;
@@ -201,11 +207,11 @@ input#wbg_shortcode {
     width: 60%;
 }
 
-.hmacs-admin-sidebar .postbox {
+.wbg-admin-sidebar .postbox {
     text-align: center;
 }
 
-.hmacs-admin-sidebar .postbox h3.hndle {
+.wbg-admin-sidebar .postbox h3.hndle {
     font-size: 14px;
     padding: 8px 12px;
     margin: 0;

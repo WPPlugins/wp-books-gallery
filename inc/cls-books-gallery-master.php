@@ -3,11 +3,11 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
-require_once WBG_PATH . 'common/wbg-core.php';
-require_once WBG_PATH . 'common/gallery-content.php';
-include_once WBG_PATH . 'common/search-content.php';
-include_once WBG_PATH . 'common/search-styles.php';
-include_once WBG_PATH . 'common/single-content.php';
+require_once WBG_PATH . 'core/core.php';
+require_once WBG_PATH . 'core/gallery-content.php';
+include_once WBG_PATH . 'core/search-content.php';
+include_once WBG_PATH . 'core/search-styles.php';
+include_once WBG_PATH . 'core/single-content.php';
 /**
  * Class: Main
  */

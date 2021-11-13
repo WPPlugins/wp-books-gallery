@@ -22,7 +22,7 @@ trait Wbg_Single_Content_Settings
 
     }
 
-    protected function wbg_get_single_content_settings() {
+    function wbg_get_single_content_settings() {
 
         $this->fields   = $this->wbg_single_content_option_fileds();
 		$this->settings = stripslashes_deep( unserialize( get_option('wbg_detail_settings') ) );
@@ -33,6 +33,26 @@ trait Wbg_Single_Content_Settings
     protected function wbg_single_content_option_fileds() {
 
         return [
+            [
+                'name'      => 'wbg_display_format',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_format_label',
+                'type'      => 'text',
+                'default'   => 'Format',
+            ],
+            [
+                'name'      => 'wbg_display_series',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_series_label',
+                'type'      => 'text',
+                'default'   => 'Series',
+            ],
             [
                 'name'      => 'wbg_author_info',
                 'type'      => 'boolean',

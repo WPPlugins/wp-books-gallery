@@ -1,7 +1,7 @@
 <style type="text/css">
   .wbg-search-container .wbg-search-item .submit-btn {
     background: <?php echo esc_html( $wbg_btn_color ); ?>;
-    box-shadow: 0 3px 0px 0.5px <?php echo esc_html( $wbg_btn_border_color ); ?>;
+    border: 1px solid <?php echo esc_html( $wbg_btn_border_color ); ?>;
     color: <?php echo esc_html( $wbg_btn_font_color ); ?>;
   }
   .wbg-main-wrapper .wbg-item {

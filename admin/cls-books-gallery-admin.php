@@ -210,9 +210,8 @@ class WBG_Admin
     
     function wbg_book_details_content()
     {
-        // Nonce field to validate form request came from current site
         wp_nonce_field( basename( __FILE__ ), 'wbg_books_fields' );
-        require_once WBG_PATH . 'admin/view/partial/' . $this->wbg_assets_prefix . 'book-information.php';
+        require_once WBG_PATH . 'admin/view/partial/book-information.php';
     }
     
     /**
@@ -245,6 +244,7 @@ class WBG_Admin
             'wbgp_regular_price' => ( isset( $_POST['wbgp_regular_price'] ) && filter_var( $_POST['wbgp_regular_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_regular_price'] : '' ),
             'wbgp_sale_price'    => ( isset( $_POST['wbgp_sale_price'] ) && filter_var( $_POST['wbgp_sale_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_sale_price'] : '' ),
             'wbg_cost_type'      => ( isset( $_POST['wbg_cost_type'] ) && filter_var( $_POST['wbg_cost_type'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_cost_type'] : '' ),
+            'wbg_is_featured'    => ( isset( $_POST['wbg_is_featured'] ) && filter_var( $_POST['wbg_is_featured'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_is_featured'] : '' ),
         );
         $wbg_books_meta = apply_filters( 'wbg_books_meta', $wbg_books_meta_params, $wbg_books_meta_posts );
         foreach ( $wbg_books_meta as $key => $value ) {

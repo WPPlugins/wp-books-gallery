@@ -19,6 +19,7 @@ $wbg_status = get_post_meta( $post->ID, 'wbg_status', true );
 $wbgp_regular_price = get_post_meta( $post->ID, 'wbgp_regular_price', true );
 $wbgp_sale_price = get_post_meta( $post->ID, 'wbgp_sale_price', true );
 $wbg_cost_type = get_post_meta( $post->ID, 'wbg_cost_type', true );
+$wbg_is_featured = get_post_meta( $post->ID, 'wbg_is_featured', true );
 ?>
 <table class="form-table">
     <tr>
@@ -183,6 +184,22 @@ if ( wbg_fs()->is_not_paying() ) {
                 <?php 
 }
 
+?>
+        </td>
+    </tr>
+    <tr>
+        <th scope="row">
+            <label><?php 
+_e( 'Is Featured', WBG_TXT_DOMAIN );
+?>:</label>
+        </th>
+        <td>
+            <?php 
+?>
+                <span><?php 
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
+                <?php 
 ?>
         </td>
     </tr>

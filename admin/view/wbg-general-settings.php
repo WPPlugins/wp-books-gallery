@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     } 
     ?>
 
-    <div class="hmacs-wrap">
+    <div class="wbg-wrap">
 
         <nav class="nav-tab-wrapper">
             <a href="?post_type=books&page=wbg-general-settings&tab=content" class="nav-tab <?php if ( $tab !== 'styles' ) { ?>nav-tab-active<?php } ?>">
@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             </a>
         </nav>
 
-        <div class="hmacs_personal_wrap hmacs_personal_help" style="width: 75%; float: left;">
+        <div class="wbg_personal_wrap wbg_personal_help" style="width: 75%; float: left;">
             
             <div class="tab-content">
                 <?php 
