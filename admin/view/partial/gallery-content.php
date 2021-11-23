@@ -23,26 +23,19 @@ _e( 'Gallary Columns', WBG_TXT_DOMAIN );
 _e( 'Desktop', WBG_TXT_DOMAIN );
 ?>:</label>
                 <select name="wbg_gallary_column" class="medium-text">
-                    <option value="1" <?php 
-echo  ( '1' == $wbg_gallary_column ? 'selected' : '' ) ;
-?> ><?php 
-_e( '1', WBG_TXT_DOMAIN );
-?></option>
-                    <option value="2" <?php 
-echo  ( '2' == $wbg_gallary_column ? 'selected' : '' ) ;
-?> ><?php 
-_e( '2', WBG_TXT_DOMAIN );
-?></option>
-                    <option value="3" <?php 
-echo  ( '3' == $wbg_gallary_column ? 'selected' : '' ) ;
-?> ><?php 
-_e( '3', WBG_TXT_DOMAIN );
-?></option>
-                    <option value="4" <?php 
-echo  ( '4' == $wbg_gallary_column ? 'selected' : '' ) ;
-?> ><?php 
-_e( '4', WBG_TXT_DOMAIN );
-?></option>
+                    <?php 
+for ( $dc = 1 ;  $dc < 5 ;  $dc++ ) {
+    ?>
+                        <option value="<?php 
+    esc_attr_e( $dc );
+    ?>" <?php 
+    echo  ( $dc == $wbg_gallary_column ? 'selected' : '' ) ;
+    ?> ><?php 
+    printf( '%d', $dc );
+    ?></option>
+                        <?php 
+}
+?>
                 </select>
                 &nbsp;&nbsp;&nbsp;
                 <label for="wbg_gallary_column_mobile"><?php 
@@ -380,6 +373,26 @@ if ( wbg_fs()->is_not_paying() ) {
     ?>
                     <span><?php 
     echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">
+                <label for="wbg_display_rating"><?php 
+_e( 'Display Rating', WBG_TXT_DOMAIN );
+?>?</label>
+            </th>
+            <td colspan="3">
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
     ?></span>
                     <?php 
 }

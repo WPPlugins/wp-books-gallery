@@ -48,6 +48,12 @@ if ( have_posts() ) {
         $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array(
             'fields' => 'all',
         ) );
+        $reading_ages = wp_get_post_terms( $post->ID, 'reading_age', array(
+            'fields' => 'all',
+        ) );
+        $grade_levels = wp_get_post_terms( $post->ID, 'grade_level', array(
+            'fields' => 'all',
+        ) );
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
         $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
         $wbgPublisher = get_post_meta( $post->ID, 'wbg_publisher', true );
@@ -100,12 +106,14 @@ if ( have_posts() ) {
                     <?php 
         ?>
                     <?php 
+        ?>
+                    <?php 
         if ( $wbg_author_info ) {
             
             if ( !empty($wbgAuthor) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-user-circle-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_author_label );
                 ?>:</b>
                                 <?php 
@@ -120,7 +128,7 @@ if ( have_posts() ) {
         if ( $wbg_display_category ) {
             ?>
                         <span>
-                            <b><?php 
+                            <b><i class="fa fa-list-ul" aria-hidden="true"></i>&nbsp;<?php 
             esc_html_e( $wbg_category_label );
             ?>:</b>
                             <?php 
@@ -139,7 +147,7 @@ if ( have_posts() ) {
             if ( !empty($wbgPublisher) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-building-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_publisher_label );
                 ?>:</b>
                                 <?php 
@@ -155,7 +163,7 @@ if ( have_posts() ) {
             if ( !empty($wbgPublished) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_publish_date_label );
                 ?>:</b>
                                 <?php 
@@ -177,7 +185,7 @@ if ( have_posts() ) {
             if ( !empty($wbgIsbn) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-barcode" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_isbn_label );
                 ?>:</b>
                                 <?php 
@@ -193,7 +201,7 @@ if ( have_posts() ) {
             if ( !empty($wbgPages) ) {
                 ?>
                         <span>
-                            <b><?php 
+                            <b><i class="fa fa-file-text-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_page_label );
                 ?>:</b>
                             <?php 
@@ -209,7 +217,7 @@ if ( have_posts() ) {
             if ( !empty($wbgCountry) ) {
                 ?>
                         <span>
-                            <b><?php 
+                            <b><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_country_label );
                 ?>:</b>
                             <?php 
@@ -225,7 +233,7 @@ if ( have_posts() ) {
             if ( !empty($wbgLanguage) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_language_label );
                 ?>:</b>
                                 <?php 
@@ -241,7 +249,7 @@ if ( have_posts() ) {
             if ( !empty($wbgDimension) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-arrows" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_dimension_label );
                 ?>:</b>
                                 <?php 
@@ -257,7 +265,7 @@ if ( have_posts() ) {
             if ( !empty($wbgFilesize) ) {
                 ?>
                             <span>
-                                <b><?php 
+                                <b><i class="fa fa-file-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_filesize_label );
                 ?>:</b>
                                 <?php 
@@ -348,9 +356,7 @@ if ( have_posts() ) {
     }
 }
 ?>
-        
     </div>
-    
     <?php 
 
 if ( $wbg_display_sidebar ) {
@@ -364,7 +370,6 @@ if ( $wbg_display_sidebar ) {
 }
 
 ?>
-
 </div>
 
 <?php 

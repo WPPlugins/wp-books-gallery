@@ -107,6 +107,16 @@ h2.wbg-total-books-title {
     padding: 0;
 }
 
+.wbg-rating {
+    border: 0px solid #000;
+    display: block;
+}
+
+.fa.fa-star,
+.fa.fa-star-o {
+    color: orange;
+}
+
 
 /* Pagination */
 

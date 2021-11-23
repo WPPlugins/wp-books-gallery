@@ -49,7 +49,8 @@ if ( wbg_fs()->is_not_paying() ) {
 
 ?>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_display_series"><?php 
 _e( 'Display Series', WBG_TXT_DOMAIN );
@@ -71,6 +72,82 @@ if ( wbg_fs()->is_not_paying() ) {
             <th scope="row" style="text-align: right;">
                 <label><?php 
 _e( 'Series Label', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row" style="text-align: right;">
+                <label for="wbg_display_reading_age"><?php 
+_e( 'Display Reading Age', WBG_TXT_DOMAIN );
+?>?</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+            <th scope="row" style="text-align: right;">
+                <label><?php 
+_e( 'Rading Age Label', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row" style="text-align: right;">
+                <label for="wbg_display_grade_level"><?php 
+_e( 'Display Grade Level', WBG_TXT_DOMAIN );
+?>?</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+            <th scope="row" style="text-align: right;">
+                <label><?php 
+_e( 'Grade Level Label', WBG_TXT_DOMAIN );
 ?>:</label>
             </th>
             <td>

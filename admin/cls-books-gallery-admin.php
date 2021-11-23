@@ -36,7 +36,7 @@ class WBG_Admin
             'manage_options',
             'wbg-general-settings',
             array( $this, WBG_PRFX . 'general_settings' ),
-            7
+            9
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -45,7 +45,7 @@ class WBG_Admin
             'manage_options',
             'wbg-search-panel-settings',
             array( $this, WBG_PRFX . 'search_panel_settings' ),
-            8
+            10
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -54,7 +54,7 @@ class WBG_Admin
             'manage_options',
             'wbg-details-settings',
             array( $this, WBG_PRFX . 'details_settings' ),
-            9
+            11
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -63,7 +63,7 @@ class WBG_Admin
             'manage_options',
             'wbg-get-help',
             array( $this, WBG_PRFX . 'get_help' ),
-            10
+            12
         );
     }
     
@@ -275,7 +275,7 @@ class WBG_Admin
             $wbgShowGeneralMessage = $this->wbg_set_gallery_settings_content( $_POST );
         }
         $wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
-        require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'general-settings.php';
+        require_once WBG_PATH . 'admin/view/gallery-settings.php';
     }
     
     function wbg_search_panel_settings()
@@ -309,7 +309,7 @@ class WBG_Admin
             $wbgShowMessage = $this->wbg_set_single_content_settings( $_POST );
         }
         $wbgDetailsContent = $this->wbg_get_single_content_settings();
-        require_once WBG_PATH . 'admin/view/' . $this->wbg_assets_prefix . 'details-settings.php';
+        require_once WBG_PATH . 'admin/view/single-settings.php';
     }
     
     public static function wbg_display_notification( $type, $msg )

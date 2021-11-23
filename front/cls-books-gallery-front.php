@@ -102,7 +102,7 @@ class WBG_Front
         }
         $output = '';
         ob_start();
-        include WBG_PATH . 'front/view/' . $this->wbg_assets_prefix . 'front-view.php';
+        include WBG_PATH . 'front/view/gallery.php';
         $output .= ob_get_clean();
         return $output;
     }
@@ -121,9 +121,63 @@ class WBG_Front
     {
         global  $post ;
         if ( 'books' === $post->post_type ) {
-            return WBG_PATH . 'front/view/wbg-single-book.php';
+            return WBG_PATH . 'front/view/single.php';
         }
         return $template;
+    }
+    
+    function wbg_load_rating( $post_id )
+    {
+        global  $wpdb ;
+        $posts = get_posts( array(
+            'post_type'      => 'wpcr3_review',
+            'post_status'    => 'publish',
+            'posts_per_page' => -1,
+            'fields'         => 'ids',
+            'meta_query'     => array( array(
+            'key'     => 'wpcr3_review_post',
+            'value'   => $post_id,
+            'compare' => '=',
+        ) ),
+        ) );
+        //echo '<pre>';
+        //print_r($posts);
+        
+        if ( !empty($posts) ) {
+            $star_sum = 0;
+            $star_count = 0;
+            foreach ( $posts as $p ) {
+                $star_sum = $star_sum + get_post_meta( $p, "wpcr3_review_rating", true );
+                $star_count++;
+            }
+            
+            if ( $star_sum > 0 ) {
+                $hmt_star = round( $star_sum / $star_count );
+                ?>
+				<div class="wbg-rating">
+					<?php 
+                for ( $rs = 1 ;  $rs <= $hmt_star ;  $rs++ ) {
+                    ?>
+						<i class="fa fa-star"></i>
+					<?php 
+                }
+                ?>
+					<?php 
+                if ( 5 - $hmt_star > 0 ) {
+                    for ( $rns = 1 ;  $rns <= 5 - $hmt_star ;  $rns++ ) {
+                        ?>
+							<i class="fa fa-star-o"></i>
+							<?php 
+                    }
+                }
+                echo  '&nbsp;' . $star_count ;
+                ?>
+				</div>
+				<?php 
+            }
+        
+        }
+    
     }
 
 }

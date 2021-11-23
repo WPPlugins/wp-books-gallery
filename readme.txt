@@ -3,8 +3,8 @@ Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.0
-Tested up to: 5.8.1
-Stable tag: 3.1
+Tested up to: 5.8.2
+Stable tag: 3.2
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -152,7 +152,7 @@ https://youtu.be/nR_3v1TkaZo
 * Show-Hide Seacrh Panel via Shortcode
 * Display Books of an Author via Shortcode
 * Book Format like Hard Cover, Audio Book, Kindle Edition, Paperback etc.
-* Book Series Added
+* Book Series
 
 **🌟 Pro Features - Professional**
 
@@ -161,6 +161,11 @@ https://youtu.be/nR_3v1TkaZo
 * Display Categorized Books With Slider/Grid View
 * Search Panel Item Drag & Drop Sorting
 * External Book Cover Image Url
+* Display Rating in Gallery Page
+* Display Rating in Single Page
+* Show-Hide Rating Option in Gallery Settings Page
+* Reading Age Info in Book Details Page
+* Grade Level Info in Book Details Page
 
 
 [Get the pro](https://books-gallery.com/pricing-faq/)
@@ -282,7 +287,14 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
+= 3.2 =
+
+* Admin Tab Styling Overlap Issue Fixed
+* Admin Sidebar Link Updated
+* Icon Added to Details Page Book Info
+
 = 3.1 =
+
 * Minor bug fixing
 * Code optimized
 * Search button border issue fixed
@@ -295,11 +307,13 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Search Refresh Icon Changed
 
 = 2.9 =
+
 * Minor fixing
 * Max width applied to details page
 * Notice error fixed in details page
 
 = 2.8 =
+
 * Usage & Tutorial Page Added
 * Download button Url open in new tab
 * Minor fixing

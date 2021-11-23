@@ -137,6 +137,11 @@ trait Wbg_Gallery_Settings_Content
                 'type'      => 'string',
                 'default'   => 'USD',
             ],
+            [
+                'name'      => 'wbg_display_rating',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
         ];
     }
 

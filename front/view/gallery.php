@@ -16,6 +16,12 @@ $wbg_title_hover_color = ( isset( $wbgGeneralStyling['wbg_title_hover_color'] ) 
 $wbg_title_font_size = ( isset( $wbgGeneralStyling['wbg_title_font_size'] ) ? $wbgGeneralStyling['wbg_title_font_size'] : 12 );
 $wbg_description_color = ( isset( $wbgGeneralStyling['wbg_description_color'] ) ? $wbgGeneralStyling['wbg_description_color'] : '#242424' );
 $wbg_description_font_size = ( isset( $wbgGeneralStyling['wbg_description_font_size'] ) ? $wbgGeneralStyling['wbg_description_font_size'] : 12 );
+
+if ( wbg_fs()->is_not_paying() ) {
+    $wbg_books_per_page = 10;
+    $wbg_display_pagination = 0;
+}
+
 // Shortcoded Options
 $wbg_author = '';
 $wbgCategory = ( isset( $attr['category'] ) ? $attr['category'] : '' );
@@ -126,7 +132,7 @@ if ( '' != $wbg_published_on_s ) {
 include WBG_PATH . 'assets/css/wbg-loop.php';
 // Search Panel Started
 if ( $wbg_display_search_panel ) {
-    include WBG_PATH . 'front/view/wgb-search-panel.php';
+    include WBG_PATH . 'front/view/search.php';
 }
 // Perform query and assign it to wp_query
 $wbgBooks = new WP_Query( $wbgBooksArr );
@@ -311,6 +317,9 @@ if ( $wbgBooks->have_posts() ) {
 
             <?php 
         do_action( 'wbg_front_list_load_price' );
+        ?>
+
+            <?php 
         ?>
 
             <?php 

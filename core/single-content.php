@@ -54,6 +54,26 @@ trait Wbg_Single_Content_Settings
                 'default'   => 'Series',
             ],
             [
+                'name'      => 'wbg_display_reading_age',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_reading_age_label',
+                'type'      => 'text',
+                'default'   => 'Reading Age',
+            ],
+            [
+                'name'      => 'wbg_display_grade_level',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_grade_level_label',
+                'type'      => 'text',
+                'default'   => 'Grade Level',
+            ],
+            [
                 'name'      => 'wbg_author_info',
                 'type'      => 'boolean',
                 'default'   => false,

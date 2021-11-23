@@ -92,7 +92,7 @@ input#wbg_shortcode {
     border-bottom: 0px solid #5E24DD;
 }
 
-.nav-tab {
+.wbg-tab {
     border: 0px;
     border-top: 2px solid #5E24DD;
     border: 1px solid #e5e5e5;
@@ -104,13 +104,13 @@ input#wbg_shortcode {
     margin-left: 0;
 }
 
-.nav-tab:hover {
+.wbg-tab:hover {
     background-color: #5E24DD;
     color: #FFF;
     border-bottom: 0px;
 }
 
-.nav-tab-active {
+.wbg-tab-active {
     background-color: #5E24DD;
     color: #FFF;
 }
