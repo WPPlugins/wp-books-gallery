@@ -110,7 +110,7 @@ input#wbg_shortcode {
     border-bottom: 0px;
 }
 
-.wbg-tab-active {
+.wbg-tab.wbg-tab-active {
     background-color: #5E24DD;
     color: #FFF;
 }

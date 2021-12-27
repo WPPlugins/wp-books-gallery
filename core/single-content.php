@@ -114,6 +114,16 @@ trait Wbg_Single_Content_Settings
                 'default'   => 'ISBN',
             ],
             [
+                'name'      => 'wbg_display_isbn_13',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_isbn_13_label',
+                'type'      => 'text',
+                'default'   => 'ISBN',
+            ],
+            [
                 'name'      => 'wbg_display_page',
                 'type'      => 'boolean',
                 'default'   => false,
@@ -162,6 +172,16 @@ trait Wbg_Single_Content_Settings
                 'name'      => 'wbg_filesize_label',
                 'type'      => 'text',
                 'default'   => 'File Size',
+            ],
+            [
+                'name'      => 'wbg_display_item_weight',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_item_weight_label',
+                'type'      => 'text',
+                'default'   => 'Item Weight',
             ],
             [
                 'name'      => 'wbg_display_description',

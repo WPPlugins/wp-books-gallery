@@ -10,6 +10,7 @@ class WBG_Admin
 {
     use 
         Wbg_Core,
+        Wbg_Core_Settings,
         Wbg_Gallery_Settings_Content,
         Wbg_Search_Content_Settings,
         Wbg_Search_Styles_Settings,
@@ -31,12 +32,21 @@ class WBG_Admin
         $wbg_cpt_menu = 'edit.php?post_type=books';
         add_submenu_page(
             $wbg_cpt_menu,
+            __( 'General Settings', WBG_TXT_DOMAIN ),
+            __( 'General Settings', WBG_TXT_DOMAIN ),
+            'manage_options',
+            'wbg-core-settings',
+            array( $this, WBG_PRFX . 'general_settings' ),
+            9
+        );
+        add_submenu_page(
+            $wbg_cpt_menu,
             __( 'Gallery Settings', WBG_TXT_DOMAIN ),
             __( 'Gallery Settings', WBG_TXT_DOMAIN ),
             'manage_options',
             'wbg-general-settings',
-            array( $this, WBG_PRFX . 'general_settings' ),
-            9
+            array( $this, 'wbg_gallery_settings' ),
+            10
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -45,7 +55,7 @@ class WBG_Admin
             'manage_options',
             'wbg-search-panel-settings',
             array( $this, WBG_PRFX . 'search_panel_settings' ),
-            10
+            11
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -54,7 +64,7 @@ class WBG_Admin
             'manage_options',
             'wbg-details-settings',
             array( $this, WBG_PRFX . 'details_settings' ),
-            11
+            12
         );
         add_submenu_page(
             $wbg_cpt_menu,
@@ -63,7 +73,7 @@ class WBG_Admin
             'manage_options',
             'wbg-get-help',
             array( $this, WBG_PRFX . 'get_help' ),
-            12
+            13
         );
     }
     
@@ -234,6 +244,7 @@ class WBG_Admin
             'wbg_publisher'      => ( isset( $_POST['wbg_publisher'] ) ? sanitize_text_field( $_POST['wbg_publisher'] ) : '' ),
             'wbg_published_on'   => ( isset( $_POST['wbg_published_on'] ) ? sanitize_text_field( $_POST['wbg_published_on'] ) : '' ),
             'wbg_isbn'           => ( isset( $_POST['wbg_isbn'] ) ? sanitize_text_field( $_POST['wbg_isbn'] ) : '' ),
+            'wbg_isbn_13'        => ( isset( $_POST['wbg_isbn_13'] ) ? sanitize_text_field( $_POST['wbg_isbn_13'] ) : '' ),
             'wbg_pages'          => ( isset( $_POST['wbg_pages'] ) ? sanitize_text_field( $_POST['wbg_pages'] ) : '' ),
             'wbg_country'        => ( isset( $_POST['wbg_country'] ) ? sanitize_text_field( $_POST['wbg_country'] ) : '' ),
             'wbg_language'       => ( isset( $_POST['wbg_language'] ) ? sanitize_text_field( $_POST['wbg_language'] ) : '' ),
@@ -245,6 +256,7 @@ class WBG_Admin
             'wbgp_sale_price'    => ( isset( $_POST['wbgp_sale_price'] ) && filter_var( $_POST['wbgp_sale_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_sale_price'] : '' ),
             'wbg_cost_type'      => ( isset( $_POST['wbg_cost_type'] ) && filter_var( $_POST['wbg_cost_type'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_cost_type'] : '' ),
             'wbg_is_featured'    => ( isset( $_POST['wbg_is_featured'] ) && filter_var( $_POST['wbg_is_featured'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_is_featured'] : '' ),
+            'wbg_item_weight'    => ( isset( $_POST['wbg_item_weight'] ) ? sanitize_text_field( $_POST['wbg_item_weight'] ) : '' ),
         );
         $wbg_books_meta = apply_filters( 'wbg_books_meta', $wbg_books_meta_params, $wbg_books_meta_posts );
         foreach ( $wbg_books_meta as $key => $value ) {
@@ -265,6 +277,19 @@ class WBG_Admin
     }
     
     function wbg_general_settings()
+    {
+        if ( !current_user_can( 'manage_options' ) ) {
+            return;
+        }
+        $wbgShowCoreMessage = false;
+        if ( isset( $_POST['updateCoreSettings'] ) ) {
+            $wbgShowCoreMessage = $this->wbg_set_core_settings( $_POST );
+        }
+        $wbgCoreSettings = $this->wbg_get_core_settings();
+        require_once WBG_PATH . 'admin/view/general-settings.php';
+    }
+    
+    function wbg_gallery_settings()
     {
         if ( !current_user_can( 'manage_options' ) ) {
             return;

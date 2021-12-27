@@ -16,14 +16,9 @@ $wbg_title_hover_color = ( isset( $wbgGeneralStyling['wbg_title_hover_color'] ) 
 $wbg_title_font_size = ( isset( $wbgGeneralStyling['wbg_title_font_size'] ) ? $wbgGeneralStyling['wbg_title_font_size'] : 12 );
 $wbg_description_color = ( isset( $wbgGeneralStyling['wbg_description_color'] ) ? $wbgGeneralStyling['wbg_description_color'] : '#242424' );
 $wbg_description_font_size = ( isset( $wbgGeneralStyling['wbg_description_font_size'] ) ? $wbgGeneralStyling['wbg_description_font_size'] : 12 );
-
-if ( wbg_fs()->is_not_paying() ) {
-    $wbg_books_per_page = 10;
-    $wbg_display_pagination = 0;
-}
-
 // Shortcoded Options
 $wbg_author = '';
+$wbg_language = '';
 $wbgCategory = ( isset( $attr['category'] ) ? $attr['category'] : '' );
 $wbgDisplay = ( isset( $attr['display'] ) ? $attr['display'] : $wbg_books_per_page );
 $wbgPagination = ( isset( $attr['pagination'] ) ? $attr['pagination'] : $wbg_display_pagination );
@@ -90,6 +85,13 @@ if ( '' != $wbg_author_s ) {
     $wbgBooksArr['meta_query'] = array( array(
         'key'     => 'wbg_author',
         'value'   => $wbg_author_s,
+        'compare' => '=',
+    ) );
+}
+if ( '' != $wbg_language ) {
+    $wbgBooksArr['meta_query'] = array( array(
+        'key'     => 'wbg_language',
+        'value'   => $wbg_language,
         'compare' => '=',
     ) );
 }
@@ -338,7 +340,7 @@ if ( $wbgBooks->have_posts() ) {
                     <a href="<?php 
                     echo  esc_url( $wbgLink ) ;
                     ?>" class="button wbg-btn" target="_blank"><?php 
-                    echo  esc_html( $wbg_buynow_btn_txt ) ;
+                    esc_html_e( $wbg_buynow_btn_txt );
                     ?></a>
                   <?php 
                 }

@@ -283,7 +283,7 @@ esc_attr_e( $wbg_description_length );
         <tr class="wbg_display_buynow">
             <th scope="row">
                 <label for="wbg_display_buynow"><?php 
-_e( 'Display Buynow/Download Button', WBG_TXT_DOMAIN );
+_e( 'Display Download Button', WBG_TXT_DOMAIN );
 ?>?</label>
             </th>
             <td>
@@ -299,11 +299,49 @@ _e( 'Button Text', WBG_TXT_DOMAIN );
             </th>
             <td>
                 <input type="text" name="wbg_buynow_btn_txt" placeholder="<?php 
-_e( 'Download/Buynow', WBG_TXT_DOMAIN );
+_e( 'Download', WBG_TXT_DOMAIN );
 ?>" class="medium-text"
                     value="<?php 
 esc_attr_e( $wbg_buynow_btn_txt );
 ?>">
+            </td>
+        </tr>
+        <tr class="wbg_display_buy_now">
+            <th scope="row">
+                <label for="wbg_display_buy_now"><?php 
+_e( 'Display Buy Now Button', WBG_TXT_DOMAIN );
+?>?</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
+            </td>
+            <th scope="row">
+                <label for="wbg_buy_now_btn_txt"><?php 
+_e( 'Button Text', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                    <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                    <?php 
+}
+
+?>
             </td>
         </tr>
         <tr class="wbg_display_total_books">

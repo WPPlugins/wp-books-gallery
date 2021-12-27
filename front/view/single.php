@@ -28,6 +28,9 @@ foreach ( $wbgDetailsContent as $dc_name => $dc_value ) {
         ${"" . $dc_name} = $dc_value;
     }
 }
+// General Settings
+$wbgGeneralSettings = get_option( 'wbg_core_settings' );
+$wbg_gallery_page_slug = ( isset( $wbgGeneralSettings['wbg_gallery_page_slug'] ) ? $wbgGeneralSettings['wbg_gallery_page_slug'] : null );
 // Load Styling
 include WBG_PATH . 'assets/css/wbg-single.php';
 ?>
@@ -59,12 +62,14 @@ if ( have_posts() ) {
         $wbgPublisher = get_post_meta( $post->ID, 'wbg_publisher', true );
         $wbgPublished = get_post_meta( $post->ID, 'wbg_published_on', true );
         $wbgIsbn = get_post_meta( $post->ID, 'wbg_isbn', true );
+        $wbg_isbn_13 = get_post_meta( $post->ID, 'wbg_isbn_13', true );
         $wbgPages = get_post_meta( $post->ID, 'wbg_pages', true );
         $wbgCountry = get_post_meta( $post->ID, 'wbg_country', true );
         $wbgLanguage = get_post_meta( $post->ID, 'wbg_language', true );
         $wbgDimension = get_post_meta( $post->ID, 'wbg_dimension', true );
         $wbgFilesize = get_post_meta( $post->ID, 'wbg_filesize', true );
         $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
+        $wbg_item_weight = get_post_meta( $post->ID, 'wbg_item_weight', true );
         ?>
                 <div class="wbg-details-image">
                     <?php 
@@ -116,9 +121,13 @@ if ( have_posts() ) {
                                 <b><i class="fa fa-user-circle-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_author_label );
                 ?>:</b>
-                                <?php 
+                                <a href="<?php 
+                echo  esc_url( home_url( '/' . $wbg_gallery_page_slug . '/?wbg_author_s=' . urlencode( $wbgAuthor ) ) ) ;
+                ?>" class="wbg-single-link">
+                                    <?php 
                 esc_html_e( $wbgAuthor );
                 ?>
+                                </a>
                             </span>
                             <?php 
             }
@@ -134,7 +143,7 @@ if ( have_posts() ) {
                             <?php 
             $wbgCatArray = array();
             foreach ( $wbgCategory as $cat ) {
-                $wbgCatArray[] = $cat->name . '';
+                $wbgCatArray[] = "<a href='" . esc_url( home_url( '/' . $wbg_gallery_page_slug . '/?wbg_category_s=' . urlencode( $cat->name ) ) ) . "' class='wbg-single-link'>" . $cat->name . "</a>";
             }
             echo  implode( ', ', $wbgCatArray ) ;
             ?>
@@ -341,9 +350,11 @@ if ( have_posts() ) {
         
         }
         
-        if ( !$wbg_details_is_external ) {
+        if ( null !== $wbg_gallery_page_slug ) {
             ?>
-                        <a href="#" class="button wbg-btn-back" onclick="javascript:history.back()" style="padding:10px 15px;"><< <?php 
+                        <a href="<?php 
+            echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
+            ?>" class="button wbg-btn-back"><i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
             _e( 'Back', WBG_TXT_DOMAIN );
             ?></a>
                         <?php 
@@ -351,6 +362,10 @@ if ( have_posts() ) {
         
         ?>
                 </div>
+
+                <?php 
+        //echo do_shortcode('[WPCR_SHOW POSTID="' . $post->ID . '" NUM="10"]');
+        ?>
                 
             <?php 
     }

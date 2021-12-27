@@ -309,6 +309,8 @@ esc_attr_e( $wbg_isbn_label );
 ?>">
             </td>
         </tr>
+        <?php 
+?>
         <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_display_page"><?php 
@@ -434,6 +436,10 @@ esc_attr_e( $wbg_filesize_label );
 ?>">
             </td>
         </tr>
+        
+        <?php 
+?>
+
         <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_display_description"><?php 

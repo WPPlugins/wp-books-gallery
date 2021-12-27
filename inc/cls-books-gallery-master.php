@@ -4,6 +4,7 @@ if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
 require_once WBG_PATH . 'core/core.php';
+require_once WBG_PATH . 'core/general.php';
 require_once WBG_PATH . 'core/gallery-content.php';
 include_once WBG_PATH . 'core/search-content.php';
 include_once WBG_PATH . 'core/search-styles.php';

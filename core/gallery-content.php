@@ -118,6 +118,16 @@ trait Wbg_Gallery_Settings_Content
                 'default'   => 'Download',
             ],
             [
+                'name'      => 'wbg_display_buy_now',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_buy_now_btn_txt',
+                'type'      => 'text',
+                'default'   => 'Buy Now',
+            ],
+            [
                 'name'      => 'wbg_display_total_books',
                 'type'      => 'boolean',
                 'default'   => false,

@@ -19,7 +19,7 @@ if ( '' !== $wbg_category_s ) {
 
 ?>
 <form method="GET" action="<?php 
-echo  get_permalink( $post->ID ) ;
+echo get_permalink( $post->ID ) ;
 ?>" id="wbg-search-form">
   <?php 
 //if(function_exists('wp_nonce_field')) { wp_nonce_field('wbg_nonce_field'); }
@@ -242,7 +242,7 @@ esc_attr_e( $wbg_search_btn_txt );
     </div>
     <div class="wbg-search-item">
       <a href="<?php 
-echo  get_permalink( $post->ID ) ;
+echo get_permalink( $post->ID ) ;
 ?>" class="fa fa-refresh" id="wbg-search-refresh"></a>
     </div>
 

@@ -10,6 +10,7 @@ $wbgp_buy_link = get_post_meta( $post->ID, 'wbgp_buy_link', true );
 $wbg_publisher = get_post_meta( $post->ID, 'wbg_publisher', true );
 $wbg_published_on = get_post_meta( $post->ID, 'wbg_published_on', true );
 $wbg_isbn = get_post_meta( $post->ID, 'wbg_isbn', true );
+$wbg_isbn_13 = get_post_meta( $post->ID, 'wbg_isbn_13', true );
 $wbg_pages = get_post_meta( $post->ID, 'wbg_pages', true );
 $wbg_country = get_post_meta( $post->ID, 'wbg_country', true );
 $wbg_language = get_post_meta( $post->ID, 'wbg_language', true );
@@ -20,6 +21,7 @@ $wbgp_regular_price = get_post_meta( $post->ID, 'wbgp_regular_price', true );
 $wbgp_sale_price = get_post_meta( $post->ID, 'wbgp_sale_price', true );
 $wbg_cost_type = get_post_meta( $post->ID, 'wbg_cost_type', true );
 $wbg_is_featured = get_post_meta( $post->ID, 'wbg_is_featured', true );
+$wbg_item_weight = get_post_meta( $post->ID, 'wbg_item_weight', true );
 ?>
 <table class="form-table">
     <tr>
@@ -73,6 +75,26 @@ _e( 'ISBN', WBG_TXT_DOMAIN );
             <input type="text" name="wbg_isbn" value="<?php 
 esc_attr_e( $wbg_isbn );
 ?>" class="medium-text">
+        </td>
+    </tr>
+    <tr>
+        <th scope="row">
+            <label><?php 
+_e( 'ISBN-13', WBG_TXT_DOMAIN );
+?>:</label>
+        </th>
+        <td>
+            <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                <?php 
+}
+
+?>
         </td>
     </tr>
     <tr>
@@ -236,6 +258,26 @@ if ( wbg_fs()->is_not_paying() ) {
     ?>
                 <span><?php 
     echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+    ?></span>
+                <?php 
+}
+
+?>
+        </td>
+    </tr>
+    <tr>
+        <th scope="row">
+            <label><?php 
+_e( 'Item Weight', WBG_TXT_DOMAIN );
+?>:</label>
+        </th>
+        <td>
+            <?php 
+
+if ( wbg_fs()->is_not_paying() ) {
+    ?>
+                <span><?php 
+    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
     ?></span>
                 <?php 
 }
