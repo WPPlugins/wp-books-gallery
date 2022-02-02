@@ -9,47 +9,48 @@ if ( ! defined( 'ABSPATH' ) ) {
 trait Wbg_Core
 {
 	protected $data;
-    protected $hmCurrency = '';
+  protected $hmCurrency = '';
 
 	protected function wbg_build_set_settings_options( $fields, $post ) {
 
 		$this->data = [];
 
 		$i=0;
-        foreach ( $fields as $field => $value ) {
+        
+    foreach ( $fields as $field => $value ) {
 
-            if ( 'string' === $fields[$i]['type'] ) {
+        if ( 'string' === $fields[$i]['type'] ) {
 
-                $this->data[$fields[$i]['name']] = isset( $post[$fields[$i]['name']] ) && filter_var( $post[$fields[$i]['name']], FILTER_SANITIZE_STRING ) ? $post[$fields[$i]['name']] : $fields[$i]['default'];
+            $this->data[$fields[$i]['name']] = isset( $post[$fields[$i]['name']] ) && filter_var( $post[$fields[$i]['name']], FILTER_SANITIZE_STRING ) ? $post[$fields[$i]['name']] : $fields[$i]['default'];
 
-            }
-            if ( 'number' === $fields[$i]['type'] ) {
-
-                $this->data[$fields[$i]['name']] = isset( $post[$fields[$i]['name']] ) && filter_var( $post[$fields[$i]['name']], FILTER_SANITIZE_NUMBER_INT ) ? $post[$fields[$i]['name']] : $fields[$i]['default'];
-
-            }
-            if ( 'boolean' === $fields[$i]['type'] ) {
-
-                $this->data[$fields[$i]['name']] = isset( $post[$fields[$i]['name']] ) ? $post[$fields[$i]['name']] : $fields[$i]['default'];
-
-            }
-            if ( 'text' === $this->fields[$i]['type'] ) {
-
-                $this->data[$this->fields[$i]['name']] = isset( $post[$this->fields[$i]['name']] ) ? sanitize_text_field( $post[$this->fields[$i]['name']] ) : $this->fields[$i]['default'];
-
-            }
-            if ( 'textarea' === $this->fields[$i]['type'] ) {
-
-                $this->data[$this->fields[$i]['name']] = isset( $post[$this->fields[$i]['name']] ) ? sanitize_textarea_field( $post[$this->fields[$i]['name']] ) : $this->fields[$i]['default'];
-
-            }
-            if ( 'email' === $this->fields[$i]['type'] ) {
-
-                $this->data[$this->fields[$i]['name']] = isset( $post[$this->fields[$i]['name']] ) ? sanitize_email( $post[$this->fields[$i]['name']] ) : $this->fields[$i]['default'];
-
-            }
-            $i++;
         }
+        if ( 'number' === $fields[$i]['type'] ) {
+
+            $this->data[$fields[$i]['name']] = isset( $post[$fields[$i]['name']] ) && filter_var( $post[$fields[$i]['name']], FILTER_SANITIZE_NUMBER_INT ) ? $post[$fields[$i]['name']] : $fields[$i]['default'];
+
+        }
+        if ( 'boolean' === $fields[$i]['type'] ) {
+
+            $this->data[$fields[$i]['name']] = isset( $post[$fields[$i]['name']] ) ? $post[$fields[$i]['name']] : $fields[$i]['default'];
+
+        }
+        if ( 'text' === $this->fields[$i]['type'] ) {
+
+            $this->data[$this->fields[$i]['name']] = isset( $post[$this->fields[$i]['name']] ) ? sanitize_text_field( $post[$this->fields[$i]['name']] ) : $this->fields[$i]['default'];
+
+        }
+        if ( 'textarea' === $this->fields[$i]['type'] ) {
+
+            $this->data[$this->fields[$i]['name']] = isset( $post[$this->fields[$i]['name']] ) ? sanitize_textarea_field( $post[$this->fields[$i]['name']] ) : $this->fields[$i]['default'];
+
+        }
+        if ( 'email' === $this->fields[$i]['type'] ) {
+
+            $this->data[$this->fields[$i]['name']] = isset( $post[$this->fields[$i]['name']] ) ? sanitize_email( $post[$this->fields[$i]['name']] ) : $this->fields[$i]['default'];
+
+        }
+        $i++;
+    }
 
 		return $this->data;
 	}
@@ -57,19 +58,20 @@ trait Wbg_Core
 	protected function wbg_build_get_settings_options( $fields, $settings ) {
 		
 		$this->data = [];
-        $i=0;
+    $i=0;
 
-        foreach ( $fields as $option => $value ) {
-            $this->data[$fields[$i]['name']]  = isset( $settings[$fields[$i]['name']] ) ? $settings[$fields[$i]['name']] : $fields[$i]['default'];
-            $i++;
-        }
+    foreach ( $fields as $option => $value ) {
+
+      $this->data[$fields[$i]['name']]  = isset( $settings[$fields[$i]['name']] ) ? $settings[$fields[$i]['name']] : $fields[$i]['default'];
+      $i++;
+    }
 
 		return $this->data;
 	}
 
-    protected function wbg_get_all_currency() {
+  protected function wbg_get_all_currency() {
 
-        $this->hmCurrency = '[
+    $this->hmCurrency = '[
             {
               "currency": "Albania Lek",
               "abbreviation": "ALL",
@@ -606,6 +608,11 @@ trait Wbg_Core
               "symbol": "&#8372;"
             },
             {
+              "currency": "United Arab Emirates",
+              "abbreviation": "AED",
+              "symbol": "&#x62f;&#x2e;&#x625;"
+            },
+            {
               "currency": "United Kingdom Pound",
               "abbreviation": "GBP",
               "symbol": "&#163;"
@@ -647,16 +654,17 @@ trait Wbg_Core
             }
           ]';
 
-        return json_decode( $this->hmCurrency );
-    }
+    return json_decode( $this->hmCurrency );
+  }
 
-    public function wbg_get_currency_symbol( $cr ) {
+  public function wbg_get_currency_symbol( $cr ) {
 
-      $wbgCurrency = $this->wbg_get_all_currency();
-      foreach ( $wbgCurrency as $currency ) {
-          if ( $cr === $currency->abbreviation ) {
-            return $currency->symbol;
-          }
+    $wbgCurrency = $this->wbg_get_all_currency();
+    foreach ( $wbgCurrency as $currency ) {
+      if ( $cr === $currency->abbreviation ) {
+        return $currency->symbol;
       }
     }
+  }
+  
 }

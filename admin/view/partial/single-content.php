@@ -239,6 +239,8 @@ esc_attr_e( $wbg_publisher_label );
 ?>">
             </td>
         </tr>
+        <?php 
+?>
         <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_display_publish_date"><?php 

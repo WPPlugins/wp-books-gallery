@@ -242,6 +242,7 @@ class WBG_Admin
             'wbg_download_link'  => ( isset( $_POST['wbg_download_link'] ) ? sanitize_text_field( $_POST['wbg_download_link'] ) : '' ),
             'wbgp_buy_link'      => ( isset( $_POST['wbgp_buy_link'] ) ? sanitize_text_field( $_POST['wbgp_buy_link'] ) : '' ),
             'wbg_publisher'      => ( isset( $_POST['wbg_publisher'] ) ? sanitize_text_field( $_POST['wbg_publisher'] ) : '' ),
+            'wbg_co_publisher'   => ( isset( $_POST['wbg_co_publisher'] ) ? sanitize_text_field( $_POST['wbg_co_publisher'] ) : '' ),
             'wbg_published_on'   => ( isset( $_POST['wbg_published_on'] ) ? sanitize_text_field( $_POST['wbg_published_on'] ) : '' ),
             'wbg_isbn'           => ( isset( $_POST['wbg_isbn'] ) ? sanitize_text_field( $_POST['wbg_isbn'] ) : '' ),
             'wbg_isbn_13'        => ( isset( $_POST['wbg_isbn_13'] ) ? sanitize_text_field( $_POST['wbg_isbn_13'] ) : '' ),

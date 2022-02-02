@@ -19,6 +19,12 @@
       -webkit-animation: rotation 0.8s  linear;
       <?php
     }
+    if ( 'flip' === $wbg_book_image_animation ) {
+      ?>
+      -webkit-transform: scaleX(-1);
+      transform: scaleX(-1);
+      <?php
+    }
     ?>
   }
   .wbg-main-wrapper .wbg-item a.wbg-btn {

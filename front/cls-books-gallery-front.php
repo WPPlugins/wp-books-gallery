@@ -10,6 +10,7 @@ class WBG_Front
 {
     use 
         Wbg_Core,
+        Wbg_Core_Settings,
         Wbg_Gallery_Settings_Content,
         Wbg_Search_Content_Settings,
         Wbg_Search_Styles_Settings,
@@ -98,6 +99,13 @@ class WBG_Front
         foreach ( $wbgSearchStyles as $ss_name => $ss_value ) {
             if ( isset( $wbgSearchStyles[$ss_name] ) ) {
                 ${"" . $ss_name} = $ss_value;
+            }
+        }
+        // General Settings
+        $wbgCoreSettings = $this->wbg_get_core_settings();
+        foreach ( $wbgCoreSettings as $core_name => $core_value ) {
+            if ( isset( $wbgCoreSettings[$core_name] ) ) {
+                ${"" . $core_name} = $core_value;
             }
         }
         $output = '';

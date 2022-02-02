@@ -37,6 +37,11 @@ trait Wbg_Core_Settings
                 'type'      => 'text',
                 'default'   => '',
             ],
+            [
+                'name'      => 'wbg_prefered_author',
+                'type'      => 'string',
+                'default'   => 'single',
+            ],
         ];
     }
 }

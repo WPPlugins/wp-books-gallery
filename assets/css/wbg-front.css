@@ -229,6 +229,7 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
     width: 50px;
     height: 45px;
     border: 1px solid #666666;
+    margin: auto;
 }
 
 .wbg-search-container .wbg-search-item a#wbg-search-refresh:hover {

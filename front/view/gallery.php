@@ -282,37 +282,43 @@ if ( $wbgBooks->have_posts() ) {
         }
         
         if ( '1' == $wbg_display_category ) {
-            ?>
-              <span>
-                  <?php 
-            echo  esc_html( $wbg_cat_label_txt ) ;
-            ?>
-                  <?php 
-            $wbgCatArray = array();
             $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array(
                 'fields' => 'all',
             ) );
-            foreach ( $wbgCategory as $cat ) {
-                $wbgCatArray[] = $cat->name . '';
+            
+            if ( !empty($wbgCategory) ) {
+                ?>
+                <span>
+                    <?php 
+                echo  esc_html( $wbg_cat_label_txt ) ;
+                ?>
+                    <?php 
+                $wbgCatArray = array();
+                foreach ( $wbgCategory as $cat ) {
+                    $wbgCatArray[] = $cat->name . '';
+                }
+                echo  implode( ', ', $wbgCatArray ) ;
+                ?>
+                </span>
+                <?php 
             }
-            echo  implode( ', ', $wbgCatArray ) ;
-            ?>
-              </span>
-            <?php 
+        
         }
         
-        ?>
-            <?php 
         
         if ( $wbg_display_author ) {
-            ?>
-              <span>
-                  <?php 
             $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
-            echo  ( '' !== $wbgAuthor ? esc_html( $wbg_author_label_txt ) . '  ' . esc_html( $wbgAuthor ) : '' ) ;
-            ?>
-              </span>
-            <?php 
+            
+            if ( '' !== $wbgAuthor ) {
+                ?>
+                <span>
+                    <?php 
+                esc_html_e( $wbg_author_label_txt ) . '&nbsp;' . esc_html_e( $wbgAuthor );
+                ?>
+                </span>
+                <?php 
+            }
+        
         }
         
         ?>

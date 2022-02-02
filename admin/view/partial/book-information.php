@@ -8,6 +8,7 @@ $wbg_author = get_post_meta( $post->ID, 'wbg_author', true );
 $wbg_download_link = get_post_meta( $post->ID, 'wbg_download_link', true );
 $wbgp_buy_link = get_post_meta( $post->ID, 'wbgp_buy_link', true );
 $wbg_publisher = get_post_meta( $post->ID, 'wbg_publisher', true );
+$wbg_co_publisher = get_post_meta( $post->ID, 'wbg_co_publisher', true );
 $wbg_published_on = get_post_meta( $post->ID, 'wbg_published_on', true );
 $wbg_isbn = get_post_meta( $post->ID, 'wbg_isbn', true );
 $wbg_isbn_13 = get_post_meta( $post->ID, 'wbg_isbn_13', true );
@@ -48,6 +49,22 @@ esc_attr_e( $wbg_publisher );
 ?>" class="regular-text">
         </td>
     </tr>
+    <tr>
+        <th scope="row">
+            <label><?php 
+_e( 'Co-Publisher', WBG_TXT_DOMAIN );
+?>:</label>
+        </th>
+        <td>
+            <?php 
+?>
+                <span><?php 
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
+                <?php 
+?>
+        </td>
+    </tr>
 
     <?php 
 do_action( 'wbg_admin_book_meta_after_publisher' );
@@ -85,15 +102,11 @@ _e( 'ISBN-13', WBG_TXT_DOMAIN );
         </th>
         <td>
             <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                 <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                 <?php 
-}
-
 ?>
         </td>
     </tr>

@@ -104,6 +104,16 @@ trait Wbg_Single_Content_Settings
                 'default'   => 'Publisher',
             ],
             [
+                'name'      => 'wbg_display_co_publisher',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_co_publisher_label',
+                'type'      => 'text',
+                'default'   => 'Co-Publisher',
+            ],
+            [
                 'name'      => 'wbg_display_isbn',
                 'type'      => 'boolean',
                 'default'   => false,

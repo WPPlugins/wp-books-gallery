@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.0
 Tested up to: 5.8.2
-Stable tag: 3.3
+Stable tag: 3.4
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -170,6 +170,9 @@ https://youtu.be/nR_3v1TkaZo
 * Grade Level Info in Book Details Page
 * ISBN-13 Option Available
 * Item Weight Option Available
+* Multiple Author Option Available
+* Co-Publisher Option Available
+* Co-Publisher Show-Hide Option Available
 
 
 [Get the pro](https://books-gallery.com/pricing-faq/)
@@ -178,13 +181,17 @@ https://youtu.be/nR_3v1TkaZo
 **📋 Translation Ready:**
 
 * POT file included (/languages/)
-* Bengoli ()
+* Bengoli
 * Farsi (Iran)
 * Spanish (Spain)
 * Spanish (Ecuador)
 * Spanish (Venezuela)
 * Spanish (Mexico)
 * Swedish (Sweden)
+* Romanian
+* French (France)
+* Arabic
+* German
 
 
 **👍 Thanks For Translation:**
@@ -291,18 +298,25 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
+= 3.4 =
+
+* United Arab Emirates currency added
+
 = 3.3 =
+
 * General Setings Page Added
 * Gallery Page Url Slug Option added
 * Gallery Page Slug Applied to Back Button
 * Search Filter on Author and Category Link in Details Page
 
 = 3.2 =
+
 * Admin Tab Styling Overlap Issue Fixed
 * Admin Sidebar Link Updated
 * Icon Added to Details Page Book Info
 
 = 3.1 =
+
 * Minor bug fixing
 * Code optimized
 * Search button border issue fixed
@@ -315,11 +329,13 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Search Refresh Icon Changed
 
 = 2.9 =
+
 * Minor fixing
 * Max width applied to details page
 * Notice error fixed in details page
 
 = 2.8 =
+
 * Usage & Tutorial Page Added
 * Download button Url open in new tab
 * Minor fixing

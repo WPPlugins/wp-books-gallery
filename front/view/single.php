@@ -15,6 +15,13 @@ foreach ( $wpsdGallerySettingsContent as $gscKey => $gscValue ) {
         ${"" . $gscKey} = $gscValue;
     }
 }
+// General Settings
+$wbgCoreSettings = $wbg_front_new->wbg_get_core_settings();
+foreach ( $wbgCoreSettings as $core_name => $core_value ) {
+    if ( isset( $wbgCoreSettings[$core_name] ) ) {
+        ${"" . $core_name} = $core_value;
+    }
+}
 $wbgpCurrencySymbol = $wbg_front_new->wbg_get_currency_symbol( $wbgp_currency );
 // Gallery Settings Styling
 $wbgGeneralStyling = get_option( 'wbg_general_styles' );
@@ -60,6 +67,7 @@ if ( have_posts() ) {
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
         $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
         $wbgPublisher = get_post_meta( $post->ID, 'wbg_publisher', true );
+        $wbg_co_publisher = get_post_meta( $post->ID, 'wbg_co_publisher', true );
         $wbgPublished = get_post_meta( $post->ID, 'wbg_published_on', true );
         $wbgIsbn = get_post_meta( $post->ID, 'wbg_isbn', true );
         $wbg_isbn_13 = get_post_meta( $post->ID, 'wbg_isbn_13', true );
@@ -128,6 +136,8 @@ if ( have_posts() ) {
                 esc_html_e( $wbgAuthor );
                 ?>
                                 </a>
+                                <?php 
+                ?>
                             </span>
                             <?php 
             }

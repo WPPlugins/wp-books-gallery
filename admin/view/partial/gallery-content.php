@@ -93,7 +93,12 @@ echo  ( 'rotate-360' === $wbg_book_image_animation ? 'selected' : '' ) ;
 ?> ><?php 
 _e( 'Rotate 360', WBG_TXT_DOMAIN );
 ?></option>
+                    <?php 
+?>
                 </select>
+                <?php 
+_e( 'For more option please upgrade to pro.', WBG_TXT_DOMAIN );
+?>
             </td>
         </tr>
         <tr class="wbg_gallary_sorting">
@@ -111,6 +116,11 @@ _e( 'Select One', WBG_TXT_DOMAIN );
 echo  ( 'title' === $wbg_gallary_sorting ? 'selected' : '' ) ;
 ?> ><?php 
 _e( 'Name', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="name" <?php 
+echo  ( 'name' === $wbg_gallary_sorting ? 'selected' : '' ) ;
+?> ><?php 
+_e( 'Slug/Url', WBG_TXT_DOMAIN );
 ?></option>
                     <option value="wbg_author" <?php 
 echo  ( 'wbg_author' === $wbg_gallary_sorting ? 'selected' : '' ) ;
@@ -426,15 +436,11 @@ _e( 'Display Rating', WBG_TXT_DOMAIN );
             </th>
             <td colspan="3">
                 <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                     <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                     <?php 
-}
-
 ?>
             </td>
         </tr>
