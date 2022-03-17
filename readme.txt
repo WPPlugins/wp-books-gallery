@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.0
 Tested up to: 5.9.1
-Stable tag: 3.6
+Stable tag: 3.7
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -173,6 +173,9 @@ https://youtu.be/nR_3v1TkaZo
 * Multiple Author Option Available
 * Co-Publisher Option Available
 * Co-Publisher Show-Hide Option Available
+* Allow Only Logged-in Users to Download Books
+* Import Books with CSV Format - Addon Available
+* Import Books from Open Library
 
 
 [Get the pro](https://books-gallery.com/pricing-faq/)
@@ -297,6 +300,9 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 
 == Changelog ==
+
+= 3.7 =
+* Spelling issue fixed
 
 = 3.6 =
 * Security fix
