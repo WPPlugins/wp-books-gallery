@@ -224,6 +224,11 @@ trait Wbg_Single_Content_Settings
                 'default'   => false,
             ],
             [
+                'name'      => 'wbg_display_subtitle',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
                 'name'      => 'wbg_display_sidebar',
                 'type'      => 'boolean',
                 'default'   => false,

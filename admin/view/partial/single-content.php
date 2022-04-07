@@ -481,6 +481,22 @@ echo  ( $wbg_display_download_button ? 'checked' : null ) ;
         </tr>
         <tr>
             <th scope="row" style="text-align: right;">
+                <label for="wbg_display_subtitle"><?php 
+_e( 'Display Sub-Title', WBG_TXT_DOMAIN );
+?></label>
+            </th>
+            <td>
+                <?php 
+?>
+                    <span><?php 
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
+                    <?php 
+?>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row" style="text-align: right;">
                 <label for="wbg_display_sidebar"><?php 
 _e( 'Display Sidebar', WBG_TXT_DOMAIN );
 ?>?</label>

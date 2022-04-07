@@ -239,6 +239,29 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
 }
 
 
+/* Selectize Started */
+
+.selectize-input {
+    min-height: 44px;
+    line-height: 30px;
+    text-align: left;
+    padding: 6px 10px;
+}
+
+.selectize-control.single .selectize-input::after {
+    right: 10px;
+    margin-top: -2px;
+}
+
+.selectize-dropdown [data-selectable].option {
+    font-size: 12px;
+    text-align: left;
+}
+
+
+/* Selectize Ended */
+
+
 /* Search Form Ended */
 
 

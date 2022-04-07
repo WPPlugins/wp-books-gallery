@@ -65,12 +65,14 @@ if ( have_posts() ) {
             'fields' => 'all',
         ) );
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
+        $wbg_sub_title = get_post_meta( $post->ID, 'wbg_sub_title', true );
         $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
         $wbgPublisher = get_post_meta( $post->ID, 'wbg_publisher', true );
         $wbg_co_publisher = get_post_meta( $post->ID, 'wbg_co_publisher', true );
         $wbgPublished = get_post_meta( $post->ID, 'wbg_published_on', true );
         $wbgIsbn = get_post_meta( $post->ID, 'wbg_isbn', true );
         $wbg_isbn_13 = get_post_meta( $post->ID, 'wbg_isbn_13', true );
+        $wbg_asin = get_post_meta( $post->ID, 'wbg_asin', true );
         $wbgPages = get_post_meta( $post->ID, 'wbg_pages', true );
         $wbgCountry = get_post_meta( $post->ID, 'wbg_country', true );
         $wbgLanguage = get_post_meta( $post->ID, 'wbg_language', true );
@@ -78,6 +80,8 @@ if ( have_posts() ) {
         $wbgFilesize = get_post_meta( $post->ID, 'wbg_filesize', true );
         $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
         $wbg_item_weight = get_post_meta( $post->ID, 'wbg_item_weight', true );
+        $wbg_edition = get_post_meta( $post->ID, 'wbg_edition', true );
+        $wbg_illustrator = get_post_meta( $post->ID, 'wbg_illustrator', true );
         ?>
                 <div class="wbg-details-image">
                     <?php 

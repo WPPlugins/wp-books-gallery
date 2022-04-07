@@ -1,4 +1,9 @@
 <style type="text/css">
+    .wbg-single-subtitle {
+        margin-bottom: 10px;
+        font-size: 18px;
+        font-style: italic;
+    }
     a.wbg-single-link {
         color: #242424;
         text-decoration: none;

@@ -25,6 +25,9 @@ class WBG_Front
     
     function wbg_front_assets()
     {
+        // searchable dropdown select Style
+        wp_register_style( 'wbg-selectize', '//cdnjs.cloudflare.com/ajax/libs/selectize.js/0.12.6/css/selectize.bootstrap3.min.css' );
+        wp_enqueue_style( 'wbg-selectize' );
         wp_enqueue_style(
             $this->wbg_assets_prefix . 'font-awesome',
             WBG_ASSETS . 'css/font-awesome/css/font-awesome.min.css',
@@ -70,6 +73,8 @@ class WBG_Front
             $this->wbg_version,
             TRUE
         );
+        // searchable dropdown select js
+        wp_enqueue_script( 'wbg-selectize', '//cdnjs.cloudflare.com/ajax/libs/selectize.js/0.12.6/js/standalone/selectize.min.js' );
     }
     
     function wbg_load_shortcode()
