@@ -5,6 +5,11 @@
  *
  */
 get_header();
+// Action Before Main Wrapper
+do_action( 'wbg_front_single_parent_section_before' );
+?>
+
+<?php 
 require_once WBG_PATH . 'front/' . WBG_CLS_PRFX . 'front.php';
 $wbg_front_new = new WBG_Front( WBG_VERSION );
 // Gallery Settings Content
@@ -430,4 +435,6 @@ if ( $wbg_display_sidebar ) {
 </div>
 
 <?php 
+// Action After Main Wrapper
+do_action( 'wbg_front_single_parent_section_after' );
 get_footer();

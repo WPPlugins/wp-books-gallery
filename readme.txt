@@ -2,9 +2,9 @@
 Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
-Requires at least: 5.0
-Tested up to: 5.9.2
-Stable tag: 3.8
+Requires at least: 5.2
+Tested up to: 5.9.3
+Stable tag: 3.9
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -305,9 +305,14 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
+= 3.9 =
+
+* Action before/after added in front single page
+* Search reset button background, border, font color option added
+
 = 3.8 =
+
 * Searchable dropdown for search panel added
-* Minor CSS changed
 
 = 3.7 =
 

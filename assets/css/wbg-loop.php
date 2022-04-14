@@ -1,8 +1,26 @@
 <style type="text/css">
+  /* Search Panel */
+  .wbg-search-container {
+    background: <?php esc_html_e( $wbg_search_panel_bg_color ); ?>;
+    border: <?php esc_html_e( $wbg_search_panel_border_width ); ?>px solid <?php esc_html_e( $wbg_search_panel_border_color ); ?>;
+    border-radius: <?php esc_html_e( $wbg_search_panel_border_radius ); ?>px;
+  }
+  /* Search Input */
+  .wbg-search-container .wbg-search-item input[type="text"],
+  .selectize-control.single .selectize-input {
+    background-color: <?php esc_html_e( $wbg_search_panel_input_bg_color ); ?>;
+  }
+  /* Search Button */
   .wbg-search-container .wbg-search-item .submit-btn {
     background: <?php echo esc_html( $wbg_btn_color ); ?>;
     border: 1px solid <?php echo esc_html( $wbg_btn_border_color ); ?>;
     color: <?php echo esc_html( $wbg_btn_font_color ); ?>;
+  }
+  /* Search Reset Button */
+  .wbg-search-container .wbg-search-item a#wbg-search-refresh {
+    background: <?php echo esc_html( $wbg_search_reset_bg_color ); ?>;
+    border: 1px solid <?php echo esc_html( $wbg_search_reset_border_color ); ?>;
+    color: <?php echo esc_html( $wbg_search_reset_font_color ); ?>;
   }
   .wbg-main-wrapper .wbg-item {
     border: 1px solid <?php esc_html_e( $wbg_loop_book_border_color ); ?>;

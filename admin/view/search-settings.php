@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <div id="wph-wrap-all" class="wrap wbg-search-panel-settings">
     
     <div class="settings-banner">
-        <h2><i class="fa fa-cogs" aria-hidden="true"></i>&nbsp;<?php _e('Search Panel Settings', WBG_TXT_DOMAIN); ?></h2>
+        <h2><i class="fa fa-search" aria-hidden="true"></i>&nbsp;<?php _e('Search Panel Settings', WBG_TXT_DOMAIN); ?></h2>
     </div>
 
     <?php 
@@ -32,10 +32,10 @@ if ( ! defined( 'ABSPATH' ) ) {
                 <?php 
                 switch ( $tab ) {
                     case 'styles':
-                        include WBG_PATH . 'admin/view/partial/search-styles-settings.php';
+                        include WBG_PATH . 'admin/view/partial/search-styles.php';
                         break;
                     default:
-                        include WBG_PATH . 'admin/view/partial/search-content-settings.php';
+                        include WBG_PATH . 'admin/view/partial/search-content.php';
                         break;
                 } 
                 ?>

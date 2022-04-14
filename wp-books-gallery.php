@@ -1,13 +1,18 @@
 <?php
 /**
- * Plugin Name:	WordPress Books Gallery
- * Plugin URI:	https://wordpress.org/plugins/wp-books-gallery/
- * Description:	Best Books Showcase & Library Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
- * Version:		3.8
- * Author:		HM Plugin
- * Author URI:	https://hmplugin.com
- * License:		GPL-2.0+
- * License URI:	http://www.gnu.org/licenses/gpl-2.0.txt
+ * Plugin Name:	        WordPress Books Gallery
+ * Plugin URI:	        https://wordpress.org/plugins/wp-books-gallery/
+ * Description:	        Best Books Showcase & Library Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
+ * Version:		        3.9
+ * Author:		        HM Plugin
+ * Author URI:	        https://hmplugin.com
+ * Requires at least:   5.2
+ * Requires PHP:        7.2
+ * Tested up to:        5.9.3
+ * Text Domain:         wp-books-gallery
+ * Domain Path:         /languages/
+ * License:		        GPL-2.0+
+ * License URI:	        http://www.gnu.org/licenses/gpl-2.0.txt
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -28,7 +33,7 @@ if ( function_exists('wbg_fs') ) {
         define( 'WBG_PRFX', 'wbg_' );
         define( 'WBG_CLS_PRFX', 'cls-books-gallery-' );
         define( 'WBG_TXT_DOMAIN', 'wp-books-gallery' );
-        define( 'WBG_VERSION', '3.8' );
+        define( 'WBG_VERSION', '3.9' );
 
         require_once WBG_PATH . "/lib/freemius-integrator.php";
 

@@ -3,8 +3,23 @@
     // USE STRICT
     "use strict";
 
-    var wbgColorPicker = ['#wbg_btn_color', '#wbg_btn_font_color', '#wbg_btn_border_color', '#wbg_download_btn_color', '#wbg_download_btn_font_color', '#wbg_title_color',
-        '#wbg_title_hover_color', '#wbg_description_color', '#wbg_loop_book_border_color', '#wbg_loop_book_bg_color',
+    var wbgColorPicker = [
+        '#wbg_btn_color',
+        '#wbg_btn_font_color',
+        '#wbg_btn_border_color',
+        '#wbg_search_reset_bg_color',
+        '#wbg_search_reset_border_color',
+        '#wbg_search_reset_font_color',
+        '#wbg_search_panel_bg_color',
+        '#wbg_search_panel_border_color',
+        '#wbg_search_panel_input_bg_color',
+        '#wbg_download_btn_color',
+        '#wbg_download_btn_font_color',
+        '#wbg_title_color',
+        '#wbg_title_hover_color',
+        '#wbg_description_color',
+        '#wbg_loop_book_border_color',
+        '#wbg_loop_book_bg_color',
     ];
 
     $.each(wbgColorPicker, function(index, value) {

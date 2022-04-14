@@ -25,14 +25,14 @@ if ( ! defined( 'ABSPATH' ) ) {
         </div>
     </div>
     <div class="postbox">
-        <h3 class="hndle"><span>Join HM Plugin on facebook</span></h3>
+        <h3 class="hndle"><span>Join us on facebook</span></h3>
         <div class="inside centered">
         <p style="margin-bottom: 1px! important;"><a href='https://www.facebook.com/wpbooksgalleryplugin' class="button button-info" target="_blank">Join Books Gallery<span class="dashicons dashicons-facebook" style="position: relative; top: 3px; margin-left: 3px; color: #0fb9da;"></span></a></p>
         </div>
     </div>
 
     <div class="postbox">
-        <h3 class="hndle"><span>Follow HM Plugin on twitter</span></h3>
+        <h3 class="hndle"><span>Follow us on twitter</span></h3>
         <div class="inside centered">
             <a href="https://twitter.com/hmplugin" target="_blank" class="button button-secondary">Follow @hmplugin<span class="dashicons dashicons-twitter" style="position: relative; top: 3px; margin-left: 3px; color: #0fb9da;"></span></a>
         </div>

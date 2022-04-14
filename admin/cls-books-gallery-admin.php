@@ -340,7 +340,7 @@ class WBG_Admin
             $wbgShowMessage = $this->wbg_set_search_styles_settings( $_POST );
         }
         $wbgSearchStyles = $this->wbg_get_search_styles_settings();
-        require_once WBG_PATH . 'admin/view/wbg-search-settings.php';
+        require_once WBG_PATH . 'admin/view/search-settings.php';
     }
     
     function wbg_details_settings()

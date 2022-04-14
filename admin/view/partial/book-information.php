@@ -79,7 +79,7 @@ _e( 'Co-Publisher', WBG_TXT_DOMAIN );
             <?php 
 ?>
                 <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
 ?></span>
                 <?php 
 ?>
@@ -214,15 +214,11 @@ _e( 'Buy From Link', WBG_TXT_DOMAIN );
         </th>
         <td>
             <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                 <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                 <?php 
-}
-
 ?>
         </td>
     </tr>
@@ -246,15 +242,11 @@ _e( 'Cost Type', WBG_TXT_DOMAIN );
         </th>
         <td>
             <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                 <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                 <?php 
-}
-
 ?>
         </td>
     </tr>
@@ -282,15 +274,11 @@ _e( 'Regular Price', WBG_TXT_DOMAIN );
         </th>
         <td>
             <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                 <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                 <?php 
-}
-
 ?>
         </td>
     </tr>
@@ -302,15 +290,11 @@ _e( 'Discount Price', WBG_TXT_DOMAIN );
         </th>
         <td>
             <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                 <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                 <?php 
-}
-
 ?>
         </td>
     </tr>

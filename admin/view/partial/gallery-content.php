@@ -324,15 +324,11 @@ _e( 'Display Buy Now Button', WBG_TXT_DOMAIN );
             </th>
             <td>
                 <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                     <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                     <?php 
-}
-
 ?>
             </td>
             <th scope="row">
@@ -342,15 +338,11 @@ _e( 'Button Text', WBG_TXT_DOMAIN );
             </th>
             <td>
                 <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                     <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                     <?php 
-}
-
 ?>
             </td>
         </tr>
@@ -376,15 +368,11 @@ _e( 'Books Per Page', WBG_TXT_DOMAIN );
             </th>
             <td>
                 <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                     <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                     <?php 
-}
-
 ?>
             </td>
         </tr>
@@ -396,15 +384,11 @@ _e( 'Display Pagination', WBG_TXT_DOMAIN );
             </th>
             <td>
                 <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                     <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                     <?php 
-}
-
 ?>
             </td>
         </tr>
@@ -416,15 +400,11 @@ _e( 'Currency', WBG_TXT_DOMAIN );
             </th>
             <td>
                 <?php 
-
-if ( wbg_fs()->is_not_paying() ) {
-    ?>
+?>
                     <span><?php 
-    echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
-    ?></span>
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
                     <?php 
-}
-
 ?>
             </td>
         </tr>
@@ -438,7 +418,7 @@ _e( 'Display Rating', WBG_TXT_DOMAIN );
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
 ?></span>
                     <?php 
 ?>
