@@ -88,6 +88,16 @@ trait Wbg_Search_Styles_Settings
                 'type'      => 'text',
                 'default'   => '#FFFFFF',
             ],
+            [
+                'name'      => 'wbg_search_btn_bg_color_hover',
+                'type'      => 'text',
+                'default'   => '#EAEAEA',
+            ],
+            [
+                'name'      => 'wbg_search_font_color_hover',
+                'type'      => 'text',
+                'default'   => '#242424',
+            ],
         ];
     }
 }

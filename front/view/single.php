@@ -40,6 +40,14 @@ foreach ( $wbgDetailsContent as $dc_name => $dc_value ) {
         ${"" . $dc_name} = $dc_value;
     }
 }
+// Single Style Settings
+$wbgSingleStyles = $wbg_front_new->wbg_get_single_styles_settings();
+//print_r( $wbgSingleStyles );
+foreach ( $wbgSingleStyles as $ss_name => $ss_value ) {
+    if ( isset( $wbgSingleStyles[$ss_name] ) ) {
+        ${"" . $ss_name} = $ss_value;
+    }
+}
 // General Settings
 $wbgGeneralSettings = get_option( 'wbg_core_settings' );
 $wbg_gallery_page_slug = ( isset( $wbgGeneralSettings['wbg_gallery_page_slug'] ) ? $wbgGeneralSettings['wbg_gallery_page_slug'] : null );
@@ -382,7 +390,7 @@ if ( have_posts() ) {
             if ( !empty(get_the_content()) ) {
                 ?>
                             <div class="wbg-details-description-title">
-                                <b><?php 
+                                <b><i class="fa fa-pencil" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_description_label );
                 ?>:</b>
                                 <hr>

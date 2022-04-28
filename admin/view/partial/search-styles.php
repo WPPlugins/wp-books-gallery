@@ -155,6 +155,39 @@ esc_attr_e( $wbg_btn_font_color );
                 <div id="colorpicker"></div>
             </td>
         </tr>
+        <tr>
+            <th scope="row" colspan="2">
+                <hr><span><?php 
+_e( 'Search Button - Hover', WBG_TXT_DOMAIN );
+?></span><hr>
+            </th>
+        </tr>
+        <tr>
+            <th scope="row">
+                <label><?php 
+_e( 'Background Color', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <input class="wbg-wp-color" type="text" name="wbg_search_btn_bg_color_hover" id="wbg_search_btn_bg_color_hover" value="<?php 
+esc_attr_e( $wbg_search_btn_bg_color_hover );
+?>">
+                <div id="colorpicker"></div>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">
+                <label><?php 
+_e( 'Background Color', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <input class="wbg-wp-color" type="text" name="wbg_search_font_color_hover" id="wbg_search_font_color_hover" value="<?php 
+esc_attr_e( $wbg_search_font_color_hover );
+?>">
+                <div id="colorpicker"></div>
+            </td>
+        </tr>
         <!-- Reset Button -->
         <tr>
             <th scope="row" colspan="2">

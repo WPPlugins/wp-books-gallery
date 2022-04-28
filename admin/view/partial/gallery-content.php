@@ -96,9 +96,6 @@ _e( 'Rotate 360', WBG_TXT_DOMAIN );
                     <?php 
 ?>
                 </select>
-                <?php 
-_e( 'For more option please upgrade to pro.', WBG_TXT_DOMAIN );
-?>
             </td>
         </tr>
         <tr class="wbg_gallary_sorting">

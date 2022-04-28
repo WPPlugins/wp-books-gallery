@@ -1,4 +1,24 @@
 <style type="text/css">
+    .wbg-details-wrapper .wbg-details-summary .wbg-details-book-title {
+        color: <?php esc_attr_e( $wbg_single_title_font_color ); ?> !important;
+        font-size: <?php esc_attr_e( $wbg_single_title_font_size ); ?>px !important;
+    }
+    .wbg-details-wrapper .wbg-details-summary .wbg-single-subtitle {
+        color: <?php esc_attr_e( $wbg_single_subtitle_font_color ); ?> !important;
+        font-size: <?php esc_attr_e( $wbg_single_subtitle_font_size ); ?>px !important;
+    }
+    .wbg-details-wrapper .wbg-details-summary span b,
+    .wbg-details-description .wbg-details-description-title b {
+        color: <?php esc_attr_e( $wbg_single_label_font_color ); ?> !important;
+        font-size: <?php esc_attr_e( $wbg_single_label_font_size ); ?>px !important;
+    }
+    
+    .wbg-details-wrapper .wbg-details-summary span,
+    .wbg-details-wrapper .wbg-details-summary span a.wbg-single-link,
+    .wbg-details-description .wbg-details-description-content p {
+        color: <?php esc_attr_e( $wbg_single_info_font_color ); ?>;
+        font-size: <?php esc_attr_e( $wbg_single_info_font_size ); ?>px;
+    }
     .wbg-single-subtitle {
         margin-bottom: 10px;
         font-size: 18px;
@@ -13,8 +33,8 @@
     }
     .wbg-details-summary span a.wbg-btn,
     a.wbg-btn-back {
-        background: <?php esc_html_e( $wbg_download_btn_color ); ?> !important;
-        color: <?php esc_html_e( $wbg_download_btn_font_color ); ?> !important;
+        background: <?php esc_attr_e( $wbg_download_btn_color ); ?> !important;
+        color: <?php esc_attr_e( $wbg_download_btn_font_color ); ?> !important;
     }
 
     @media only screen and (max-width: 1024px) and (min-width: 768px) {

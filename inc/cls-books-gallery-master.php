@@ -9,6 +9,7 @@ require_once WBG_PATH . 'core/gallery-content.php';
 include_once WBG_PATH . 'core/search-content.php';
 include_once WBG_PATH . 'core/search-styles.php';
 include_once WBG_PATH . 'core/single-content.php';
+include_once WBG_PATH . 'core/single-styles.php';
 /**
  * Class: Main
  */
@@ -30,7 +31,8 @@ class WBG_Master
     
     function wbg_load_plugin_textdomain()
     {
-        load_plugin_textdomain( WBG_TXT_DOMAIN, FALSE, WBG_TXT_DOMAIN . '/languages/' );
+        $wbgLangPath = WBG_TXT_DOMAIN;
+        load_plugin_textdomain( WBG_TXT_DOMAIN, FALSE, $wbgLangPath . '/languages/' );
     }
     
     private function wbg_load_dependencies()

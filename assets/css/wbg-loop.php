@@ -16,6 +16,10 @@
     border: 1px solid <?php echo esc_html( $wbg_btn_border_color ); ?>;
     color: <?php echo esc_html( $wbg_btn_font_color ); ?>;
   }
+  .wbg-search-container .wbg-search-item .submit-btn:hover {
+    background: <?php echo esc_html( $wbg_search_btn_bg_color_hover ); ?>;
+    color: <?php echo esc_html( $wbg_search_font_color_hover ); ?>;
+  }
   /* Search Reset Button */
   .wbg-search-container .wbg-search-item a#wbg-search-refresh {
     background: <?php echo esc_html( $wbg_search_reset_bg_color ); ?>;

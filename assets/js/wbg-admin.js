@@ -20,6 +20,12 @@
         '#wbg_description_color',
         '#wbg_loop_book_border_color',
         '#wbg_loop_book_bg_color',
+        '#wbg_search_btn_bg_color_hover',
+        '#wbg_search_font_color_hover',
+        '#wbg_single_title_font_color',
+        '#wbg_single_subtitle_font_color',
+        '#wbg_single_label_font_color',
+        '#wbg_single_info_font_color'
     ];
 
     $.each(wbgColorPicker, function(index, value) {

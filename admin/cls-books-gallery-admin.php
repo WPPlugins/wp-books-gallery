@@ -14,7 +14,8 @@ class WBG_Admin
         Wbg_Gallery_Settings_Content,
         Wbg_Search_Content_Settings,
         Wbg_Search_Styles_Settings,
-        Wbg_Single_Content_Settings
+        Wbg_Single_Content_Settings,
+        Wbg_Single_Styles_Settings
     ;
     private  $wbg_version ;
     private  $wbg_assets_prefix ;
@@ -350,10 +351,16 @@ class WBG_Admin
         }
         $tab = ( isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null );
         $wbgShowMessage = false;
+        // Content
         if ( isset( $_POST['updateDetailsContent'] ) ) {
             $wbgShowMessage = $this->wbg_set_single_content_settings( $_POST );
         }
         $wbgDetailsContent = $this->wbg_get_single_content_settings();
+        // Style
+        if ( isset( $_POST['updateSingleStyles'] ) ) {
+            $wbgShowMessage = $this->wbg_set_single_styles_settings( $_POST );
+        }
+        $wbgSingleStyles = $this->wbg_get_single_styles_settings();
         require_once WBG_PATH . 'admin/view/single-settings.php';
     }
     

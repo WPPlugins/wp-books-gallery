@@ -1,10 +1,10 @@
-=== Books Gallery - Best Books Showcase & Library Plugin for WordPress ===
+=== Books Gallery - Best Books Showcase & Affiliate Plugin for WordPress ===
 Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.2
 Tested up to: 5.9.3
-Stable tag: 3.9
+Stable tag: 4.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -304,6 +304,11 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 
 == Changelog ==
+
+= 4.0 =
+
+* Selectize sorting and conflicting issue fixed
+* Search button hover bg and font color option added
 
 = 3.9 =
 

@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
             </a>
         </nav>
 
-        <div class="wbg_personal_wrap wbg_personal_help" style="width: 72%; float: left;">
+        <div class="wbg_personal_wrap wbg_personal_help" style="width: 76%; float: left;">
             
             <div class="tab-content">
                 <?php 

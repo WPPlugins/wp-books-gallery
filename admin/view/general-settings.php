@@ -77,7 +77,7 @@ _e( 'Download When Logged-in', WBG_TXT_DOMAIN );
                         <?php 
 ?>
                             <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
 ?></span>
                             <?php 
 ?>

@@ -14,7 +14,8 @@ class WBG_Front
         Wbg_Gallery_Settings_Content,
         Wbg_Search_Content_Settings,
         Wbg_Search_Styles_Settings,
-        Wbg_Single_Content_Settings
+        Wbg_Single_Content_Settings,
+        Wbg_Single_Styles_Settings
     ;
     private  $wbg_version ;
     function __construct( $version )

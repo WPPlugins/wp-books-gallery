@@ -43,8 +43,6 @@
     });
 
     // searchable dropdown select
-    $('select').selectize({
-        sortField: 'text'
-    });
+    $('div.wbg-search-item select.wbg-selectize').selectize();
 
 })(window, jQuery);

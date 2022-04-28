@@ -65,7 +65,7 @@ foreach ( $search_dad_list as $search_item ) {
         if ( $wbg_display_search_category ) {
             ?>
           <div class="wbg-search-item">
-            <select id="wbg_category_s" name="wbg_category_s">
+            <select id="wbg_category_s" name="wbg_category_s" class="wbg-selectize">
                 <option value=""><?php 
             esc_html_e( $wbg_search_category_default );
             ?></option>
@@ -113,7 +113,7 @@ foreach ( $search_dad_list as $search_item ) {
         if ( $wbg_display_search_year ) {
             ?>
           <div class="wbg-search-item">
-              <select id="wbg_published_on_s" name="wbg_published_on_s">
+              <select id="wbg_published_on_s" name="wbg_published_on_s" class="wbg-selectize">
                   <option value=""><?php 
             esc_html_e( $wbg_search_year_default );
             ?></option>
@@ -147,7 +147,7 @@ foreach ( $search_dad_list as $search_item ) {
         if ( $wbg_display_search_language ) {
             ?>
             <div class="wbg-search-item">
-                <select id="wbg_language_s" name="wbg_language_s">
+                <select id="wbg_language_s" name="wbg_language_s" class="wbg-selectize">
                     <option value=""><?php 
             esc_html_e( $wbg_search_language_default );
             ?></option>
@@ -177,7 +177,7 @@ foreach ( $search_dad_list as $search_item ) {
         if ( $wbg_display_search_author ) {
             ?>
             <div class="wbg-search-item">
-              <select id="wbg_author_s" name="wbg_author_s">
+              <select id="wbg_author_s" name="wbg_author_s" class="wbg-selectize">
                   <option value=""><?php 
             esc_html_e( $wbg_search_author_default );
             ?></option>
@@ -206,7 +206,7 @@ foreach ( $search_dad_list as $search_item ) {
         if ( $wbg_display_search_publisher ) {
             ?>
             <div class="wbg-search-item">
-              <select id="wbg_publisher_s" name="wbg_publisher_s">
+              <select id="wbg_publisher_s" name="wbg_publisher_s" class="wbg-selectize">
                   <option value=""><?php 
             esc_html_e( $wbg_search_publishers_default );
             ?></option>
