@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
         </div>
     </div>
     <div class="postbox">
-        <h3 class="hndle"><span>More About Books Gallery</span></h3>
+        <h3 class="hndle"><span>More About Books Gallery / Live Chat</span></h3>
         <div class="inside centered">
             <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/" target="_blank" class="button button-primary">Pro Features</a></p>
         </div>

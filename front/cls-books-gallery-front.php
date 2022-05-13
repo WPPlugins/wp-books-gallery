@@ -37,36 +37,16 @@ class WBG_Front
             FALSE
         );
         wp_enqueue_style(
-            'wbg-slick',
-            WBG_ASSETS . 'css/slick.css',
-            array(),
-            $this->wbg_version,
-            FALSE
-        );
-        wp_enqueue_style(
-            'wbg-slick-theme',
-            WBG_ASSETS . 'css/slick-theme.css',
-            array(),
-            $this->wbg_version,
-            FALSE
-        );
-        wp_enqueue_style(
             'wbg-front',
             WBG_ASSETS . 'css/' . $this->wbg_assets_prefix . 'front.css',
             array(),
             $this->wbg_version,
             FALSE
         );
+        // Loading Script
         if ( !wp_script_is( 'jquery' ) ) {
             wp_enqueue_script( 'jquery' );
         }
-        wp_enqueue_script(
-            'wbg-slick',
-            WBG_ASSETS . 'js/slick.js',
-            '',
-            '2.4.20',
-            TRUE
-        );
         wp_enqueue_script(
             'wbg-front',
             WBG_ASSETS . 'js/wbg-front.js',
@@ -93,6 +73,8 @@ class WBG_Front
                 ${"" . $gscKey} = $gscValue;
             }
         }
+        $wbg_books_per_page = $wbg_books_per_page_np;
+        $wbg_display_pagination = $wbg_display_pagination_np;
         // Search Content
         $wbgSearchContent = $this->wbg_get_search_content_settings();
         foreach ( $wbgSearchContent as $sc_name => $sc_value ) {
@@ -192,6 +174,13 @@ class WBG_Front
         
         }
     
+    }
+    
+    function wbg_load_single_modal()
+    {
+        $post_id = sanitize_text_field( $_POST['postId'] );
+        include WBG_PATH . 'front/view/single-modal.php';
+        exit;
     }
 
 }

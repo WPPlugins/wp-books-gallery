@@ -152,6 +152,16 @@ trait Wbg_Gallery_Settings_Content
                 'type'      => 'boolean',
                 'default'   => false,
             ],
+            [
+                'name'      => 'wbg_display_pagination_np',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_books_per_page_np',
+                'type'      => 'number',
+                'default'   => 10,
+            ],
         ];
     }
 

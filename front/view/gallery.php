@@ -20,8 +20,8 @@ $wbg_description_font_size = ( isset( $wbgGeneralStyling['wbg_description_font_s
 $wbg_author = '';
 $wbg_language = '';
 $wbgCategory = ( isset( $attr['category'] ) ? $attr['category'] : '' );
-$wbgDisplay = ( isset( $attr['display'] ) ? $attr['display'] : $wbg_books_per_page );
-$wbgPagination = ( isset( $attr['pagination'] ) ? $attr['pagination'] : $wbg_display_pagination );
+$wbgDisplay = ( isset( $attr['isdisplay'] ) ? $attr['isdisplay'] : $wbg_books_per_page );
+$wbgPagination = ( isset( $attr['ispagination'] ) ? $attr['ispagination'] : $wbg_display_pagination );
 
 if ( is_front_page() ) {
     $wbgPaged = ( get_query_var( 'page' ) ? get_query_var( 'page' ) : 1 );
@@ -147,7 +147,8 @@ if ( $wbgBooks->have_posts() ) {
         $wbg_to = count( $wbgBooks->posts ) + $wbg_prev_posts;
         $wbg_of = $wbgBooks->found_posts;
         ?>
-    <h2 class="wbg-total-books-title"><?php 
+      <div class="wbg-total-books-title">
+        <?php 
         _e( 'Showing', WBG_TXT_DOMAIN );
         ?> <span><?php 
         printf(
@@ -158,8 +159,9 @@ if ( $wbgBooks->have_posts() ) {
         );
         ?></span> <?php 
         _e( 'Books', WBG_TXT_DOMAIN );
-        ?></h2>
-    <?php 
+        ?>
+      </div>
+      <?php 
     }
     
     ?>
@@ -241,12 +243,12 @@ if ( $wbgBooks->have_posts() ) {
                 if ( has_post_thumbnail() ) {
                     $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
                     ?>
-                    <img src="<?php 
+                <img src="<?php 
                     echo  esc_url( $feat_image ) ;
                     ?>" alt="<?php 
                     _e( 'No Image Available', WBG_TXT_DOMAIN );
                     ?>" width="200">
-                  <?php 
+                <?php 
                 } else {
                     ?>
                 <img src="<?php 
@@ -254,13 +256,15 @@ if ( $wbgBooks->have_posts() ) {
                     ?>" alt="<?php 
                     _e( 'No Image Available', WBG_TXT_DOMAIN );
                     ?>" width="200">
-              <?php 
+                <?php 
                 }
             
             }
             
             ?>
-              <h3 class="wgb-item-link"><?php 
+              <h3 class="wgb-item-link" data-post_id="<?php 
+            esc_attr_e( $post->ID );
+            ?>"><?php 
             echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
             ?></h3>
               <?php 

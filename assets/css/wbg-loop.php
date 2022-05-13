@@ -29,10 +29,11 @@
   .wbg-main-wrapper .wbg-item {
     border: 1px solid <?php esc_html_e( $wbg_loop_book_border_color ); ?>;
     background-color: <?php esc_html_e( $wbg_loop_book_bg_color ); ?>;
+    white-space: normal;
   }
   .wbg-main-wrapper .wbg-item img {
-    width: <?php echo ( 'full' === $wbg_book_cover_width ) ? '100%' : 'auto'; ?> !important;
-    height: <?php echo ( 'full' === $wbg_book_cover_width ) ? 'auto' : '150px'; ?> !important;
+    width: <?php echo ( 'full' === $wbg_book_cover_width ) ? '100%' : 'auto'; ?>;
+    height: <?php echo ( 'full' === $wbg_book_cover_width ) ? 'auto' : '150px'; ?>;
   }
   .wbg-main-wrapper .wbg-item img:hover {
     <?php

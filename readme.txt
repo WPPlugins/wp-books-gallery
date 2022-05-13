@@ -4,12 +4,12 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.2
 Tested up to: 5.9.3
-Stable tag: 4.0
+Stable tag: 4.1
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-WordPress Books Gallery is the Best Books Showcase & Library Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Books Gallery or a Books Library in a few minutes.
+WordPress Books Gallery is the Best Books Showcase & Affiliate Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Books Gallery or a Books Library in a few minutes.
 
 == Description ==
 
@@ -19,7 +19,7 @@ WordPress Books Gallery is the Best Books Showcase & Library Plugin for WordPres
 
 = Overview =
 
-**WordPress Books Gallery** is the **Best Books Showcase & Library Plugin for WordPress** which will build a beautiful mobile-friendly Book Store, Books Gallery or a Books Library in a few minutes.
+**WordPress Books Gallery** is the **Best Books Showcase & Affiliate Plugin for WordPress** which will build a beautiful mobile-friendly Book Store, Books Gallery or a Books Library in a few minutes.
 
 **Here are 3 Simple reasons why you should start using Books Gallery on your site:**
 
@@ -180,6 +180,9 @@ https://youtu.be/nR_3v1TkaZo
 * Display ASIN in Book Details
 * Display Edition in Book Details
 * Display Illustrator in Book Details
+* Front end sorting feature
+* Display Book details in popup modal
+* Option for Affiliate Code tag in url
 
 
 [Get the pro](https://books-gallery.com/pricing-faq/)
@@ -304,6 +307,11 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 
 == Changelog ==
+
+= 4.1 =
+
+* JS issue fixed
+* CSS issue fixed
 
 = 4.0 =
 

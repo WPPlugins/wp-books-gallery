@@ -9,8 +9,8 @@
     }
     .wbg-details-wrapper .wbg-details-summary span b,
     .wbg-details-description .wbg-details-description-title b {
-        color: <?php esc_attr_e( $wbg_single_label_font_color ); ?> !important;
-        font-size: <?php esc_attr_e( $wbg_single_label_font_size ); ?>px !important;
+        color: <?php esc_attr_e( $wbg_single_label_font_color ); ?>;
+        font-size: <?php esc_attr_e( $wbg_single_label_font_size ); ?>px;
     }
     
     .wbg-details-wrapper .wbg-details-summary span,

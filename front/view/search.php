@@ -17,6 +17,37 @@ if ( '' !== $wbg_category_s ) {
     $wbg_authors = $wpdb->get_results( "SELECT DISTINCT meta_value FROM {$wpdb->postmeta} pm, {$wpdb->posts} p WHERE meta_key = 'wbg_author' and p.post_type = 'books' ORDER BY meta_value {$wbg_display_author_order}", ARRAY_A );
 }
 
+// Sorting Operation
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'price' ) {
+    $wbgBooksArr['meta_key'] = 'wbgp_regular_price';
+    $wbgBooksArr['orderby'] = 'meta_value_num';
+    $wbgBooksArr['meta_type'] = 'DECIMAL';
+    $wbgBooksArr['order'] = 'ASC';
+}
+
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'price-desc' ) {
+    $wbgBooksArr['meta_key'] = 'wbgp_regular_price';
+    $wbgBooksArr['orderby'] = 'meta_value_num';
+    $wbgBooksArr['meta_type'] = 'DECIMAL';
+    $wbgBooksArr['order'] = 'DESC';
+}
+
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'date' ) {
+    $wbgBooksArr['orderby'] = 'date';
+    $wbgBooksArr['order'] = 'DESC';
+    $wbgBooksArr['suppress_filters'] = true;
+}
+
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
+    $wbgBooksArr['orderby'] = $wbg_gallary_sorting;
+    $wbgBooksArr['order'] = $wbg_books_order;
+    $wbgBooksArr['suppress_filters'] = true;
+}
+
 ?>
 <form method="GET" action="<?php 
 echo  get_permalink( $post->ID ) ;

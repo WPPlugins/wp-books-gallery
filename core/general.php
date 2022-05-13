@@ -47,6 +47,16 @@ trait Wbg_Core_Settings
                 'type'      => 'boolean',
                 'default'   => false,
             ],
+            [
+                'name'      => 'wbg_affiliate_code',
+                'type'      => 'text',
+                'default'   => '',
+            ],
+            [
+                'name'      => 'wbg_affiliate_code_apply',
+                'type'      => 'string',
+                'default'   => 'buy',
+            ],
         ];
     }
 }

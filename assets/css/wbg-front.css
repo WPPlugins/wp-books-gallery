@@ -29,9 +29,10 @@
     display: block;
 }
 
-.wbg-main-wrapper .wbg-item a.wgb-item-link {
+.wbg-main-wrapper .wbg-item a.wgb-item-link,
+.wbg-main-wrapper .wbg-item h3.wgb-item-link {
     font-size: 16px;
-    font-weight: 500;
+    font-weight: 600;
     display: inline-block;
     text-decoration: none!important;
     width: 100%;
@@ -41,6 +42,7 @@
     text-align: center;
     margin: 0 0 10px;
     padding: 0;
+    cursor: pointer;
 }
 
 .wbg-main-wrapper .wbg-item a.wgb-item-link:hover {
@@ -98,14 +100,46 @@
     margin-top: 15px;
 }
 
-h2.wbg-total-books-title {
-    font-size: 18px;
+
+/* Sorting Started */
+
+.clearfix::after {
+    display: block;
+    clear: both;
+    content: "";
+}
+
+.wbg-item-sorting {
+    position: relative;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.wbg-item-sorting .result-column {
+    position: relative;
+    display: block;
+    color: #777777;
+}
+
+.pull-left {
+    float: left;
+}
+
+.pull-right {
+    float: right;
+}
+
+div.wbg-total-books-title {
+    font-size: 14px;
     text-align: center;
     width: 100%;
-    border: 0px solid #000;
-    margin: 0 0 10px 0;
     padding: 0;
+    height: 45px;
+    line-height: 45px;
 }
+
+
+/* Sorting Ended */
 
 .wbg-rating {
     border: 0px solid #000;
@@ -171,7 +205,8 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
 }
 
 .wbg-search-container .wbg-search-item input,
-.wbg-search-container .wbg-search-item select {
+.wbg-search-container .wbg-search-item select,
+.wbg-item-sorting .select-column .wbg-select-sort {
     width: 100%;
     -webkit-appearance: none;
     -moz-appearance: none;
