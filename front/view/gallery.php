@@ -167,9 +167,7 @@ if ( $wbgBooks->have_posts() ) {
     ?>
 
   <div class="wbg-main-wrapper <?php 
-    echo  esc_attr( 'wbg-product-column-' . $wbg_gallary_column ) ;
-    ?> <?php 
-    echo  esc_attr( 'wbg-product-column-mobile-' . $wbg_gallary_column_mobile ) ;
+    echo  'wbg-product-column-' . esc_attr( $wbg_gallary_column ) . ' wbg-product-column-mobile-' . esc_attr( $wbg_gallary_column_mobile ) ;
     ?>">
       <?php 
     while ( $wbgBooks->have_posts() ) {
@@ -337,11 +335,10 @@ if ( $wbgBooks->have_posts() ) {
             <?php 
         ?>
 
+            <div class="wbg-button-container">
             <?php 
         
         if ( $wbg_display_buynow ) {
-            ?>
-              <?php 
             $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
             if ( $wbgLink !== '' ) {
                 
@@ -382,15 +379,10 @@ if ( $wbgBooks->have_posts() ) {
                 }
             
             }
-            ?>
-            <?php 
         }
         
         ?>
-            
-            <?php 
-        ?>
-
+            </div>
           </div>
           <?php 
     }

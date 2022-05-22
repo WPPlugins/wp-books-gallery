@@ -317,7 +317,7 @@ class WBG_Admin
         }
         $tab = ( isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null );
         $wbgShowGeneralMessage = false;
-        if ( isset( $_POST['updateGeneralSettings'] ) ) {
+        if ( isset( $_POST['updateGalleryContentSettings'] ) ) {
             $wbgShowGeneralMessage = $this->wbg_set_gallery_settings_content( $_POST );
         }
         $wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();

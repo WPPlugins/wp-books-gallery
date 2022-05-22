@@ -54,6 +54,9 @@ class WBG_Front
             $this->wbg_version,
             TRUE
         );
+        wp_localize_script( 'wbg-front', 'wbgAdminScriptObj', [
+            'ajaxurl' => admin_url( 'admin-ajax.php' ),
+        ] );
         // searchable dropdown select js
         wp_enqueue_script( 'wbg-selectize', '//cdnjs.cloudflare.com/ajax/libs/selectize.js/0.12.6/js/standalone/selectize.min.js' );
     }

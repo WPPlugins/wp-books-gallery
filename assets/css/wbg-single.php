@@ -1,7 +1,13 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+?>
 <style type="text/css">
     .wbg-details-wrapper .wbg-details-summary .wbg-details-book-title {
-        color: <?php esc_attr_e( $wbg_single_title_font_color ); ?> !important;
-        font-size: <?php esc_attr_e( $wbg_single_title_font_size ); ?>px !important;
+        color: <?php esc_attr_e( $wbg_single_title_font_color ); ?>;
+        font-size: <?php esc_attr_e( $wbg_single_title_font_size ); ?>px;
+        line-height: <?php esc_attr_e( $wbg_single_title_font_size + 10 ); ?>px;;
     }
     .wbg-details-wrapper .wbg-details-summary .wbg-single-subtitle {
         color: <?php esc_attr_e( $wbg_single_subtitle_font_color ); ?> !important;

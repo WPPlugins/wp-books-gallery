@@ -1,9 +1,12 @@
 <?php
 
-/**
- * Template Name: Wbg Books Single
- *
- */
+if ( !defined( 'ABSPATH' ) ) {
+    exit;
+}
+/*
+Template Name: Wbg Books Single
+Template Post Type: books
+*/
 get_header();
 // Action Before Main Wrapper
 do_action( 'wbg_front_single_parent_section_before' );
@@ -53,15 +56,18 @@ $wbgGeneralSettings = get_option( 'wbg_core_settings' );
 $wbg_gallery_page_slug = ( isset( $wbgGeneralSettings['wbg_gallery_page_slug'] ) ? $wbgGeneralSettings['wbg_gallery_page_slug'] : null );
 // Load Styling
 include WBG_PATH . 'assets/css/wbg-single.php';
-?>
-<div class="wbg-book-single-section clearfix">
-
-    <div class="wbg-details-column wbg-details-wrapper">
-
-        <?php 
 if ( have_posts() ) {
     while ( have_posts() ) {
         the_post();
+        ?>
+    <div id="post-<?php 
+        the_ID();
+        ?>" <?php 
+        post_class( 'wbg-book-single-section clearfix' );
+        ?>>
+
+        <div class="wbg-details-column wbg-details-wrapper">
+            <?php 
         $wbgFormat = wp_get_post_terms( $post->ID, 'book_format', array(
             'fields' => 'all',
         ) );
@@ -96,113 +102,113 @@ if ( have_posts() ) {
         $wbg_edition = get_post_meta( $post->ID, 'wbg_edition', true );
         $wbg_illustrator = get_post_meta( $post->ID, 'wbg_illustrator', true );
         ?>
-                <div class="wbg-details-image">
-                    <?php 
+            <div class="wbg-details-image">
+                <?php 
         
         if ( $wbgImgUrl ) {
             ?>
-                        <img src="<?php 
+                    <img src="<?php 
             echo  esc_url( $wbgImgUrl ) ;
-            ?>" alt="No Image Available">
-                        <?php 
+            ?>" alt="<?php 
+            _e( 'No Image Available', WBG_TXT_DOMAIN );
+            ?>">
+                    <?php 
         } else {
             
             if ( has_post_thumbnail() ) {
-                $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
-                ?>
-                        <img src="<?php 
-                echo  esc_url( $feat_image ) ;
-                ?>" alt="<?php 
-                _e( 'No Image Available', WBG_TXT_DOMAIN );
-                ?>" width="300">
-                        <?php 
+                the_post_thumbnail( 'large' );
             } else {
                 ?>
-                        <img src="<?php 
+                    <img src="<?php 
                 echo  esc_attr( WBG_ASSETS . 'img/noimage.jpg' ) ;
-                ?>" alt="No Image Available">
+                ?>" alt="<?php 
+                _e( 'No Image Available', WBG_TXT_DOMAIN );
+                ?>">
                     <?php 
             }
         
         }
         
         ?>
-                </div>
-                <!-- Details Section Started -->
-                <div class="wbg-details-summary">
-                    <h5 class="wbg-details-book-title"><?php 
+            </div>
+
+            <!-- Details Section Started -->
+            <div class="wbg-details-summary">
+
+                <h1 class="wbg-details-book-title"><?php 
         the_title();
-        ?></h5>
-                    <?php 
-        ?>
-                    <?php 
-        ?>
-                    <?php 
+        ?></h1>
+
+                <?php 
+        // Author
         if ( $wbg_author_info ) {
             
             if ( !empty($wbgAuthor) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-user-circle-o" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-user-circle-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_author_label );
                 ?>:</b>
-                                <a href="<?php 
+                            <a href="<?php 
                 echo  esc_url( home_url( '/' . $wbg_gallery_page_slug . '/?wbg_author_s=' . urlencode( $wbgAuthor ) ) ) ;
                 ?>" class="wbg-single-link">
-                                    <?php 
+                                <?php 
                 esc_html_e( $wbgAuthor );
                 ?>
-                                </a>
-                                <?php 
-                ?>
-                            </span>
+                            </a>
                             <?php 
+                ?>
+                        </span>
+                        <?php 
             }
         
         }
+        // Category
         
         if ( $wbg_display_category ) {
             ?>
-                        <span>
-                            <b><i class="fa fa-list-ul" aria-hidden="true"></i>&nbsp;<?php 
+                    <span>
+                        <b><i class="fa fa-list-ul" aria-hidden="true"></i>&nbsp;<?php 
             esc_html_e( $wbg_category_label );
             ?>:</b>
-                            <?php 
+                        <?php 
             $wbgCatArray = array();
             foreach ( $wbgCategory as $cat ) {
                 $wbgCatArray[] = "<a href='" . esc_url( home_url( '/' . $wbg_gallery_page_slug . '/?wbg_category_s=' . urlencode( $cat->name ) ) ) . "' class='wbg-single-link'>" . $cat->name . "</a>";
             }
             echo  implode( ', ', $wbgCatArray ) ;
             ?>
-                        </span>
-                        <?php 
+                    </span>
+                    <?php 
         }
         
+        // Publisher
         if ( $wbg_display_publisher ) {
             
             if ( !empty($wbgPublisher) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-building-o" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-building-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_publisher_label );
                 ?>:</b>
-                                <?php 
+                            <?php 
                 esc_html_e( $wbgPublisher );
                 ?>
-                            </span>
-                            <?php 
+                        </span>
+                        <?php 
             }
         
         }
+        // Publish Date
         if ( $wbg_display_publish_date ) {
             
             if ( !empty($wbgPublished) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_publish_date_label );
                 ?>:</b>
-                                <?php 
+                            <?php 
                 
                 if ( 'full' === $wbg_publish_date_format ) {
                     echo  date( 'd M, Y', strtotime( $wbgPublished ) ) ;
@@ -211,24 +217,25 @@ if ( have_posts() ) {
                 }
                 
                 ?>
-                            </span>
-                        <?php 
+                        </span>
+                    <?php 
             }
         
         }
+        // ISBN
         if ( $wbg_display_isbn ) {
             
             if ( !empty($wbgIsbn) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-barcode" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-barcode" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_isbn_label );
                 ?>:</b>
-                                <?php 
+                            <?php 
                 esc_html_e( $wbgIsbn );
                 ?>
-                            </span>
-                            <?php 
+                        </span>
+                        <?php 
             }
         
         }
@@ -236,15 +243,15 @@ if ( have_posts() ) {
             
             if ( !empty($wbgPages) ) {
                 ?>
-                        <span>
-                            <b><i class="fa fa-file-text-o" aria-hidden="true"></i>&nbsp;<?php 
+                    <span>
+                        <b><i class="fa fa-file-text-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_page_label );
                 ?>:</b>
-                            <?php 
+                        <?php 
                 esc_html_e( $wbgPages );
                 ?>
-                        </span>
-                        <?php 
+                    </span>
+                    <?php 
             }
         
         }
@@ -252,15 +259,15 @@ if ( have_posts() ) {
             
             if ( !empty($wbgCountry) ) {
                 ?>
-                        <span>
-                            <b><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;<?php 
+                    <span>
+                        <b><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_country_label );
                 ?>:</b>
-                            <?php 
+                        <?php 
                 esc_html_e( $wbgCountry );
                 ?>
-                        </span>
-                        <?php 
+                    </span>
+                    <?php 
             }
         
         }
@@ -268,15 +275,15 @@ if ( have_posts() ) {
             
             if ( !empty($wbgLanguage) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_language_label );
                 ?>:</b>
-                                <?php 
+                            <?php 
                 esc_html_e( $wbgLanguage );
                 ?>
-                            </span>
-                            <?php 
+                        </span>
+                        <?php 
             }
         
         }
@@ -284,41 +291,43 @@ if ( have_posts() ) {
             
             if ( !empty($wbgDimension) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-arrows" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-arrows" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_dimension_label );
                 ?>:</b>
-                                <?php 
+                            <?php 
                 esc_html_e( $wbgDimension );
                 ?>
-                            </span>
-                            <?php 
+                        </span>
+                        <?php 
             }
         
         }
+        // Filesize
         if ( $wbg_display_filesize ) {
             
             if ( !empty($wbgFilesize) ) {
                 ?>
-                            <span>
-                                <b><i class="fa fa-file-o" aria-hidden="true"></i>&nbsp;<?php 
+                        <span>
+                            <b><i class="fa fa-file-o" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_filesize_label );
                 ?>:</b>
-                                <?php 
+                            <?php 
                 esc_html_e( $wbgFilesize );
                 ?>
-                            </span>
-                            <?php 
+                        </span>
+                        <?php 
             }
         
         }
         ?>
-                    
-                    <?php 
+                
+                <?php 
         do_action( 'wbg_front_single_load_custom_fields_data' );
         ?>
 
-                    <?php 
+                <!-- tags -->
+                <?php 
         $wbgPostTags = get_the_tags();
         $wbgTagsSeparator = ' | ';
         $wgbOutput = '';
@@ -333,8 +342,9 @@ if ( have_posts() ) {
         }
         
         ?>
-                    <span>
-                    <?php 
+                <span>
+                <?php 
+        // Download Button
         if ( $wbg_display_download_button ) {
             if ( !empty($wbgLink) ) {
                 
@@ -344,19 +354,19 @@ if ( have_posts() ) {
                         
                         if ( is_user_logged_in() ) {
                             ?>
-                                      <a href="<?php 
+                                    <a href="<?php 
                             echo  esc_url( $wbgLink ) ;
                             ?>" class="button wbg-btn" target="_blank"><?php 
                             esc_html_e( $wbg_buynow_btn_txt );
                             ?></a>
-                                      <?php 
+                                    <?php 
                         }
                         
                         /*
                         else {
-                          ?>
-                          <a href="<?php echo esc_url( '#' ); ?>" class="button wbg-btn"><?php _e('Login to Download', WBG_TXT_DOMAIN); ?></a>
-                          <?php
+                        ?>
+                        <a href="<?php echo esc_url( '#' ); ?>" class="button wbg-btn"><?php _e('Login to Download', WBG_TXT_DOMAIN); ?></a>
+                        <?php
                         }
                         */
                     }
@@ -364,85 +374,87 @@ if ( have_posts() ) {
                     
                     if ( !$wbg_download_when_logged_in ) {
                         ?>
-                                    <a href="<?php 
+                                <a href="<?php 
                         echo  esc_url( $wbgLink ) ;
                         ?>" class="button wbg-btn" target="_blank"><?php 
                         esc_html_e( $wbg_buynow_btn_txt );
                         ?></a>
-                                    <?php 
-                    }
-                    
-                    ?>
                                 <?php 
+                    }
+                
                 }
             
             }
         }
         ?>
-                    </span>
+                </span>
 
-                </div>
-                
-                <div class="wbg-details-description">
-                    <?php 
+            </div>
+            
+            <div class="wbg-details-description">
+                <?php 
+        // Description
         if ( $wbg_display_description ) {
             
             if ( !empty(get_the_content()) ) {
                 ?>
-                            <div class="wbg-details-description-title">
-                                <b><i class="fa fa-pencil" aria-hidden="true"></i>&nbsp;<?php 
+                        <div class="wbg-details-description-title">
+                            <b><i class="fa fa-pencil" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_description_label );
                 ?>:</b>
-                                <hr>
-                            </div>
-                            <div class="wbg-details-description-content">
-                                <?php 
+                            <hr>
+                        </div>
+                        <div class="wbg-details-description-content">
+                            <?php 
                 the_content();
                 ?>
-                            </div>
-                            <?php 
+                        </div>
+                        <?php 
             }
         
         }
+        // Back Button
         
         if ( null !== $wbg_gallery_page_slug ) {
             ?>
-                        <a href="<?php 
+                    <a href="<?php 
             echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
-            ?>" class="button wbg-btn-back"><i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
+            ?>" class="button wbg-btn-back">
+                        <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
             _e( 'Back', WBG_TXT_DOMAIN );
-            ?></a>
-                        <?php 
+            ?>
+                    </a>
+                    <?php 
         }
         
         ?>
-                </div>
+            </div>
 
-                <?php 
+            <?php 
         //echo do_shortcode('[WPCR_SHOW POSTID="' . $post->ID . '" NUM="10"]');
         ?>
-                
-            <?php 
-    }
-}
-?>
-    </div>
-    <?php 
-
-if ( $wbg_display_sidebar ) {
-    ?>
-        <div class="wbg-details-column wbg-sidebar-right">
-            <?php 
-    dynamic_sidebar();
-    ?>
         </div>
         <?php 
+        // Sidebar
+        
+        if ( $wbg_display_sidebar ) {
+            ?>
+            <div class="wbg-details-column wbg-sidebar-right">
+                <?php 
+            dynamic_sidebar();
+            ?>
+            </div>
+            <?php 
+        }
+        
+        ?>
+
+    </div>
+
+    <?php 
+    }
 }
-
-?>
-</div>
-
-<?php 
+//if ( have_posts() ) { while ( have_posts() )
 // Action After Main Wrapper
 do_action( 'wbg_front_single_parent_section_after' );
 get_footer();

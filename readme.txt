@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.2
 Tested up to: 5.9.3
-Stable tag: 4.1
+Stable tag: 4.2
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -183,6 +183,7 @@ https://youtu.be/nR_3v1TkaZo
 * Front end sorting feature
 * Display Book details in popup modal
 * Option for Affiliate Code tag in url
+* Option to align button at bottom
 
 
 [Get the pro](https://books-gallery.com/pricing-faq/)
@@ -307,6 +308,15 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 
 == Changelog ==
+
+= 4.2 =
+
+* Book detail page SEO improved
+* Book detail page code reorganized
+* Book detail page title line height fixed
+* Gallery page column updated to 5
+* Adminajax url issue fixed
+* Display cover in admin all books list
 
 = 4.1 =
 

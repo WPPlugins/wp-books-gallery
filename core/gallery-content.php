@@ -133,6 +133,11 @@ trait Wbg_Gallery_Settings_Content
                 'default'   => false,
             ],
             [
+                'name'      => 'wbg_display_sorting',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
                 'name'      => 'wbg_books_per_page',
                 'type'      => 'number',
                 'default'   => 10,
@@ -161,6 +166,11 @@ trait Wbg_Gallery_Settings_Content
                 'name'      => 'wbg_books_per_page_np',
                 'type'      => 'number',
                 'default'   => 10,
+            ],
+            [
+                'name'      => 'wbg_gallery_button_bottom_align',
+                'type'      => 'boolean',
+                'default'   => false,
             ],
         ];
     }

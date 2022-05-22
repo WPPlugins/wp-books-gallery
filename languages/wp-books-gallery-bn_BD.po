@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: WBG Bangla\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-10-12 21:52+0600\n"
-"PO-Revision-Date: 2022-04-28 20:16+0000\n"
+"PO-Revision-Date: 2022-05-13 22:53+0000\n"
 "Last-Translator: Hossni Mubarak\n"
 "Language-Team: Bengali (Bangladesh)\n"
 "Language: bn_BD\n"
@@ -15,7 +15,7 @@ msgstr ""
 "X-Poedit-Basepath: .\n"
 "X-Loco-Version: 2.6.1; wp-5.9.3"
 
-#: core/gallery-content.php:183
+#: core/gallery-content.php:193
 msgid " »"
 msgstr " »"
 
@@ -27,7 +27,7 @@ msgstr "১"
 msgid "2"
 msgstr "২"
 
-#: admin/view/partial/book-information.php:375
+#: admin/view/partial/book-information.php:375 wp-books-gallery.php:151
 msgid "Active"
 msgstr "সচল"
 
@@ -65,7 +65,7 @@ msgstr "নতুন যোগ পড়ার বয়স"
 
 #: admin/view/general-settings.php:94
 msgid "Affiliate Code"
-msgstr ""
+msgstr "অ্যাফিলিয়েট কোড"
 
 #: admin/cls-books-gallery-admin.php:323
 #: admin/view/partial/search-content.php:185
@@ -116,7 +116,7 @@ msgstr "সকল সাল"
 msgid "API Import"
 msgstr "API-আমদানি"
 
-#: admin/view/partial/gallery-content.php:90
+#: admin/view/partial/gallery-content.php:88
 #: admin/view/partial/search-content.php:89
 #: admin/view/partial/search-content.php:118
 #: admin/view/partial/search-content.php:147
@@ -128,14 +128,14 @@ msgid "Ascending"
 msgstr "ছোট থেকে বড়"
 
 #: admin/view/partial/book-information.php:130 front/view/single-modal.php:340
-#: front/view/single.php:346
+#: front/view/single.php:353
 msgid "ASIN"
 msgstr "ASIN"
 
 #: admin/cls-books-gallery-admin.php:320 admin/cls-books-gallery-admin.php:321
 #: admin/cls-books-gallery-admin.php:330
 #: admin/view/partial/book-information.php:55
-#: admin/view/partial/gallery-content.php:77
+#: admin/view/partial/gallery-content.php:75 wp-books-gallery.php:121
 msgid "Author"
 msgstr "লেখক"
 
@@ -144,12 +144,12 @@ msgstr "লেখক"
 msgid "Author Label"
 msgstr "লেখক লেবেল"
 
-#: admin/view/partial/gallery-content.php:149
+#: admin/view/partial/gallery-content.php:143
 #| msgid "Author Label Text:"
 msgid "Author Label Text"
 msgstr "লেখক লেবেল"
 
-#: front/view/single.php:531
+#: front/view/single.php:561
 msgid "Back"
 msgstr "ফিরে যান"
 
@@ -171,9 +171,13 @@ msgstr "বই"
 msgid "Book Categories"
 msgstr "বই বিভাগ"
 
-#: admin/cls-books-gallery-admin.php:192
+#: admin/cls-books-gallery-admin.php:192 wp-books-gallery.php:120
 msgid "Book Category"
 msgstr "বই বিভাগ"
+
+#: wp-books-gallery.php:118
+msgid "Book Cover"
+msgstr "বুক কভার"
 
 #: admin/cls-books-gallery-admin.php:364
 msgid "Book Cover Image"
@@ -213,6 +217,14 @@ msgstr "বইয়ের নাম"
 msgid "Book Series"
 msgstr "বই সিরিজ"
 
+#: wp-books-gallery.php:123
+msgid "Book Status"
+msgstr "বইয়ের অবস্থা"
+
+#: wp-books-gallery.php:119
+msgid "Book Title"
+msgstr "বইয়ের শিরোনাম"
+
 #: admin/cls-books-gallery-admin.php:145 front/view/gallery.php:204
 #: front/view/gallery.php:213
 msgid "Books"
@@ -222,9 +234,13 @@ msgstr "বইসমূহ"
 msgid "books"
 msgstr "বই"
 
-#: admin/view/partial/gallery-content.php:239
+#: admin/view/partial/gallery-content.php:251
 msgid "Books Per Page"
 msgstr "প্রতি পৃষ্ঠায় বই সংখ্যা"
+
+#: admin/view/partial/gallery-content.php:68
+msgid "Books Sorting By"
+msgstr "বই শ্রেণীবিভাজন দ্বারা"
 
 #: admin/view/partial/gallery-styles.php:45
 #: admin/view/partial/search-styles.php:48
@@ -246,6 +262,10 @@ msgstr "সীমানা প্রস্থ"
 msgid "Button"
 msgstr "বোতাম"
 
+#: admin/view/partial/gallery-content.php:321
+msgid "Button Bottom Align"
+msgstr "বোতাম নীচে সারিবদ্ধ"
+
 #: admin/view/partial/gallery-styles.php:68
 msgid "Button Color"
 msgstr "বোতামের রঙ"
@@ -254,25 +274,25 @@ msgstr "বোতামের রঙ"
 msgid "Button Font Color"
 msgstr "বোতামের অক্ষরের রঙ"
 
-#: admin/view/partial/gallery-content.php:180
-#: admin/view/partial/gallery-content.php:208
+#: admin/view/partial/gallery-content.php:174
+#: admin/view/partial/gallery-content.php:202
 #| msgid "Button Text:"
 msgid "Button Text"
 msgstr "বাটন শব্দ"
 
 #: admin/view/general-settings.php:128
 msgid "Buy"
-msgstr ""
+msgstr "কিনতে"
 
 #: admin/view/partial/book-information.php:190
 msgid "Buy From Link"
 msgstr "কিনতে লিঙ্ক থেকে"
 
-#: admin/view/partial/gallery-content.php:152
+#: admin/view/partial/gallery-content.php:146
 msgid "By:"
 msgstr "দ্বারা:"
 
-#: admin/view/partial/gallery-content.php:136
+#: admin/view/partial/gallery-content.php:130
 msgid "Category"
 msgstr "শ্রেণী"
 
@@ -281,7 +301,7 @@ msgstr "শ্রেণী"
 msgid "Category Label"
 msgstr "শ্রেনীর লেবেল"
 
-#: admin/view/partial/gallery-content.php:133
+#: admin/view/partial/gallery-content.php:127
 #| msgid "Category Label Text:"
 msgid "Category Label Text"
 msgstr "শ্রেনীর লেবেলের লেখা"
@@ -296,19 +316,25 @@ msgstr "সহ-প্রকাশক লেবেল"
 
 #: admin/view/general-settings.php:112
 msgid "Code Apply To URL"
-msgstr ""
+msgstr "কোড প্রয়োগ করার জন্য URL টি"
 
 #: admin/view/gallery-settings.php:22 admin/view/search-settings.php:22
 #: admin/view/single-settings.php:22
 msgid "Content"
 msgstr "কন্টেন্ট"
 
+#: admin/view/partial/gallery-content.php:372
+msgid "Copy this shortcode and apply it to any page to display books gallery."
+msgstr ""
+"এই কপি সর্টকোড এবং এটি প্রয়োগ করার কোনো পৃষ্ঠা প্রদর্শন করার জন্য বই "
+"গ্যালারি."
+
 #: admin/view/partial/book-information.php:218
 msgid "Cost Type"
 msgstr "খরচ টাইপ"
 
 #: admin/view/partial/book-information.php:158
-#: admin/view/partial/gallery-content.php:82
+#: admin/view/partial/gallery-content.php:80
 msgid "Country"
 msgstr "দেশ"
 
@@ -317,11 +343,11 @@ msgstr "দেশ"
 msgid "Country Label"
 msgstr "দেশের লেবেল"
 
-#: admin/view/partial/gallery-content.php:280
+#: admin/view/partial/gallery-content.php:290
 msgid "Currency"
 msgstr "মুদ্রা"
 
-#: admin/view/partial/gallery-content.php:78
+#: admin/view/partial/gallery-content.php:76
 msgid "Date"
 msgstr "তারিখ"
 
@@ -341,11 +367,11 @@ msgstr "তারিখ বিন্যাস"
 msgid "Default Option"
 msgstr "ডিফল্ট অপশন"
 
-#: front/view/gallery.php:218
+#: front/view/gallery.php:221
 msgid "Default Sorting"
-msgstr ""
+msgstr "ডিফল্ট শ্রেণীবিভাজন"
 
-#: admin/view/partial/gallery-content.php:93
+#: admin/view/partial/gallery-content.php:91
 #: admin/view/partial/search-content.php:92
 #: admin/view/partial/search-content.php:121
 #: admin/view/partial/search-content.php:150
@@ -369,7 +395,7 @@ msgstr "বিবরণ: বই জন্য"
 msgid "Description Label"
 msgstr "বর্ণনার লেবেল"
 
-#: admin/view/partial/gallery-content.php:165
+#: admin/view/partial/gallery-content.php:159
 #| msgid "Description Word Length:"
 msgid "Description Word Length"
 msgstr "বর্ণনার শব্দের সংখ্যা"
@@ -397,7 +423,7 @@ msgstr "মাত্রার লেবেল"
 msgid "Discount Price"
 msgstr "ডিসকাউন্ট মূল্য"
 
-#: admin/view/partial/gallery-content.php:142
+#: admin/view/partial/gallery-content.php:136
 #: admin/view/partial/search-content.php:166
 #: admin/view/partial/single-content.php:198
 #| msgid "Display Author?"
@@ -412,11 +438,11 @@ msgstr "ডিসপ্লে বই ফরম্যাট"
 msgid "Display Book Name"
 msgstr "প্রদর্শন বইয়ের নাম"
 
-#: admin/view/partial/gallery-content.php:189
+#: admin/view/partial/gallery-content.php:183
 msgid "Display Buy Now Button"
 msgstr "এখন কিনুন বোতাম প্রদর্শন করুন"
 
-#: admin/view/partial/gallery-content.php:126
+#: admin/view/partial/gallery-content.php:120
 #: admin/view/partial/search-content.php:79
 #: admin/view/partial/single-content.php:213
 #| msgid "Display Category?"
@@ -432,7 +458,7 @@ msgstr "সহ-প্রকাশক প্রদর্শন করুন"
 msgid "Display Country"
 msgstr "দেশ দেখান"
 
-#: admin/view/partial/gallery-content.php:158
+#: admin/view/partial/gallery-content.php:152
 #: admin/view/partial/single-content.php:452
 #| msgid "Display Description?"
 msgid "Display Description"
@@ -443,7 +469,7 @@ msgstr "বর্ণনা দেখাবেন"
 msgid "Display Dimension"
 msgstr "মাত্রা দেখান"
 
-#: admin/view/partial/gallery-content.php:173
+#: admin/view/partial/gallery-content.php:167
 msgid "Display Download Button"
 msgstr "কেনা/ডাউনলোড বোতাম দেখান"
 
@@ -464,6 +490,10 @@ msgstr "ফাইল সাইজ দেখান"
 #: admin/view/partial/single-content.php:42
 msgid "Display Format"
 msgstr "প্রদর্শন বিন্যাস"
+
+#: admin/view/partial/gallery-content.php:230
+msgid "Display Front Sorting"
+msgstr "প্রদর্শন ফ্রন্ট বাছাই"
 
 #: admin/view/partial/single-content.php:159
 msgid "Display Grade Level"
@@ -498,7 +528,7 @@ msgstr "ভাষা দেখান"
 msgid "Display Pages"
 msgstr "পৃষ্ঠা দেখান"
 
-#: admin/view/partial/gallery-content.php:259
+#: admin/view/partial/gallery-content.php:269
 msgid "Display Pagination"
 msgstr "পেজিনেশন দেখান"
 
@@ -513,7 +543,7 @@ msgstr "প্রকাশের তারিখ দেখান"
 msgid "Display Publisher"
 msgstr "প্রকাশক দেখান"
 
-#: admin/view/partial/gallery-content.php:311
+#: admin/view/partial/gallery-content.php:342
 msgid "Display Rating"
 msgstr "মাত্রা দেখান"
 
@@ -540,7 +570,7 @@ msgstr "সাইডবার দেখান"
 msgid "Display Sub-Title"
 msgstr "প্রদর্শন উপ-শিরোনাম"
 
-#: admin/view/partial/gallery-content.php:229
+#: admin/view/partial/gallery-content.php:223
 msgid "Display Total Books"
 msgstr "মোট বই সংখ্যা দেখাবেন"
 
@@ -548,7 +578,7 @@ msgstr "মোট বই সংখ্যা দেখাবেন"
 msgid "Display Year"
 msgstr "ডিসপ্লে বছর"
 
-#: admin/view/partial/gallery-content.php:183
+#: admin/view/partial/gallery-content.php:177
 msgid "Download"
 msgstr "ডাউনলোড"
 
@@ -567,7 +597,7 @@ msgstr "ডাউনলোড যখন লগ-ইন"
 
 #: admin/view/general-settings.php:125
 msgid "Downloand"
-msgstr ""
+msgstr "Downloand"
 
 #: admin/cls-books-gallery-admin.php:326
 msgid "Edit Author"
@@ -605,7 +635,7 @@ msgstr "সংস্করণ"
 msgid "Edition Label"
 msgstr "সংস্করণ লেবেল"
 
-#: admin/view/partial/gallery-content.php:99
+#: admin/view/partial/gallery-content.php:96
 #| msgid "Enable Book Details Page?"
 msgid "Enable Book Details Page"
 msgstr "বিশদ পৃষ্ঠা দেখাবেন"
@@ -619,7 +649,7 @@ msgstr "ফাইল সাইজ"
 msgid "File Size Label"
 msgstr "ফাইল সাইজ লেবেল"
 
-#: admin/view/partial/gallery-content.php:61
+#: admin/view/partial/gallery-content.php:59
 msgid "Flip"
 msgstr "উল্টানো"
 
@@ -704,7 +734,7 @@ msgstr "অঙ্কনশিল্পী"
 msgid "Illustrator Label"
 msgstr "অঙ্কনশিল্পী লেবেল"
 
-#: admin/view/partial/gallery-content.php:52
+#: admin/view/partial/gallery-content.php:50
 msgid "Image Animation"
 msgstr "ছবির এনিমেশন"
 
@@ -724,7 +754,7 @@ msgstr "আমদানি থেকে বই API-টি"
 msgid "Import Books Successful"
 msgstr "আমদানি বই, সফল"
 
-#: admin/view/partial/book-information.php:378
+#: admin/view/partial/book-information.php:378 wp-books-gallery.php:151
 msgid "Inactive"
 msgstr "অচল"
 
@@ -775,7 +805,7 @@ msgid "Item Weight Label"
 msgstr "আইটেম ওজন লেবেল"
 
 #: admin/view/partial/book-information.php:166
-#: admin/view/partial/gallery-content.php:81
+#: admin/view/partial/gallery-content.php:79
 msgid "Language"
 msgstr "ভাষা"
 
@@ -793,7 +823,7 @@ msgstr "মোবাইল"
 msgid "Multiple"
 msgstr "একাধিক"
 
-#: admin/view/partial/gallery-content.php:75
+#: admin/view/partial/gallery-content.php:73
 msgid "Name"
 msgstr "নাম"
 
@@ -829,22 +859,22 @@ msgstr "কোন"
 msgid "No Books Available!"
 msgstr "কোন বই পাওয়া যায়!"
 
-#: front/view/gallery.php:455
+#: front/view/gallery.php:460
 msgid "No books found."
 msgstr "কোনও বই পাওয়া যায়নি"
 
 #: front/view/featured-content.php:20 front/view/featured-content.php:27
-#: front/view/featured-content.php:30 front/view/gallery.php:247
-#: front/view/gallery.php:254 front/view/gallery.php:257
-#: front/view/gallery.php:268 front/view/gallery.php:275
-#: front/view/gallery.php:279 front/view/single-modal.php:97
+#: front/view/featured-content.php:30 front/view/gallery.php:253
+#: front/view/gallery.php:260 front/view/gallery.php:263
+#: front/view/gallery.php:274 front/view/gallery.php:281
+#: front/view/gallery.php:285 front/view/single-modal.php:97
 #: front/view/single-modal.php:104 front/view/single-modal.php:108
-#: front/view/single.php:112 front/view/slide.php:20 front/view/slide.php:27
-#: front/view/slide.php:30
+#: front/view/single.php:105 front/view/single.php:114 front/view/slide.php:20
+#: front/view/slide.php:27 front/view/slide.php:30 wp-books-gallery.php:139
 msgid "No Image Available"
 msgstr "কোন ছবি পাওয়া যায়নি"
 
-#: admin/view/partial/gallery-content.php:56
+#: admin/view/partial/gallery-content.php:54
 msgid "None"
 msgstr "কিছুই না"
 
@@ -860,12 +890,11 @@ msgstr "না পাওয়া যায়, ট্র্যাশ"
 msgid "Only Year"
 msgstr "শুধু সাল"
 
-#: admin/view/partial/gallery-content.php:109
-#| msgid "Open Book Details in New Tab?"
-msgid "Open Book Details in New Tab"
-msgstr "বিশদ পৃষ্ঠা নতুন ট্যাবে খুলবেন"
+#: admin/view/partial/gallery-content.php:103
+msgid "Open in New Tab"
+msgstr "নতুন ট্যাবে খুলুন"
 
-#: admin/view/partial/gallery-content.php:86
+#: admin/view/partial/gallery-content.php:84
 #: admin/view/partial/search-content.php:85
 #: admin/view/partial/search-content.php:114
 #: admin/view/partial/search-content.php:143
@@ -959,11 +988,11 @@ msgstr ""
 #: admin/view/partial/book-information.php:224
 #: admin/view/partial/book-information.php:272
 #: admin/view/partial/book-information.php:293
-#: admin/view/partial/gallery-content.php:195
-#: admin/view/partial/gallery-content.php:214
-#: admin/view/partial/gallery-content.php:245
-#: admin/view/partial/gallery-content.php:265
-#: admin/view/partial/gallery-content.php:286
+#: admin/view/partial/gallery-content.php:189
+#: admin/view/partial/gallery-content.php:208
+#: admin/view/partial/gallery-content.php:257
+#: admin/view/partial/gallery-content.php:275
+#: admin/view/partial/gallery-content.php:296
 #: admin/view/partial/single-content.php:48
 #: admin/view/partial/single-content.php:66
 #: admin/view/partial/single-content.php:87
@@ -992,13 +1021,17 @@ msgstr "প্রদান, আপনার আইএসবিএন-10"
 msgid "Publish Date Label"
 msgstr "প্রকাশিত তারিখের লেবেল"
 
+#: wp-books-gallery.php:124
+msgid "Published Date"
+msgstr "প্রকাশিত তারিখ"
+
 #: admin/view/partial/book-information.php:94
-#: admin/view/partial/gallery-content.php:80
+#: admin/view/partial/gallery-content.php:78
 msgid "Published On"
 msgstr "প্রকাশিত হয়েছে"
 
 #: admin/view/partial/book-information.php:63
-#: admin/view/partial/gallery-content.php:79
+#: admin/view/partial/gallery-content.php:77
 msgid "Publisher"
 msgstr "প্রকাশক"
 
@@ -1029,12 +1062,12 @@ msgstr "অপসারণ বইয়ের কভার এখানে"
 msgid "Reset Button"
 msgstr "রিসেট বাটন"
 
-#: admin/view/partial/gallery-content.php:57
+#: admin/view/partial/gallery-content.php:55
 msgid "Rotate 360"
 msgstr "৩৬০ ডিগ্রী ঘুরবে"
 
 #: admin/view/general-settings.php:138
-#: admin/view/partial/gallery-content.php:344
+#: admin/view/partial/gallery-content.php:379
 #: admin/view/partial/gallery-styles.php:144
 #: admin/view/partial/search-content.php:306
 #: admin/view/partial/search-styles.php:226
@@ -1101,7 +1134,7 @@ msgstr "খোঁজার প্যানেলের বিন্যাস"
 msgid "Search Reading Age"
 msgstr "অনুসন্ধান পড়ার বয়স"
 
-#: admin/view/partial/gallery-content.php:74
+#: admin/view/partial/gallery-content.php:72
 msgid "Select One"
 msgstr "একটি বাছাই করুন"
 
@@ -1117,7 +1150,7 @@ msgstr "সিরিজ লেবেল"
 msgid "Set Book Cover Here"
 msgstr "সেট বইয়ের কভার এখানে"
 
-#: admin/view/partial/gallery-content.php:336
+#: admin/view/partial/gallery-content.php:367
 msgid "Shortcode:"
 msgstr "শর্টকোড:"
 
@@ -1129,7 +1162,7 @@ msgstr "দেখানো হচ্ছে"
 msgid "Single"
 msgstr "একক"
 
-#: admin/view/partial/gallery-content.php:76
+#: admin/view/partial/gallery-content.php:74
 msgid "Slug/Url"
 msgstr "স্লাগ্/Url"
 
@@ -1137,22 +1170,17 @@ msgstr "স্লাগ্/Url"
 msgid "Small"
 msgstr "ছোট"
 
-#: front/view/gallery.php:219
+#: front/view/gallery.php:222
 msgid "Sort by latest"
-msgstr ""
+msgstr "সাজান নতুন করে"
 
-#: front/view/gallery.php:221
+#: front/view/gallery.php:224
 msgid "Sort by price: high to low"
-msgstr ""
+msgstr "মূল্য অনুযায়ী সাজাও: উচ্চ কম"
 
-#: front/view/gallery.php:220
+#: front/view/gallery.php:223
 msgid "Sort by price: low to high"
-msgstr ""
-
-#: admin/view/partial/gallery-content.php:70
-#| msgid "Sorting By:"
-msgid "Sorting By"
-msgstr "বিন্যাস করন"
+msgstr "মূল্য অনুযায়ী সাজাও: উচ্চ কম"
 
 #: admin/view/partial/book-information.php:371
 #| msgid "Status:"
@@ -1169,7 +1197,8 @@ msgstr "শৈলী"
 msgid "Sub Title"
 msgstr "সাব শিরোনাম"
 
-#: front/view/single-modal.php:451 front/view/single.php:458
+#: front/view/single-modal.php:451 front/view/single.php:480
+#: wp-books-gallery.php:122
 msgid "Tags"
 msgstr "বিভাগ"
 
@@ -1186,7 +1215,7 @@ msgstr ""
 msgid "Title"
 msgstr "টাইটেল"
 
-#: admin/view/partial/gallery-content.php:118
+#: admin/view/partial/gallery-content.php:112
 #| msgid "Title Word Length:"
 msgid "Title Word Length"
 msgstr "নামের শব্দের দৈর্ঘ্য"
@@ -1232,7 +1261,9 @@ msgstr "আপগ্রেড করার জন্য পেশাদার"
 #: admin/view/partial/book-information.php:116
 #: admin/view/partial/book-information.php:136
 #: admin/view/partial/book-information.php:248
-#: admin/view/partial/gallery-content.php:317
+#: admin/view/partial/gallery-content.php:236
+#: admin/view/partial/gallery-content.php:327
+#: admin/view/partial/gallery-content.php:348
 #: admin/view/partial/search-styles.php:33
 #: admin/view/partial/search-styles.php:54
 #: admin/view/partial/search-styles.php:75
@@ -1275,7 +1306,7 @@ msgstr "WBG বই"
 msgid "With enabled only logged-in users can download books."
 msgstr "সঙ্গে সক্রিয় শুধুমাত্র লগ ইন ব্যবহারকারীদের ডাউনলোড করতে পারেন বই."
 
-#: admin/view/partial/gallery-content.php:325
+#: admin/view/partial/gallery-content.php:356
 msgid "WP Customer Reviews Plugin Integration Required For This Feature."
 msgstr "ডাব্লু পর্যালোচনা প্লাগ ইন্টিগ্রেশন জন্য প্রয়োজন, এই বৈশিষ্ট্য."
 
@@ -1283,6 +1314,6 @@ msgstr "ডাব্লু পর্যালোচনা প্লাগ ইন
 msgid "Yes"
 msgstr "হ্যাঁ"
 
-#: core/gallery-content.php:182
+#: core/gallery-content.php:192
 msgid "« "
 msgstr "« "

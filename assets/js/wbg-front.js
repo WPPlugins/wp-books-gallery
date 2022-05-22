@@ -20,7 +20,7 @@
         $(document).on('click', 'h3.wgb-item-link', function(event) {
             event.preventDefault();
             $.ajax({
-                url: ajaxurl,
+                url: wbgAdminScriptObj.ajaxurl,
                 type: "POST",
                 data: {
                     action: 'single_modal',
