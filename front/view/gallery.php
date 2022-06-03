@@ -133,9 +133,12 @@ if ( '' != $wbg_published_on_s ) {
 // Load Styling
 include WBG_PATH . 'assets/css/wbg-loop.php';
 // Search Panel Started
+
 if ( $wbg_display_search_panel ) {
+    $search_dad_list = $this->get_search_items();
     include WBG_PATH . 'front/view/search.php';
 }
+
 // Perform query and assign it to wp_query
 $wbgBooks = new WP_Query( $wbgBooksArr );
 
@@ -174,6 +177,31 @@ if ( $wbgBooks->have_posts() ) {
         $wbgBooks->the_post();
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
         //apply_filters( 'wbg_image_url', $post->ID );
+        $feat_image = WBG_ASSETS . 'img/noimage.jpg';
+        
+        if ( 'f' === $wbg_book_cover_priority ) {
+            
+            if ( has_post_thumbnail() ) {
+                $feat_image = get_the_post_thumbnail_url( $post->ID, 'full' );
+                //$feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
+            } else {
+                if ( $wbgImgUrl ) {
+                    $feat_image = $wbgImgUrl;
+                }
+            }
+        
+        } else {
+            
+            if ( $wbgImgUrl ) {
+                $feat_image = $wbgImgUrl;
+            } else {
+                if ( has_post_thumbnail() ) {
+                    $feat_image = get_the_post_thumbnail_url( $post->ID, 'full' );
+                }
+            }
+        
+        }
+        
         ?>
           <div class="wbg-item">
             <?php 
@@ -186,80 +214,23 @@ if ( $wbgBooks->have_posts() ) {
             ?>" <?php 
             esc_attr_e( $wbg_details_is_external );
             ?>>
-                <?php 
-            
-            if ( $wbgImgUrl ) {
-                ?>
-                    <img src="<?php 
-                echo  esc_url( $wbgImgUrl ) ;
-                ?>" alt="<?php 
-                _e( 'No Image Available', WBG_TXT_DOMAIN );
-                ?>" width="200">
-                    <?php 
-            } else {
-                
-                if ( has_post_thumbnail() ) {
-                    //the_post_thumbnail( array( 200 ) );
-                    $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
-                    ?>
-                    <img src="<?php 
-                    echo  esc_url( $feat_image ) ;
-                    ?>" alt="<?php 
-                    _e( 'No Image Available', WBG_TXT_DOMAIN );
-                    ?>" width="200">
-                    <?php 
-                } else {
-                    ?>
-                    <img src="<?php 
-                    echo  esc_attr( WBG_ASSETS . 'img/noimage.jpg' ) ;
-                    ?>" alt="<?php 
-                    _e( 'No Image Available', WBG_TXT_DOMAIN );
-                    ?>" width="200">
-                  <?php 
-                }
-            
-            }
-            
-            ?>
+                <img src="<?php 
+            echo  esc_url( $feat_image ) ;
+            ?>" alt="<?php 
+            _e( 'No Image Available', WBG_TXT_DOMAIN );
+            ?>" width="200">
                 <?php 
             echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
             ?>
               </a>
               <?php 
         } else {
-            
-            if ( $wbgImgUrl ) {
-                ?>
-                <img src="<?php 
-                echo  esc_url( $wbgImgUrl ) ;
-                ?>" alt="<?php 
-                _e( 'No Image Available', WBG_TXT_DOMAIN );
-                ?>" width="200">
-                <?php 
-            } else {
-                
-                if ( has_post_thumbnail() ) {
-                    $feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
-                    ?>
-                <img src="<?php 
-                    echo  esc_url( $feat_image ) ;
-                    ?>" alt="<?php 
-                    _e( 'No Image Available', WBG_TXT_DOMAIN );
-                    ?>" width="200">
-                <?php 
-                } else {
-                    ?>
-                <img src="<?php 
-                    esc_attr_e( WBG_ASSETS . 'img/noimage.jpg' );
-                    ?>" alt="<?php 
-                    _e( 'No Image Available', WBG_TXT_DOMAIN );
-                    ?>" width="200">
-                <?php 
-                }
-            
-            }
-            
             ?>
+              <img src="<?php 
+            echo  esc_url( $feat_image ) ;
+            ?>" alt="<?php 
+            _e( 'No Image Available', WBG_TXT_DOMAIN );
+            ?>" width="200">
               <h3 class="wgb-item-link" data-post_id="<?php 
             esc_attr_e( $post->ID );
             ?>"><?php 

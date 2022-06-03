@@ -175,7 +175,7 @@ trait Wbg_Gallery_Settings_Content
         ];
     }
 
-    protected function loop_fotter_content( $total, $page ) {
+    function loop_fotter_content( $total, $page ) {
         ?>
         <div class="wbg-pagination">
             <?php

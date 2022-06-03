@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: WBG Bangla\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-10-12 21:52+0600\n"
-"PO-Revision-Date: 2022-05-13 22:53+0000\n"
+"PO-Revision-Date: 2022-05-21 22:34+0000\n"
 "Last-Translator: Hossni Mubarak\n"
 "Language-Team: Bengali (Bangladesh)\n"
 "Language: bn_BD\n"
@@ -128,7 +128,7 @@ msgid "Ascending"
 msgstr "ছোট থেকে বড়"
 
 #: admin/view/partial/book-information.php:130 front/view/single-modal.php:340
-#: front/view/single.php:353
+#: front/view/single.php:358
 msgid "ASIN"
 msgstr "ASIN"
 
@@ -149,7 +149,7 @@ msgstr "লেখক লেবেল"
 msgid "Author Label Text"
 msgstr "লেখক লেবেল"
 
-#: front/view/single.php:561
+#: front/view/single.php:573
 msgid "Back"
 msgstr "ফিরে যান"
 
@@ -182,6 +182,10 @@ msgstr "বুক কভার"
 #: admin/cls-books-gallery-admin.php:364
 msgid "Book Cover Image"
 msgstr "বই কভার ইমেজ"
+
+#: admin/view/general-settings.php:136
+msgid "Book Cover Priority"
+msgstr ""
 
 #: admin/cls-books-gallery-admin.php:61 admin/cls-books-gallery-admin.php:62
 msgid "Book Detail Settings"
@@ -225,8 +229,8 @@ msgstr "বইয়ের অবস্থা"
 msgid "Book Title"
 msgstr "বইয়ের শিরোনাম"
 
-#: admin/cls-books-gallery-admin.php:145 front/view/gallery.php:204
-#: front/view/gallery.php:213
+#: admin/cls-books-gallery-admin.php:145 front/view/gallery.php:205
+#: front/view/gallery.php:214
 msgid "Books"
 msgstr "বইসমূহ"
 
@@ -356,6 +360,10 @@ msgstr "তারিখ"
 msgid "Date Format"
 msgstr "তারিখ বিন্যাস"
 
+#: admin/view/general-settings.php:149
+msgid "Default"
+msgstr ""
+
 #: admin/view/partial/search-content.php:95
 #: admin/view/partial/search-content.php:124
 #: admin/view/partial/search-content.php:153
@@ -367,7 +375,7 @@ msgstr "তারিখ বিন্যাস"
 msgid "Default Option"
 msgstr "ডিফল্ট অপশন"
 
-#: front/view/gallery.php:221
+#: front/view/gallery.php:222
 msgid "Default Sorting"
 msgstr "ডিফল্ট শ্রেণীবিভাজন"
 
@@ -754,6 +762,10 @@ msgstr "আমদানি থেকে বই API-টি"
 msgid "Import Books Successful"
 msgstr "আমদানি বই, সফল"
 
+#: admin/view/general-settings.php:152
+msgid "Imported"
+msgstr ""
+
 #: admin/view/partial/book-information.php:378 wp-books-gallery.php:151
 msgid "Inactive"
 msgstr "অচল"
@@ -859,18 +871,16 @@ msgstr "কোন"
 msgid "No Books Available!"
 msgstr "কোন বই পাওয়া যায়!"
 
-#: front/view/gallery.php:460
+#: front/view/gallery.php:451
 msgid "No books found."
 msgstr "কোনও বই পাওয়া যায়নি"
 
 #: front/view/featured-content.php:20 front/view/featured-content.php:27
-#: front/view/featured-content.php:30 front/view/gallery.php:253
-#: front/view/gallery.php:260 front/view/gallery.php:263
-#: front/view/gallery.php:274 front/view/gallery.php:281
-#: front/view/gallery.php:285 front/view/single-modal.php:97
+#: front/view/featured-content.php:30 front/view/gallery.php:273
+#: front/view/gallery.php:279 front/view/single-modal.php:97
 #: front/view/single-modal.php:104 front/view/single-modal.php:108
-#: front/view/single.php:105 front/view/single.php:114 front/view/slide.php:20
-#: front/view/slide.php:27 front/view/slide.php:30 wp-books-gallery.php:139
+#: front/view/single.php:122 front/view/slide.php:20 front/view/slide.php:27
+#: front/view/slide.php:30 wp-books-gallery.php:139
 msgid "No Image Available"
 msgstr "কোন ছবি পাওয়া যায়নি"
 
@@ -1066,7 +1076,7 @@ msgstr "রিসেট বাটন"
 msgid "Rotate 360"
 msgstr "৩৬০ ডিগ্রী ঘুরবে"
 
-#: admin/view/general-settings.php:138
+#: admin/view/general-settings.php:162
 #: admin/view/partial/gallery-content.php:379
 #: admin/view/partial/gallery-styles.php:144
 #: admin/view/partial/search-content.php:306
@@ -1154,7 +1164,7 @@ msgstr "সেট বইয়ের কভার এখানে"
 msgid "Shortcode:"
 msgstr "শর্টকোড:"
 
-#: front/view/gallery.php:204 front/view/gallery.php:213
+#: front/view/gallery.php:205 front/view/gallery.php:214
 msgid "Showing"
 msgstr "দেখানো হচ্ছে"
 
@@ -1170,15 +1180,15 @@ msgstr "স্লাগ্/Url"
 msgid "Small"
 msgstr "ছোট"
 
-#: front/view/gallery.php:222
+#: front/view/gallery.php:223
 msgid "Sort by latest"
 msgstr "সাজান নতুন করে"
 
-#: front/view/gallery.php:224
+#: front/view/gallery.php:225
 msgid "Sort by price: high to low"
 msgstr "মূল্য অনুযায়ী সাজাও: উচ্চ কম"
 
-#: front/view/gallery.php:223
+#: front/view/gallery.php:224
 msgid "Sort by price: low to high"
 msgstr "মূল্য অনুযায়ী সাজাও: উচ্চ কম"
 
@@ -1197,7 +1207,7 @@ msgstr "শৈলী"
 msgid "Sub Title"
 msgstr "সাব শিরোনাম"
 
-#: front/view/single-modal.php:451 front/view/single.php:480
+#: front/view/single-modal.php:451 front/view/single.php:485
 #: wp-books-gallery.php:122
 msgid "Tags"
 msgstr "বিভাগ"
@@ -1256,6 +1266,7 @@ msgstr "আপগ্রেড করার জন্য পেশাদার"
 
 #: admin/view/general-settings.php:54 admin/view/general-settings.php:78
 #: admin/view/general-settings.php:100 admin/view/general-settings.php:118
+#: admin/view/general-settings.php:142
 #: admin/view/partial/book-information.php:41
 #: admin/view/partial/book-information.php:77
 #: admin/view/partial/book-information.php:116

@@ -22,7 +22,7 @@ trait Wbg_Search_Styles_Settings
 
     }
 
-    protected function wbg_get_search_styles_settings() {
+    function wbg_get_search_styles_settings() {
 
         $this->fields   = $this->wbg_search_styles_option_fileds();
 		$this->settings = get_option('wbg_search_styles');

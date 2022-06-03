@@ -101,35 +101,37 @@ if ( have_posts() ) {
         $wbg_item_weight = get_post_meta( $post->ID, 'wbg_item_weight', true );
         $wbg_edition = get_post_meta( $post->ID, 'wbg_edition', true );
         $wbg_illustrator = get_post_meta( $post->ID, 'wbg_illustrator', true );
-        ?>
-            <div class="wbg-details-image">
-                <?php 
+        $wbg_img = WBG_ASSETS . 'img/noimage.jpg';
         
-        if ( $wbgImgUrl ) {
-            ?>
-                    <img src="<?php 
-            echo  esc_url( $wbgImgUrl ) ;
-            ?>" alt="<?php 
-            _e( 'No Image Available', WBG_TXT_DOMAIN );
-            ?>">
-                    <?php 
-        } else {
+        if ( 'f' === $wbg_book_cover_priority ) {
             
             if ( has_post_thumbnail() ) {
-                the_post_thumbnail( 'large' );
+                $wbg_img = get_the_post_thumbnail_url( $post->ID, 'full' );
             } else {
-                ?>
-                    <img src="<?php 
-                echo  esc_attr( WBG_ASSETS . 'img/noimage.jpg' ) ;
-                ?>" alt="<?php 
-                _e( 'No Image Available', WBG_TXT_DOMAIN );
-                ?>">
-                    <?php 
+                if ( $wbgImgUrl ) {
+                    $wbg_img = $wbgImgUrl;
+                }
+            }
+        
+        } else {
+            
+            if ( $wbgImgUrl ) {
+                $wbg_img = $wbgImgUrl;
+            } else {
+                if ( has_post_thumbnail() ) {
+                    $wbg_img = get_the_post_thumbnail_url( $post->ID, 'full' );
+                }
             }
         
         }
         
         ?>
+            <div class="wbg-details-image">
+                <img src="<?php 
+        echo  esc_url( $wbg_img ) ;
+        ?>" alt="<?php 
+        _e( 'No Image Available', WBG_TXT_DOMAIN );
+        ?>">
             </div>
 
             <!-- Details Section Started -->

@@ -42,6 +42,10 @@ if ( ! defined( 'ABSPATH' ) ) {
         background: <?php esc_attr_e( $wbg_download_btn_color ); ?> !important;
         color: <?php esc_attr_e( $wbg_download_btn_font_color ); ?> !important;
     }
+    .wbg-details-wrapper .wbg-details-summary span b .fa {
+        width: 25px;
+        text-align: center;
+    }
 
     @media only screen and (max-width: 1024px) and (min-width: 768px) {
         .wbg-details-wrapper {

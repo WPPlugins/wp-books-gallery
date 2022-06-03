@@ -50,14 +50,13 @@ if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
 
 ?>
 <form method="GET" action="<?php 
-echo  get_permalink( $post->ID ) ;
+echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
 ?>" id="wbg-search-form">
   <?php 
 //if(function_exists('wp_nonce_field')) { wp_nonce_field('wbg_nonce_field'); }
 ?>
   <div class="wrap wbg-search-container">
     <?php 
-$search_dad_list = $this->get_search_items();
 foreach ( $search_dad_list as $search_item ) {
     if ( 'title' === $search_item ) {
         
@@ -273,7 +272,7 @@ esc_attr_e( $wbg_search_btn_txt );
     </div>
     <div class="wbg-search-item">
       <a href="<?php 
-echo  get_permalink( $post->ID ) ;
+echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
 ?>" class="fa fa-refresh" id="wbg-search-refresh"></a>
     </div>
 

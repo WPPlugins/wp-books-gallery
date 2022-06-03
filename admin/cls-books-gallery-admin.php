@@ -153,7 +153,13 @@ class WBG_Admin
             'label'               => __( 'books', WBG_TXT_DOMAIN ),
             'description'         => __( 'Description For Books', WBG_TXT_DOMAIN ),
             'labels'              => $labels,
-            'supports'            => array( 'title', 'editor', 'thumbnail' ),
+            'supports'            => array(
+            'title',
+            'editor',
+            'thumbnail',
+            'comments',
+            'author'
+        ),
             'public'              => true,
             'hierarchical'        => true,
             'show_ui'             => true,

@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2022-05-14 04:52+0600\n"
+"POT-Creation-Date: 2022-05-22 04:33+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -48,8 +48,8 @@ msgstr ""
 msgid "Usage & Tutorial"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:145 front/view/gallery.php:204
-#: front/view/gallery.php:213
+#: admin/cls-books-gallery-admin.php:145 front/view/gallery.php:205
+#: front/view/gallery.php:214
 msgid "Books"
 msgstr ""
 
@@ -385,6 +385,7 @@ msgstr ""
 
 #: admin/view/general-settings.php:54 admin/view/general-settings.php:78
 #: admin/view/general-settings.php:100 admin/view/general-settings.php:118
+#: admin/view/general-settings.php:142
 #: admin/view/partial/book-information.php:41
 #: admin/view/partial/book-information.php:77
 #: admin/view/partial/book-information.php:116
@@ -442,7 +443,19 @@ msgstr ""
 msgid "Buy"
 msgstr ""
 
-#: admin/view/general-settings.php:138
+#: admin/view/general-settings.php:136
+msgid "Book Cover Priority"
+msgstr ""
+
+#: admin/view/general-settings.php:149
+msgid "Default"
+msgstr ""
+
+#: admin/view/general-settings.php:152
+msgid "Imported"
+msgstr ""
+
+#: admin/view/general-settings.php:162
 #: admin/view/partial/gallery-content.php:379
 #: admin/view/partial/gallery-styles.php:144
 #: admin/view/partial/search-content.php:306
@@ -481,7 +494,7 @@ msgid "ISBN-13"
 msgstr ""
 
 #: admin/view/partial/book-information.php:130 front/view/single-modal.php:340
-#: front/view/single.php:353
+#: front/view/single.php:358
 msgid "ASIN"
 msgstr ""
 
@@ -1192,13 +1205,11 @@ msgid "selling_point_"
 msgstr ""
 
 #: front/view/featured-content.php:20 front/view/featured-content.php:27
-#: front/view/featured-content.php:30 front/view/gallery.php:253
-#: front/view/gallery.php:260 front/view/gallery.php:263
-#: front/view/gallery.php:274 front/view/gallery.php:281
-#: front/view/gallery.php:285 front/view/single-modal.php:97
+#: front/view/featured-content.php:30 front/view/gallery.php:273
+#: front/view/gallery.php:279 front/view/single-modal.php:97
 #: front/view/single-modal.php:104 front/view/single-modal.php:108
-#: front/view/single.php:105 front/view/single.php:114 front/view/slide.php:20
-#: front/view/slide.php:27 front/view/slide.php:30 wp-books-gallery.php:139
+#: front/view/single.php:122 front/view/slide.php:20 front/view/slide.php:27
+#: front/view/slide.php:30 wp-books-gallery.php:139
 msgid "No Image Available"
 msgstr ""
 
@@ -1206,36 +1217,36 @@ msgstr ""
 msgid "No Books Available!"
 msgstr ""
 
-#: front/view/gallery.php:204 front/view/gallery.php:213
+#: front/view/gallery.php:205 front/view/gallery.php:214
 msgid "Showing"
 msgstr ""
 
-#: front/view/gallery.php:221
+#: front/view/gallery.php:222
 msgid "Default Sorting"
 msgstr ""
 
-#: front/view/gallery.php:222
+#: front/view/gallery.php:223
 msgid "Sort by latest"
 msgstr ""
 
-#: front/view/gallery.php:223
+#: front/view/gallery.php:224
 msgid "Sort by price: low to high"
 msgstr ""
 
-#: front/view/gallery.php:224
+#: front/view/gallery.php:225
 msgid "Sort by price: high to low"
 msgstr ""
 
-#: front/view/gallery.php:460
+#: front/view/gallery.php:451
 msgid "No books found."
 msgstr ""
 
-#: front/view/single-modal.php:451 front/view/single.php:480
+#: front/view/single-modal.php:451 front/view/single.php:485
 #: wp-books-gallery.php:122
 msgid "Tags"
 msgstr ""
 
-#: front/view/single.php:561
+#: front/view/single.php:573
 msgid "Back"
 msgstr ""
 

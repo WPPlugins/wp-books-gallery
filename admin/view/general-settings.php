@@ -113,6 +113,22 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
 ?>
                     </td>
                 </tr>
+                <tr>
+                    <th scope="row">
+                        <label><?php 
+_e( 'Book Cover Priority', WBG_TXT_DOMAIN );
+?></label>
+                    </th>
+                    <td colspan="3">
+                        <?php 
+?>
+                            <span><?php 
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
+                            <?php 
+?>
+                    </td>
+                </tr>
             </table>
             <hr>
             <p class="submit">

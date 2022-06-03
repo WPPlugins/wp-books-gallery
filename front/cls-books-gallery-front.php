@@ -125,6 +125,15 @@ class WBG_Front
         return $template;
     }
     
+    function wbg_load_archive_template( $template )
+    {
+        global  $post ;
+        if ( 'books' === $post->post_type ) {
+            return WBG_PATH . 'front/view/archive.php';
+        }
+        return $template;
+    }
+    
     function wbg_load_rating( $post_id )
     {
         global  $wpdb ;
