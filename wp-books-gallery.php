@@ -3,12 +3,12 @@
  * Plugin Name:	        WordPress Books Gallery
  * Plugin URI:	        https://wordpress.org/plugins/wp-books-gallery/
  * Description:	        Best Books Showcase & Library Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Gallery, Library in a few minutes.
- * Version:		        4.3
+ * Version:		        4.4
  * Author:		        HM Plugin
  * Author URI:	        https://hmplugin.com
  * Requires at least:   5.2
  * Requires PHP:        7.2
- * Tested up to:        5.9.3
+ * Tested up to:        6.0
  * Text Domain:         wp-books-gallery
  * Domain Path:         /languages/
  * License:		        GPL-2.0+
@@ -33,7 +33,7 @@ if ( function_exists('wbg_fs') ) {
         define( 'WBG_PRFX', 'wbg_' );
         define( 'WBG_CLS_PRFX', 'cls-books-gallery-' );
         define( 'WBG_TXT_DOMAIN', 'wp-books-gallery' );
-        define( 'WBG_VERSION', '4.3' );
+        define( 'WBG_VERSION', '4.4' );
 
         require_once WBG_PATH . "/lib/freemius-integrator.php";
 
@@ -41,6 +41,31 @@ if ( function_exists('wbg_fs') ) {
         $wbg = new WBG_Master();
         $wbg->wbg_run();
 
+        // Creating Default Page
+        /*
+        function wbg_create_default_page() {
+        
+            $wbg_page   = 'Books';
+            $wbg_page_exist = get_page_by_title($wbg_page , 'OBJECT', 'page');
+            $post_content     = '[wp_books_gallery]';
+            if ( empty( $wbg_page_exist ) ) {
+                wp_insert_post( array(
+                    'comment_status' => 'close',
+                    'ping_status'    => 'close',
+                    'post_author'    => 1,
+                    'post_title'     => ucwords( $wbg_page ),
+                    'post_name'      => sanitize_title( $wbg_page ),
+                    'post_status'    => 'publish',
+                    'post_content'   => $post_content,
+                    'post_type'      => 'page',
+                    'post_parent'    => ''
+                    )
+                );
+            }
+        }
+        add_action( 'init', 'wbg_create_default_page' );
+        */
+        
         // Extra link to plugin description
         add_filter( 'plugin_row_meta', 'wbg_plugin_row_meta', 10, 2 );
         function wbg_plugin_row_meta( $links, $file ) {

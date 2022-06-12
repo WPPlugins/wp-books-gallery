@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2022-05-22 04:33+0600\n"
+"POT-Creation-Date: 2022-06-04 00:22+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,343 +21,343 @@ msgstr ""
 "X-Poedit-SearchPath-4: inc/cls-books-gallery-master.php\n"
 "X-Poedit-SearchPath-5: admin/view/gallery-settings.php\n"
 
-#: admin/cls-books-gallery-admin.php:31 admin/cls-books-gallery-admin.php:32
+#: admin/cls-books-gallery-admin.php:34 admin/cls-books-gallery-admin.php:35
 #: admin/view/general-settings.php:22
 msgid "General Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:41 admin/cls-books-gallery-admin.php:42
+#: admin/cls-books-gallery-admin.php:44 admin/cls-books-gallery-admin.php:45
 #: admin/view/gallery-settings.php:9
 msgid "Gallery Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:51 admin/cls-books-gallery-admin.php:52
+#: admin/cls-books-gallery-admin.php:54 admin/cls-books-gallery-admin.php:55
 #: admin/view/search-settings.php:9
 msgid "Search Panel Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:61 admin/cls-books-gallery-admin.php:62
+#: admin/cls-books-gallery-admin.php:64 admin/cls-books-gallery-admin.php:65
 msgid "Book Detail Settings"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:71 admin/cls-books-gallery-admin.php:72
+#: admin/cls-books-gallery-admin.php:74 admin/cls-books-gallery-admin.php:75
 msgid "API Import"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:81 admin/cls-books-gallery-admin.php:82
+#: admin/cls-books-gallery-admin.php:84 admin/cls-books-gallery-admin.php:85
 msgid "Usage & Tutorial"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:145 front/view/gallery.php:205
-#: front/view/gallery.php:214
+#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:195
+#: front/view/gallery.php:204
 msgid "Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:146
+#: admin/cls-books-gallery-admin.php:148
 msgid "Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:147
+#: admin/cls-books-gallery-admin.php:149
 msgid "WBG Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:148
+#: admin/cls-books-gallery-admin.php:150
 msgid "Parent Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:149
+#: admin/cls-books-gallery-admin.php:151
 msgid "All Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:150
+#: admin/cls-books-gallery-admin.php:152
 msgid "View Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:151
+#: admin/cls-books-gallery-admin.php:153
 msgid "Add New Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:152
+#: admin/cls-books-gallery-admin.php:154
 msgid "Add New"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:153
+#: admin/cls-books-gallery-admin.php:155
 msgid "Edit Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:154
+#: admin/cls-books-gallery-admin.php:156
 msgid "Update Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:155
+#: admin/cls-books-gallery-admin.php:157
 msgid "Search Book"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:156
+#: admin/cls-books-gallery-admin.php:158
 msgid "Not Found"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:157
+#: admin/cls-books-gallery-admin.php:159
 msgid "Not found in Trash"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:161
+#: admin/cls-books-gallery-admin.php:163
 msgid "books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:162
+#: admin/cls-books-gallery-admin.php:164
 msgid "Description For Books"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:191 admin/cls-books-gallery-admin.php:201
+#: admin/cls-books-gallery-admin.php:193 admin/cls-books-gallery-admin.php:203
 msgid "Book Categories"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:192 wp-books-gallery.php:120
+#: admin/cls-books-gallery-admin.php:194 wp-books-gallery.php:145
 msgid "Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:193
+#: admin/cls-books-gallery-admin.php:195
 msgid "Search Book Categories"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:194
+#: admin/cls-books-gallery-admin.php:196
 msgid "All Book Categories"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:195
+#: admin/cls-books-gallery-admin.php:197
 msgid "Parent Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:196
+#: admin/cls-books-gallery-admin.php:198
 msgid "Parent Book Category:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:197
+#: admin/cls-books-gallery-admin.php:199
 msgid "Edit Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:198
+#: admin/cls-books-gallery-admin.php:200
 msgid "Update Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:199
+#: admin/cls-books-gallery-admin.php:201
 msgid "Add New Book Category"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:200
+#: admin/cls-books-gallery-admin.php:202
 msgid "New Book Category Name"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:217 admin/cls-books-gallery-admin.php:227
+#: admin/cls-books-gallery-admin.php:219 admin/cls-books-gallery-admin.php:229
 msgid "Book Formates"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:218
+#: admin/cls-books-gallery-admin.php:220
 msgid "Book Format"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:219
+#: admin/cls-books-gallery-admin.php:221
 msgid "Search Book Formates"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:220
+#: admin/cls-books-gallery-admin.php:222
 msgid "All Book Formates"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:221
+#: admin/cls-books-gallery-admin.php:223
 msgid "Parent Book Format"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:222
+#: admin/cls-books-gallery-admin.php:224
 msgid "Parent Book Format:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:223
+#: admin/cls-books-gallery-admin.php:225
 msgid "Edit Book Format"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:224
+#: admin/cls-books-gallery-admin.php:226
 msgid "Update Book Format"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:225
+#: admin/cls-books-gallery-admin.php:227
 msgid "Add New Book Format"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:226
+#: admin/cls-books-gallery-admin.php:228
 msgid "New Book Formate"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:242 admin/cls-books-gallery-admin.php:243
-#: admin/cls-books-gallery-admin.php:252
+#: admin/cls-books-gallery-admin.php:244 admin/cls-books-gallery-admin.php:245
+#: admin/cls-books-gallery-admin.php:254
 msgid "Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:244
+#: admin/cls-books-gallery-admin.php:246
 msgid "Search Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:245
+#: admin/cls-books-gallery-admin.php:247
 msgid "All Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:246
+#: admin/cls-books-gallery-admin.php:248
 msgid "Parent Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:247
+#: admin/cls-books-gallery-admin.php:249
 msgid "Parent Book Series:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:248
+#: admin/cls-books-gallery-admin.php:250
 msgid "Edit Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:249
+#: admin/cls-books-gallery-admin.php:251
 msgid "Update Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:250
+#: admin/cls-books-gallery-admin.php:252
 msgid "Add New Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:251
+#: admin/cls-books-gallery-admin.php:253
 msgid "New Book Series"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:270 admin/cls-books-gallery-admin.php:271
-#: admin/cls-books-gallery-admin.php:280
+#: admin/cls-books-gallery-admin.php:272 admin/cls-books-gallery-admin.php:273
+#: admin/cls-books-gallery-admin.php:282
 msgid "Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:272
+#: admin/cls-books-gallery-admin.php:274
 msgid "Search Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:273
+#: admin/cls-books-gallery-admin.php:275
 msgid "All Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:274
+#: admin/cls-books-gallery-admin.php:276
 msgid "Parent Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:275
+#: admin/cls-books-gallery-admin.php:277
 msgid "Parent Reading Age:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:276
+#: admin/cls-books-gallery-admin.php:278
 msgid "Edit Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:277
+#: admin/cls-books-gallery-admin.php:279
 msgid "Update Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:278
+#: admin/cls-books-gallery-admin.php:280
 msgid "Add New Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:279
+#: admin/cls-books-gallery-admin.php:281
 msgid "New Reading Age"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:295 admin/cls-books-gallery-admin.php:296
-#: admin/cls-books-gallery-admin.php:305
+#: admin/cls-books-gallery-admin.php:297 admin/cls-books-gallery-admin.php:298
+#: admin/cls-books-gallery-admin.php:307
 msgid "Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:297
+#: admin/cls-books-gallery-admin.php:299
 msgid "Search Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:298
+#: admin/cls-books-gallery-admin.php:300
 msgid "All Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:299
+#: admin/cls-books-gallery-admin.php:301
 msgid "Parent Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:300
+#: admin/cls-books-gallery-admin.php:302
 msgid "Parent Grade Level:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:301
+#: admin/cls-books-gallery-admin.php:303
 msgid "Edit Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:302
+#: admin/cls-books-gallery-admin.php:304
 msgid "Update Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:303
+#: admin/cls-books-gallery-admin.php:305
 msgid "Add New Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:304
+#: admin/cls-books-gallery-admin.php:306
 msgid "New Grade Level"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:320 admin/cls-books-gallery-admin.php:321
-#: admin/cls-books-gallery-admin.php:330
+#: admin/cls-books-gallery-admin.php:322 admin/cls-books-gallery-admin.php:323
+#: admin/cls-books-gallery-admin.php:332
 #: admin/view/partial/book-information.php:55
-#: admin/view/partial/gallery-content.php:75 wp-books-gallery.php:121
+#: admin/view/partial/gallery-content.php:75 wp-books-gallery.php:146
 msgid "Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:322
+#: admin/cls-books-gallery-admin.php:324
 msgid "Search Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:323
+#: admin/cls-books-gallery-admin.php:325
 #: admin/view/partial/search-content.php:185
 msgid "All Authors"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:324
+#: admin/cls-books-gallery-admin.php:326
 msgid "Parent Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:325
+#: admin/cls-books-gallery-admin.php:327
 msgid "Parent Author:"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:326
+#: admin/cls-books-gallery-admin.php:328
 msgid "Edit Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:327
+#: admin/cls-books-gallery-admin.php:329
 msgid "Update Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:328
+#: admin/cls-books-gallery-admin.php:330
 msgid "Add New Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:329
+#: admin/cls-books-gallery-admin.php:331
 msgid "New Author"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:353
+#: admin/cls-books-gallery-admin.php:355
 #: admin/view/partial/single-content.php:37
 msgid "Book Information"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:364
+#: admin/cls-books-gallery-admin.php:366
 msgid "Book Cover Image"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:375
+#: admin/cls-books-gallery-admin.php:377
 msgid "Book External Image Url"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:576
+#: admin/cls-books-gallery-admin.php:589
 msgid "Set Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:577
+#: admin/cls-books-gallery-admin.php:590
 msgid "Remove Book Cover Here"
 msgstr ""
 
@@ -394,20 +394,28 @@ msgstr ""
 #: admin/view/partial/gallery-content.php:236
 #: admin/view/partial/gallery-content.php:327
 #: admin/view/partial/gallery-content.php:348
-#: admin/view/partial/search-styles.php:33
-#: admin/view/partial/search-styles.php:54
-#: admin/view/partial/search-styles.php:75
-#: admin/view/partial/search-styles.php:96
-#: admin/view/partial/search-styles.php:123
+#: admin/view/partial/gallery-styles.php:159
+#: admin/view/partial/gallery-styles.php:186
+#: admin/view/partial/gallery-styles.php:205
+#: admin/view/partial/gallery-styles.php:232
+#: admin/view/partial/gallery-styles.php:251
+#: admin/view/partial/gallery-styles.php:278
+#: admin/view/partial/gallery-styles.php:297
+#: admin/view/partial/search-styles.php:29
+#: admin/view/partial/search-styles.php:48
+#: admin/view/partial/search-styles.php:69
+#: admin/view/partial/search-styles.php:88
+#: admin/view/partial/search-styles.php:115
 #: admin/view/partial/single-content.php:23
-#: admin/view/partial/single-styles.php:33
-#: admin/view/partial/single-styles.php:54
-#: admin/view/partial/single-styles.php:81
-#: admin/view/partial/single-styles.php:102
-#: admin/view/partial/single-styles.php:129
-#: admin/view/partial/single-styles.php:150
-#: admin/view/partial/single-styles.php:177
-#: admin/view/partial/single-styles.php:198 admin/view/wbg-api-import.php:151
+#: admin/view/partial/single-styles.php:29
+#: admin/view/partial/single-styles.php:74
+#: admin/view/partial/single-styles.php:93
+#: admin/view/partial/single-styles.php:120
+#: admin/view/partial/single-styles.php:139
+#: admin/view/partial/single-styles.php:166
+#: admin/view/partial/single-styles.php:185
+#: admin/view/partial/single-styles.php:212
+#: admin/view/partial/single-styles.php:231 admin/view/wbg-api-import.php:151
 msgid "Upgrade to Professional!"
 msgstr ""
 
@@ -457,16 +465,16 @@ msgstr ""
 
 #: admin/view/general-settings.php:162
 #: admin/view/partial/gallery-content.php:379
-#: admin/view/partial/gallery-styles.php:144
-#: admin/view/partial/search-content.php:306
-#: admin/view/partial/search-styles.php:226
-#: admin/view/partial/single-content.php:488
-#: admin/view/partial/single-styles.php:213
+#: admin/view/partial/gallery-styles.php:316
+#: admin/view/partial/search-content.php:308
+#: admin/view/partial/search-styles.php:215
+#: admin/view/partial/single-content.php:490
+#: admin/view/partial/single-styles.php:248
 msgid "Save Settings"
 msgstr ""
 
 #: admin/view/partial/book-information.php:35
-#: admin/view/partial/single-styles.php:70
+#: admin/view/partial/single-styles.php:109
 msgid "Sub Title"
 msgstr ""
 
@@ -494,7 +502,7 @@ msgid "ISBN-13"
 msgstr ""
 
 #: admin/view/partial/book-information.php:130 front/view/single-modal.php:340
-#: front/view/single.php:358
+#: front/view/single.php:359
 msgid "ASIN"
 msgstr ""
 
@@ -607,11 +615,11 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: admin/view/partial/book-information.php:375 wp-books-gallery.php:151
+#: admin/view/partial/book-information.php:375 wp-books-gallery.php:176
 msgid "Active"
 msgstr ""
 
-#: admin/view/partial/book-information.php:378 wp-books-gallery.php:151
+#: admin/view/partial/book-information.php:378 wp-books-gallery.php:176
 msgid "Inactive"
 msgstr ""
 
@@ -823,70 +831,104 @@ msgstr ""
 msgid "Copy this shortcode and apply it to any page to display books gallery."
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:40
-msgid "Book Item:"
+#: admin/view/partial/gallery-styles.php:18
+msgid "Container"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:45
-#: admin/view/partial/search-styles.php:48
-#: admin/view/partial/search-styles.php:153
-#: admin/view/partial/search-styles.php:209
+#: admin/view/partial/gallery-styles.php:23
+#: admin/view/partial/gallery-styles.php:64
+#: admin/view/partial/search-styles.php:42
+#: admin/view/partial/search-styles.php:143
+#: admin/view/partial/search-styles.php:195
 msgid "Border Color"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:54
-#: admin/view/partial/search-styles.php:27
-#: admin/view/partial/search-styles.php:117
-#: admin/view/partial/search-styles.php:144
-#: admin/view/partial/search-styles.php:176
-#: admin/view/partial/search-styles.php:185
-#: admin/view/partial/search-styles.php:200
+#: admin/view/partial/gallery-styles.php:30
+#: admin/view/partial/single-styles.php:23
+msgid "Width"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:42
+#: admin/view/partial/single-styles.php:47
+msgid "Margin Top"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:49
+#: admin/view/partial/single-styles.php:54
+msgid "Margin Bottom"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:59
+msgid "Book Item"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:71
+#: admin/view/partial/gallery-styles.php:137
+#: admin/view/partial/gallery-styles.php:180
+#: admin/view/partial/gallery-styles.php:226
+#: admin/view/partial/gallery-styles.php:272
+#: admin/view/partial/search-styles.php:23
+#: admin/view/partial/search-styles.php:109
+#: admin/view/partial/search-styles.php:136
+#: admin/view/partial/search-styles.php:166
+#: admin/view/partial/search-styles.php:173
+#: admin/view/partial/search-styles.php:188
 msgid "Background Color"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:63
-msgid "Download Button"
-msgstr ""
-
-#: admin/view/partial/gallery-styles.php:68
-msgid "Button Color"
-msgstr ""
-
-#: admin/view/partial/gallery-styles.php:77
-msgid "Button Font Color"
-msgstr ""
-
-#: admin/view/partial/gallery-styles.php:86
-#: admin/view/partial/single-styles.php:22
+#: admin/view/partial/gallery-styles.php:80
+#: admin/view/partial/single-styles.php:63
+#: widget/cls-books-gallery-widget.php:59
 msgid "Title"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:91
-#: admin/view/partial/gallery-styles.php:123
-#: admin/view/partial/search-styles.php:162
-#: admin/view/partial/search-styles.php:218
-#: admin/view/partial/single-styles.php:27
-#: admin/view/partial/single-styles.php:75
-#: admin/view/partial/single-styles.php:123
-#: admin/view/partial/single-styles.php:171
+#: admin/view/partial/gallery-styles.php:85
+#: admin/view/partial/gallery-styles.php:115
+#: admin/view/partial/gallery-styles.php:144
+#: admin/view/partial/gallery-styles.php:199
+#: admin/view/partial/gallery-styles.php:245
+#: admin/view/partial/gallery-styles.php:291
+#: admin/view/partial/search-styles.php:152
+#: admin/view/partial/search-styles.php:204
+#: admin/view/partial/single-styles.php:68
+#: admin/view/partial/single-styles.php:114
+#: admin/view/partial/single-styles.php:160
+#: admin/view/partial/single-styles.php:206
 msgid "Font Color"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:100
+#: admin/view/partial/gallery-styles.php:92
 msgid "Hover Color"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:109
-#: admin/view/partial/gallery-styles.php:132
-#: admin/view/partial/single-styles.php:48
-#: admin/view/partial/single-styles.php:96
-#: admin/view/partial/single-styles.php:144
-#: admin/view/partial/single-styles.php:192
+#: admin/view/partial/gallery-styles.php:101
+#: admin/view/partial/gallery-styles.php:122
+#: admin/view/partial/gallery-styles.php:153
+#: admin/view/partial/single-styles.php:87
+#: admin/view/partial/single-styles.php:133
+#: admin/view/partial/single-styles.php:179
+#: admin/view/partial/single-styles.php:225
 msgid "Font Size"
 msgstr ""
 
-#: admin/view/partial/gallery-styles.php:118
+#: admin/view/partial/gallery-styles.php:110
 msgid "Description"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:132
+msgid "Download Button"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:175
+msgid "Pagination"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:221
+msgid "Pagination Hover"
+msgstr ""
+
+#: admin/view/partial/gallery-styles.php:267
+msgid "Pagination Active"
 msgstr ""
 
 #: admin/view/partial/search-content.php:21
@@ -976,31 +1018,31 @@ msgstr ""
 msgid "Search Books"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:22
+#: admin/view/partial/search-styles.php:18
 msgid "Search Panel"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:69
+#: admin/view/partial/search-styles.php:63
 msgid "Border Radius"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:90
+#: admin/view/partial/search-styles.php:82
 msgid "Border Width"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:112
+#: admin/view/partial/search-styles.php:104
 msgid "Input Fields"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:139
+#: admin/view/partial/search-styles.php:131
 msgid "Search Button"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:171
+#: admin/view/partial/search-styles.php:161
 msgid "Search Button - Hover"
 msgstr ""
 
-#: admin/view/partial/search-styles.php:195
+#: admin/view/partial/search-styles.php:183
 msgid "Reset Button"
 msgstr ""
 
@@ -1156,11 +1198,15 @@ msgstr ""
 msgid "Display Sidebar"
 msgstr ""
 
-#: admin/view/partial/single-styles.php:118
+#: admin/view/partial/single-styles.php:18
+msgid "Master Container"
+msgstr ""
+
+#: admin/view/partial/single-styles.php:155
 msgid "Information Label"
 msgstr ""
 
-#: admin/view/partial/single-styles.php:166
+#: admin/view/partial/single-styles.php:201
 msgid "Information Text"
 msgstr ""
 
@@ -1204,49 +1250,57 @@ msgstr ""
 msgid "selling_point_"
 msgstr ""
 
-#: front/view/featured-content.php:20 front/view/featured-content.php:27
-#: front/view/featured-content.php:30 front/view/gallery.php:273
-#: front/view/gallery.php:279 front/view/single-modal.php:97
+#: front/view/featured-content.php:21 front/view/featured-content.php:28
+#: front/view/featured-content.php:31 front/view/gallery.php:262
+#: front/view/gallery.php:268 front/view/single-modal.php:97
 #: front/view/single-modal.php:104 front/view/single-modal.php:108
-#: front/view/single.php:122 front/view/slide.php:20 front/view/slide.php:27
-#: front/view/slide.php:30 wp-books-gallery.php:139
+#: front/view/single.php:123 front/view/slide.php:20 front/view/slide.php:27
+#: front/view/slide.php:30 wp-books-gallery.php:164
 msgid "No Image Available"
 msgstr ""
 
-#: front/view/featured-view.php:109
+#: front/view/featured-view.php:132
 msgid "No Books Available!"
 msgstr ""
 
-#: front/view/gallery.php:205 front/view/gallery.php:214
+#: front/view/gallery.php:195 front/view/gallery.php:204
 msgid "Showing"
 msgstr ""
 
-#: front/view/gallery.php:222
+#: front/view/gallery.php:212
 msgid "Default Sorting"
 msgstr ""
 
-#: front/view/gallery.php:223
+#: front/view/gallery.php:213
 msgid "Sort by latest"
 msgstr ""
 
-#: front/view/gallery.php:224
+#: front/view/gallery.php:214
 msgid "Sort by price: low to high"
 msgstr ""
 
-#: front/view/gallery.php:225
+#: front/view/gallery.php:215
 msgid "Sort by price: high to low"
 msgstr ""
 
-#: front/view/gallery.php:451
+#: front/view/gallery.php:447
 msgid "No books found."
 msgstr ""
 
-#: front/view/single-modal.php:451 front/view/single.php:485
-#: wp-books-gallery.php:122
+#: front/view/single-modal.php:451 front/view/single.php:487
+#: wp-books-gallery.php:147
 msgid "Tags"
 msgstr ""
 
-#: front/view/single.php:573
+#: front/view/single.php:582
+msgid "Other Books From"
+msgstr ""
+
+#: front/view/single.php:587
+msgid "Other Books By"
+msgstr ""
+
+#: front/view/single.php:598
 msgid "Back"
 msgstr ""
 
@@ -1260,18 +1314,32 @@ msgstr ""
 msgid "Please help us improve %2$s! If you opt-in, some data about your usage of %2$s will be sent to %5$s. If you skip this, that's okay! %2$s will still work just fine."
 msgstr ""
 
-#: wp-books-gallery.php:118
+#: widget/cls-books-gallery-widget.php:14
+#: widget/cls-books-gallery-widget.php:55
+#: widget/cls-books-gallery-widget.php:77
+msgid "Books Gallery"
+msgstr ""
+
+#: widget/cls-books-gallery-widget.php:14
+msgid "Books Gallery Widget"
+msgstr ""
+
+#: widget/cls-books-gallery-widget.php:37
+msgid "Upgrade to professional"
+msgstr ""
+
+#: wp-books-gallery.php:143
 msgid "Book Cover"
 msgstr ""
 
-#: wp-books-gallery.php:119
+#: wp-books-gallery.php:144
 msgid "Book Title"
 msgstr ""
 
-#: wp-books-gallery.php:123
+#: wp-books-gallery.php:148
 msgid "Book Status"
 msgstr ""
 
-#: wp-books-gallery.php:124
+#: wp-books-gallery.php:149
 msgid "Published Date"
 msgstr ""

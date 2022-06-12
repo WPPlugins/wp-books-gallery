@@ -4,6 +4,7 @@
     "use strict";
 
     var wbgColorPicker = [
+        '#wbg_container_border_color',
         '#wbg_btn_color',
         '#wbg_btn_font_color',
         '#wbg_btn_border_color',
@@ -25,7 +26,13 @@
         '#wbg_single_title_font_color',
         '#wbg_single_subtitle_font_color',
         '#wbg_single_label_font_color',
-        '#wbg_single_info_font_color'
+        '#wbg_single_info_font_color',
+        '#wbg_pagination_bg_color',
+        '#wbg_pagination_font_color',
+        '#wbg_pagination_hover_bg_color',
+        '#wbg_pagination_hover_font_color',
+        '#wbg_pagination_active_bg_color',
+        '#wbg_pagination_active_font_color'
     ];
 
     $.each(wbgColorPicker, function(index, value) {

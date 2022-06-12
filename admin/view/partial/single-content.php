@@ -29,10 +29,10 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
             </td>
         </tr>
         <tr>
-            <th scope="row" colspan="6">
+            <th scope="row" colspan="6" style="text-align:left;">
                 <hr><span>&nbsp;<?php 
 _e( 'Book Information', WBG_TXT_DOMAIN );
-?>&nbsp;::</span><hr>
+?>&nbsp;</span><hr>
             </th>
         </tr>
         <tr>
@@ -487,8 +487,12 @@ echo  ( $wbg_display_sidebar ? 'checked' : null ) ;
             </td>
         </tr>
     </table>
-    <p class="submit"><button id="updateDetailsContent" name="updateDetailsContent"
-            class="button button-primary wbg-button"><?php 
+    <hr>
+    <p class="submit">
+        <button id="updateDetailsContent" name="updateDetailsContent" class="button button-primary wbg-button">
+            <i class="fa fa-check-circle" aria-hidden="true"></i>&nbsp;<?php 
 _e( 'Save Settings', WBG_TXT_DOMAIN );
-?></button></p>
+?>
+        </button>
+    </p>
 </form>

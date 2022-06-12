@@ -12,19 +12,19 @@ foreach ( $wbgSingleStyles as $option_name => $option_value ) {
 ?>
 <form name="wbg_single_style_form" role="form" class="form-horizontal" method="post" action="" id="wbg-single-style-form">
     <table class="wbg-single-style-settings-table">
-        <!-- Title -->
+        <!-- Master Container -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
-_e( 'Title', WBG_TXT_DOMAIN );
+_e( 'Master Container', WBG_TXT_DOMAIN );
 ?></span><hr>
             </th>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
-?>:</label>
+_e( 'Width', WBG_TXT_DOMAIN );
+?></label>
             </th>
             <td>
                 <?php 
@@ -39,8 +39,53 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         <tr>
             <th scope="row">
                 <label><?php 
+_e( 'Margin Top', WBG_TXT_DOMAIN );
+?></label>
+            </th>
+            <td>
+                <input type="number" class="medium-text" min="0" max="200" name="wbg_single_container_margin_top" id="wbg_single_container_margin_top" value="<?php 
+esc_attr_e( $wbg_single_container_margin_top );
+?>">
+                <code>px</code>
+            </td>
+            <th scope="row">
+                <label><?php 
+_e( 'Margin Bottom', WBG_TXT_DOMAIN );
+?></label>
+            </th>
+            <td>
+                <input type="number" class="medium-text" min="0" max="200" name="wbg_single_container_margin_bottom" id="wbg_single_container_margin_bottom" value="<?php 
+esc_attr_e( $wbg_single_container_margin_bottom );
+?>">
+                <code>px</code>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row" colspan="4" style="text-align:left;">
+                <hr><span><?php 
+_e( 'Title', WBG_TXT_DOMAIN );
+?></span><hr>
+            </th>
+        </tr>
+        <tr>
+            <th scope="row">
+                <label><?php 
+_e( 'Font Color', WBG_TXT_DOMAIN );
+?></label>
+            </th>
+            <td>
+                <?php 
+?>
+                    <span><?php 
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+?></span>
+                    <?php 
+?>
+            </td>
+            <th scope="row">
+                <label><?php 
 _e( 'Font Size', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -54,7 +99,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         </tr>
         <!-- Sub Title -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Sub Title', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -64,7 +109,7 @@ _e( 'Sub Title', WBG_TXT_DOMAIN );
             <th scope="row">
                 <label><?php 
 _e( 'Font Color', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -75,12 +120,10 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
                     <?php 
 ?>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Font Size', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -94,7 +137,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         </tr>
         <!-- Information Label -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Information Label', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -104,7 +147,7 @@ _e( 'Information Label', WBG_TXT_DOMAIN );
             <th scope="row">
                 <label><?php 
 _e( 'Font Color', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -115,12 +158,10 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
                     <?php 
 ?>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Font Size', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -134,7 +175,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         </tr>
         <!-- Information Text -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Information Text', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -144,7 +185,7 @@ _e( 'Information Text', WBG_TXT_DOMAIN );
             <th scope="row">
                 <label><?php 
 _e( 'Font Color', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -155,12 +196,10 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
                     <?php 
 ?>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Font Size', WBG_TXT_DOMAIN );
-?>:</label>
+?></label>
             </th>
             <td>
                 <?php 
@@ -174,7 +213,11 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         </tr>
     </table>
     <hr>
-    <p class="submit"><button id="updateSingleStyles" name="updateSingleStyles" class="button button-primary wbg-button"><?php 
+    <p class="submit">
+        <button id="updateSingleStyles" name="updateSingleStyles" class="button button-primary wbg-button">
+            <i class="fa fa-check-circle" aria-hidden="true"></i>&nbsp;<?php 
 _e( 'Save Settings', WBG_TXT_DOMAIN );
-?></button></p>
+?>
+        </button>
+    </p>
 </form>

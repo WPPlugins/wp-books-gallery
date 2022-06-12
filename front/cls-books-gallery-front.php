@@ -12,6 +12,7 @@ class WBG_Front
         Wbg_Core,
         Wbg_Core_Settings,
         Wbg_Gallery_Settings_Content,
+        Wbg_Gallery_Settings_Styles,
         Wbg_Search_Content_Settings,
         Wbg_Search_Styles_Settings,
         Wbg_Single_Content_Settings,
@@ -31,7 +32,7 @@ class WBG_Front
         wp_enqueue_style( 'wbg-selectize' );
         wp_enqueue_style(
             $this->wbg_assets_prefix . 'font-awesome',
-            WBG_ASSETS . 'css/font-awesome/css/font-awesome.min.css',
+            WBG_ASSETS . 'css/fontawesome/css/all.min.css',
             array(),
             $this->wbg_version,
             FALSE
@@ -78,6 +79,13 @@ class WBG_Front
         }
         $wbg_books_per_page = $wbg_books_per_page_np;
         $wbg_display_pagination = $wbg_display_pagination_np;
+        // Gallery Styles
+        $wpsdGallerySettingsStyles = $this->wbg_get_gallery_styles_settings();
+        foreach ( $wpsdGallerySettingsStyles as $gssKey => $gssValue ) {
+            if ( isset( $wpsdGallerySettingsStyles[$gssKey] ) ) {
+                ${"" . $gssKey} = $gssValue;
+            }
+        }
         // Search Content
         $wbgSearchContent = $this->wbg_get_search_content_settings();
         foreach ( $wbgSearchContent as $sc_name => $sc_value ) {

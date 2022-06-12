@@ -25,7 +25,7 @@ echo  ( '1' === $wbg_display_search_panel ? 'checked' : '' ) ;
             </td>
         </tr>
         <tr>
-            <th scope="row" colspan="6">
+            <th scope="row" colspan="6" style="text-align: left;">
                 <hr><span>&nbsp;<?php 
 _e( 'Search Items', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -362,7 +362,7 @@ do_action( 'wbg_admin_search_settings_before_search_button_text' );
 
         
         <tr>
-            <th scope="row" colspan="6">
+            <th scope="row" colspan="6" style="text-align: left;">
                 <hr><span>&nbsp;<?php 
 _e( 'Button', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -384,9 +384,12 @@ esc_attr_e( $wbg_search_btn_txt );
             </td>
         </tr>
     </table>
-    
-    <p class="submit"><button id="updateSearchContent" name="updateSearchContent" class="button button-primary wbg-button"><?php 
+    <hr>
+    <p class="submit">
+        <button id="updateSearchContent" name="updateSearchContent" class="button button-primary wbg-button">
+            <i class="fa fa-check-circle" aria-hidden="true"></i>&nbsp;<?php 
 _e( 'Save Settings', WBG_TXT_DOMAIN );
-?></button></p>
-
+?>
+        </button>
+    </p>
 </form>

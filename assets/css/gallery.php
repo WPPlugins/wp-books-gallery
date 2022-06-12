@@ -7,6 +7,20 @@ if ( !defined( 'ABSPATH' ) ) {
 <style type="text/css">
   <?php 
 ?>
+  .wbg-parent-wrapper {
+    border: 1px solid <?php 
+esc_html_e( $wbg_container_border_color );
+?>;
+    width: <?php 
+echo  esc_html( $wbg_container_width ) . esc_html( $wbg_container_width_type ) ;
+?>;
+    margin-top: <?php 
+esc_html_e( $wbg_container_margin_top );
+?>px;
+    margin-bottom: <?php 
+esc_html_e( $wbg_container_margin_bottom );
+?>px;
+  }
   /* Search Panel */
   .wbg-search-container {
     background: <?php 
@@ -95,10 +109,13 @@ if ( 'flip' === $wbg_book_image_animation ) {
   .wbg-main-wrapper .wbg-item a.wbg-btn {
     background: <?php 
 esc_html_e( $wbg_download_btn_color );
-?> !important;
+?>;
     color: <?php 
 esc_html_e( $wbg_download_btn_font_color );
-?> !important;
+?>;
+    font-size: <?php 
+esc_html_e( $wbg_download_btn_font_size );
+?>px;
   }
   .wbg-main-wrapper .wbg-item .wgb-item-link {
     color: <?php 
@@ -121,6 +138,8 @@ esc_html_e( $wbg_description_font_size );
 esc_html_e( $wbg_description_color );
 ?> !important;
   }
+  <?php 
+?>
 
   @-webkit-keyframes rotation {
     from {

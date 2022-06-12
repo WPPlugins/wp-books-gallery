@@ -5,17 +5,6 @@ if ( !defined( 'ABSPATH' ) ) {
 }
 // Gallery Settings Content
 $wbg_details_is_external = ( $wbg_details_is_external ? ' target="_blank"' : '' );
-// Gallery Settings Styling
-$wbgGeneralStyling = get_option( 'wbg_general_styles' );
-$wbg_loop_book_border_color = ( isset( $wbgGeneralStyling['wbg_loop_book_border_color'] ) ? $wbgGeneralStyling['wbg_loop_book_border_color'] : '#DDDDDD' );
-$wbg_loop_book_bg_color = ( isset( $wbgGeneralStyling['wbg_loop_book_bg_color'] ) ? $wbgGeneralStyling['wbg_loop_book_bg_color'] : '#FFFFFF' );
-$wbg_download_btn_color = ( isset( $wbgGeneralStyling['wbg_download_btn_color'] ) ? $wbgGeneralStyling['wbg_download_btn_color'] : '#0274be' );
-$wbg_download_btn_font_color = ( isset( $wbgGeneralStyling['wbg_download_btn_font_color'] ) ? $wbgGeneralStyling['wbg_download_btn_font_color'] : '#FFFFFF' );
-$wbg_title_color = ( isset( $wbgGeneralStyling['wbg_title_color'] ) ? $wbgGeneralStyling['wbg_title_color'] : '#242424' );
-$wbg_title_hover_color = ( isset( $wbgGeneralStyling['wbg_title_hover_color'] ) ? $wbgGeneralStyling['wbg_title_hover_color'] : '#999999' );
-$wbg_title_font_size = ( isset( $wbgGeneralStyling['wbg_title_font_size'] ) ? $wbgGeneralStyling['wbg_title_font_size'] : 12 );
-$wbg_description_color = ( isset( $wbgGeneralStyling['wbg_description_color'] ) ? $wbgGeneralStyling['wbg_description_color'] : '#242424' );
-$wbg_description_font_size = ( isset( $wbgGeneralStyling['wbg_description_font_size'] ) ? $wbgGeneralStyling['wbg_description_font_size'] : 12 );
 // Shortcoded Options
 $wbg_author = '';
 $wbg_language = '';
@@ -131,18 +120,21 @@ if ( '' != $wbg_published_on_s ) {
     ) );
 }
 // Load Styling
-include WBG_PATH . 'assets/css/wbg-loop.php';
-// Search Panel Started
-
-if ( $wbg_display_search_panel ) {
-    $search_dad_list = $this->get_search_items();
-    include WBG_PATH . 'front/view/search.php';
-}
-
+include WBG_PATH . 'assets/css/gallery.php';
 // Perform query and assign it to wp_query
 $wbgBooks = new WP_Query( $wbgBooksArr );
 
 if ( $wbgBooks->have_posts() ) {
+    ?>
+  <div class="wbg-parent-wrapper">
+    <?php 
+    // Search Panel Started
+    
+    if ( $wbg_display_search_panel ) {
+        $search_dad_list = $this->get_search_items();
+        include WBG_PATH . 'front/view/search.php';
+    }
+    
     
     if ( $wbg_display_total_books ) {
         $wbg_prev_posts = ($wbgPaged - 1) * $wbgBooks->query_vars['posts_per_page'];
@@ -150,8 +142,8 @@ if ( $wbgBooks->have_posts() ) {
         $wbg_to = count( $wbgBooks->posts ) + $wbg_prev_posts;
         $wbg_of = $wbgBooks->found_posts;
         ?>
-      <div class="wbg-total-books-title">
-        <?php 
+        <div class="wbg-total-books-title">
+          <?php 
         _e( 'Showing', WBG_TXT_DOMAIN );
         ?> <span><?php 
         printf(
@@ -163,13 +155,12 @@ if ( $wbgBooks->have_posts() ) {
         ?></span> <?php 
         _e( 'Books', WBG_TXT_DOMAIN );
         ?>
-      </div>
-      <?php 
+        </div>
+        <?php 
     }
     
     ?>
-
-  <div class="wbg-main-wrapper <?php 
+    <div class="wbg-main-wrapper <?php 
     echo  'wbg-product-column-' . esc_attr( $wbg_gallary_column ) . ' wbg-product-column-mobile-' . esc_attr( $wbg_gallary_column_mobile ) ;
     ?>">
       <?php 
@@ -203,40 +194,40 @@ if ( $wbgBooks->have_posts() ) {
         }
         
         ?>
-          <div class="wbg-item">
-            <?php 
+        <div class="wbg-item">
+          <?php 
         // Book cover and title started
         
         if ( $wbg_display_details_page ) {
             ?>
-              <a class="wgb-item-link" href="<?php 
+            <a class="wgb-item-link" href="<?php 
             echo  esc_url( get_the_permalink( $post->ID ) ) ;
             ?>" <?php 
             esc_attr_e( $wbg_details_is_external );
             ?>>
-                <img src="<?php 
-            echo  esc_url( $feat_image ) ;
-            ?>" alt="<?php 
-            _e( 'No Image Available', WBG_TXT_DOMAIN );
-            ?>" width="200">
-                <?php 
-            echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
-            ?>
-              </a>
-              <?php 
-        } else {
-            ?>
               <img src="<?php 
             echo  esc_url( $feat_image ) ;
             ?>" alt="<?php 
             _e( 'No Image Available', WBG_TXT_DOMAIN );
             ?>" width="200">
-              <h3 class="wgb-item-link" data-post_id="<?php 
+              <?php 
+            echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
+            ?>
+            </a>
+            <?php 
+        } else {
+            ?>
+            <img src="<?php 
+            echo  esc_url( $feat_image ) ;
+            ?>" alt="<?php 
+            _e( 'No Image Available', WBG_TXT_DOMAIN );
+            ?>" width="200">
+            <h3 class="wgb-item-link" data-post_id="<?php 
             esc_attr_e( $post->ID );
             ?>"><?php 
             echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
             ?></h3>
-              <?php 
+            <?php 
         }
         
         // Book cover and title ended
@@ -244,12 +235,12 @@ if ( $wbgBooks->have_posts() ) {
             
             if ( !empty(get_the_content()) ) {
                 ?>
-                <div class="wbg-description-content">
-                  <?php 
+              <div class="wbg-description-content">
+                <?php 
                 echo  wp_trim_words( get_the_content(), $wbg_description_length, '...' ) ;
                 ?>
-                </div>
-                <?php 
+              </div>
+              <?php 
             }
         
         }
@@ -261,19 +252,19 @@ if ( $wbgBooks->have_posts() ) {
             
             if ( !empty($wbgCategory) ) {
                 ?>
-                <span>
-                    <?php 
+              <span>
+                  <?php 
                 echo  esc_html( $wbg_cat_label_txt ) ;
                 ?>
-                    <?php 
+                  <?php 
                 $wbgCatArray = array();
                 foreach ( $wbgCategory as $cat ) {
                     $wbgCatArray[] = $cat->name . '';
                 }
                 echo  implode( ', ', $wbgCatArray ) ;
                 ?>
-                </span>
-                <?php 
+              </span>
+              <?php 
             }
         
         }
@@ -284,30 +275,30 @@ if ( $wbgBooks->have_posts() ) {
             
             if ( '' !== $wbgAuthor ) {
                 ?>
-                <span>
-                    <?php 
+              <span>
+                  <?php 
                 esc_html_e( $wbg_author_label_txt ) . '&nbsp;' . esc_html_e( $wbgAuthor );
                 ?>
-                </span>
-                <?php 
+              </span>
+              <?php 
             }
         
         }
         
         ?>
 
-            <?php 
+          <?php 
         do_action( 'wbg_front_list_load_price' );
         ?>
 
-            <?php 
+          <?php 
         ?>
 
-            <?php 
+          <?php 
         ?>
 
-            <div class="wbg-button-container">
-            <?php 
+          <div class="wbg-button-container">
+          <?php 
         
         if ( $wbg_display_buynow ) {
             $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
@@ -319,12 +310,14 @@ if ( $wbgBooks->have_posts() ) {
                         
                         if ( is_user_logged_in() ) {
                             ?>
-                        <a href="<?php 
+                      <a href="<?php 
                             echo  esc_url( $wbgLink ) ;
-                            ?>" class="button wbg-btn" target="_blank"><?php 
+                            ?>" class="button wbg-btn" target="_blank">
+                        <i class="fa-solid fa-download"></i>&nbsp;<?php 
                             esc_html_e( $wbg_buynow_btn_txt );
-                            ?></a>
-                        <?php 
+                            ?>
+                      </a>
+                      <?php 
                         }
                         
                         /*
@@ -339,12 +332,14 @@ if ( $wbgBooks->have_posts() ) {
                     
                     if ( !$wbg_download_when_logged_in ) {
                         ?>
-                      <a href="<?php 
+                    <a href="<?php 
                         echo  esc_url( $wbgLink ) ;
-                        ?>" class="button wbg-btn" target="_blank"><?php 
+                        ?>" class="button wbg-btn" target="_blank">
+                      <i class="fa-solid fa-download"></i>&nbsp;<?php 
                         esc_html_e( $wbg_buynow_btn_txt );
-                        ?></a>
-                      <?php 
+                        ?>
+                    </a>
+                    <?php 
                     }
                 
                 }
@@ -353,17 +348,19 @@ if ( $wbgBooks->have_posts() ) {
         }
         
         ?>
-            </div>
           </div>
-          <?php 
+        </div>
+        <?php 
     }
     ?>
-  </div>
-
-  <?php 
+    </div>
+    <?php 
     if ( $wbgPagination ) {
         $this->loop_fotter_content( $wbgBooks->max_num_pages, $wbgPaged );
     }
+    ?>
+  </div>
+  <?php 
 } else {
     ?><p class="wbg-no-books-found"><?php 
     _e( 'No books found.', WBG_TXT_DOMAIN );

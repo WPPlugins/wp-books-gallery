@@ -14,7 +14,7 @@ foreach ( $wbgSearchStyles as $option_name => $option_value ) {
     <table class="wbg-search-style-settings-table">
         <!-- Search Panel -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Search Panel', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -35,8 +35,6 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
                     <?php 
 ?>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Border Color', WBG_TXT_DOMAIN );
@@ -67,8 +65,6 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
                     <?php 
 ?>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Border Width', WBG_TXT_DOMAIN );
@@ -86,7 +82,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         </tr>
         <!-- Input Fields -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Input Fields', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -110,7 +106,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         </tr>
         <!-- Search Button -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Search Button', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -128,8 +124,6 @@ esc_attr_e( $wbg_btn_color );
 ?>">
                 <div id="colorpicker"></div>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Border Color', WBG_TXT_DOMAIN );
@@ -156,7 +150,7 @@ esc_attr_e( $wbg_btn_font_color );
             </td>
         </tr>
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Search Button - Hover', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -174,8 +168,6 @@ esc_attr_e( $wbg_search_btn_bg_color_hover );
 ?>">
                 <div id="colorpicker"></div>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Background Color', WBG_TXT_DOMAIN );
@@ -190,7 +182,7 @@ esc_attr_e( $wbg_search_font_color_hover );
         </tr>
         <!-- Reset Button -->
         <tr>
-            <th scope="row" colspan="2">
+            <th scope="row" colspan="4" style="text-align:left;">
                 <hr><span><?php 
 _e( 'Reset Button', WBG_TXT_DOMAIN );
 ?></span><hr>
@@ -208,8 +200,6 @@ esc_attr_e( $wbg_search_reset_bg_color );
 ?>">
                 <div id="colorpicker"></div>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
 _e( 'Border Color', WBG_TXT_DOMAIN );
@@ -236,8 +226,13 @@ esc_attr_e( $wbg_search_reset_font_color );
             </td>
         </tr>
     </table>
-    <p class="submit"><button id="updateSearchStyles" name="updateSearchStyles" class="button button-primary wbg-button"><?php 
+    <hr>
+    <p class="submit">
+        <button id="updateSearchStyles" name="updateSearchStyles" class="button button-primary wbg-button">
+            <i class="fa fa-check-circle" aria-hidden="true"></i>&nbsp;<?php 
 _e( 'Save Settings', WBG_TXT_DOMAIN );
-?></button></p>
+?>
+        </button>
+    </p>
 
 </form>

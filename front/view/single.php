@@ -10,9 +10,6 @@ Template Post Type: books
 get_header();
 // Action Before Main Wrapper
 do_action( 'wbg_front_single_parent_section_before' );
-?>
-
-<?php 
 require_once WBG_PATH . 'front/' . WBG_CLS_PRFX . 'front.php';
 $wbg_front_new = new WBG_Front( WBG_VERSION );
 // Gallery Settings Content
@@ -53,9 +50,12 @@ foreach ( $wbgSingleStyles as $ss_name => $ss_value ) {
 }
 // General Settings
 $wbgGeneralSettings = get_option( 'wbg_core_settings' );
-$wbg_gallery_page_slug = ( isset( $wbgGeneralSettings['wbg_gallery_page_slug'] ) ? $wbgGeneralSettings['wbg_gallery_page_slug'] : null );
+$wbg_gallery_page_slug = ( isset( $wbgGeneralSettings['wbg_gallery_page_slug'] ) ? $wbgGeneralSettings['wbg_gallery_page_slug'] : 'books' );
+if ( '' === $wbg_gallery_page_slug ) {
+    $wbg_gallery_page_slug = 'books';
+}
 // Load Styling
-include WBG_PATH . 'assets/css/wbg-single.php';
+include WBG_PATH . 'assets/css/single.php';
 if ( have_posts() ) {
     while ( have_posts() ) {
         the_post();
@@ -148,7 +148,7 @@ if ( have_posts() ) {
             if ( !empty($wbgAuthor) ) {
                 ?>
                         <span>
-                            <b><i class="fa fa-user-circle-o" aria-hidden="true"></i>&nbsp;<?php 
+                            <b><i class="fa fa-user-circle" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_author_label );
                 ?>:</b>
                             <a href="<?php 
@@ -190,7 +190,7 @@ if ( have_posts() ) {
             if ( !empty($wbgPublisher) ) {
                 ?>
                         <span>
-                            <b><i class="fa fa-building-o" aria-hidden="true"></i>&nbsp;<?php 
+                            <b><i class="fa fa-building" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_publisher_label );
                 ?>:</b>
                             <?php 
@@ -241,12 +241,13 @@ if ( have_posts() ) {
             }
         
         }
+        // Pages
         if ( $wbg_display_page ) {
             
             if ( !empty($wbgPages) ) {
                 ?>
                     <span>
-                        <b><i class="fa fa-file-text-o" aria-hidden="true"></i>&nbsp;<?php 
+                        <b><i class="fa fa-file-text" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_page_label );
                 ?>:</b>
                         <?php 
@@ -311,7 +312,7 @@ if ( have_posts() ) {
             if ( !empty($wbgFilesize) ) {
                 ?>
                         <span>
-                            <b><i class="fa fa-file-o" aria-hidden="true"></i>&nbsp;<?php 
+                            <b><i class="fa fa-file" aria-hidden="true"></i>&nbsp;<?php 
                 esc_html_e( $wbg_filesize_label );
                 ?>:</b>
                             <?php 
@@ -335,9 +336,9 @@ if ( have_posts() ) {
         $wgbOutput = '';
         
         if ( !empty($wbgPostTags) ) {
-            $wgbOutput .= "<span><b>" . __( 'Tags', WBG_TXT_DOMAIN ) . ":</b>";
+            $wgbOutput .= "<span><b><i class='fa-solid fa-tags'></i>&nbsp;" . __( 'Tags', WBG_TXT_DOMAIN ) . ":</b>";
             foreach ( $wbgPostTags as $tag ) {
-                $wgbOutput .= '<a href="' . get_tag_link( $tag->term_id ) . '">' . $tag->name . '</a>' . $wbgTagsSeparator;
+                $wgbOutput .= '<a href="' . get_tag_link( $tag->term_id ) . '" class="wbg-single-link">' . $tag->name . '</a>' . $wbgTagsSeparator;
             }
             $wgbOutput .= '</span>';
             echo  trim( $wgbOutput, $wbgTagsSeparator ) ;
@@ -358,9 +359,11 @@ if ( have_posts() ) {
                             ?>
                                     <a href="<?php 
                             echo  esc_url( $wbgLink ) ;
-                            ?>" class="button wbg-btn" target="_blank"><?php 
+                            ?>" class="button wbg-btn" target="_blank">
+                                        <i class="fa-solid fa-download"></i>&nbsp;<?php 
                             esc_html_e( $wbg_buynow_btn_txt );
-                            ?></a>
+                            ?>
+                                    </a>
                                     <?php 
                         }
                         
@@ -378,9 +381,11 @@ if ( have_posts() ) {
                         ?>
                                 <a href="<?php 
                         echo  esc_url( $wbgLink ) ;
-                        ?>" class="button wbg-btn" target="_blank"><?php 
+                        ?>" class="button wbg-btn" target="_blank">
+                                    <i class="fa-solid fa-download"></i>&nbsp;<?php 
                         esc_html_e( $wbg_buynow_btn_txt );
-                        ?></a>
+                        ?>
+                                </a>
                                 <?php 
                     }
                 
@@ -431,7 +436,7 @@ if ( have_posts() ) {
         
         ?>
             </div>
-
+            
             <?php 
         //echo do_shortcode('[WPCR_SHOW POSTID="' . $post->ID . '" NUM="10"]');
         ?>
@@ -443,7 +448,14 @@ if ( have_posts() ) {
             ?>
             <div class="wbg-details-column wbg-sidebar-right">
                 <?php 
-            dynamic_sidebar();
+            
+            if ( function_exists( 'register_sidebar' ) ) {
+                $wbg_sidebar = reset( $wp_registered_sidebars );
+                dynamic_sidebar( $wbg_sidebar['name'] );
+                //echo '<pre>';
+                //echo key( $wp_registered_sidebars );
+            }
+            
             ?>
             </div>
             <?php 

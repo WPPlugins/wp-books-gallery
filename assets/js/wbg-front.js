@@ -9,6 +9,7 @@
     var wbgSingleModal = document.getElementById('wbg-single-modal-id');
     var wbgSelectSort = document.getElementById('wbg-select-sort');
     var wbgSlide = document.getElementById('wbg-view-slide-id');
+    var wbgWidget = document.getElementById('wbg-view-widget-id');
 
     if (wbgSingleModal != null) {
         $(".wbg-single-modal").iziModal({
@@ -76,6 +77,23 @@
                     }
                 }
             ],
+        });
+    }
+
+    if (wbgWidget != null) {
+        $(wbgWidget).slick({
+            speed: 300,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            infinite: true,
+            autoplaySpeed: 3000,
+            cssEase: 'ease',
+            dots: false,
+            dotsClass: 'slick-dots',
+            pauseOnHover: true,
+            arrows: false,
+            prevArrow: '<button type="button" data-role="none" class="slick-prev">Previous</button>',
         });
     }
 

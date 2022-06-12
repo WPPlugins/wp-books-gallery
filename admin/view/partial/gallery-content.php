@@ -11,7 +11,7 @@ foreach ( $wpsdGallerySettingsContent as $option_name => $option_value ) {
 }
 ?>
 <form name="wbg_general_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-general-settings-form">
-    <table class="wbg-general-settings-table">
+    <table class="wbg-gallery-conent-settings-table">
         <tr class="wbg_gallary_column">
             <th scope="row">
                 <label for="wbg_gallary_column"><?php 
@@ -200,7 +200,7 @@ echo  ( $wbg_details_is_external ? 'checked' : '' ) ;
 _e( 'Title Word Length', WBG_TXT_DOMAIN );
 ?>:</label>
             </th>
-            <td>
+            <td colspan="3">
                 <input type="number" name="wbg_title_length" class="medium-text" min="1" max="50" step="1" value="<?php 
 esc_attr_e( $wbg_title_length );
 ?>">
@@ -400,7 +400,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now
 _e( 'Currency', WBG_TXT_DOMAIN );
 ?>:</label>
             </th>
-            <td>
+            <td colspan="3">
                 <?php 
 ?>
                     <span><?php 

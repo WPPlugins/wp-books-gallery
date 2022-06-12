@@ -12,6 +12,7 @@ class WBG_Admin
         Wbg_Core,
         Wbg_Core_Settings,
         Wbg_Gallery_Settings_Content,
+        Wbg_Gallery_Settings_Styles,
         Wbg_Search_Content_Settings,
         Wbg_Search_Styles_Settings,
         Wbg_Single_Content_Settings,
@@ -99,7 +100,7 @@ class WBG_Admin
         wp_enqueue_script( 'wp-color-picker' );
         wp_enqueue_style(
             $this->wbg_assets_prefix . 'font-awesome',
-            WBG_ASSETS . 'css/font-awesome/css/font-awesome.min.css',
+            WBG_ASSETS . 'css/fontawesome/css/all.min.css',
             array(),
             $this->wbg_version,
             FALSE
@@ -316,6 +317,9 @@ class WBG_Admin
         require_once WBG_PATH . 'admin/view/general-settings.php';
     }
     
+    /** 
+     * Gallery Settings
+     */
     function wbg_gallery_settings()
     {
         if ( !current_user_can( 'manage_options' ) ) {
@@ -327,6 +331,10 @@ class WBG_Admin
             $wbgShowGeneralMessage = $this->wbg_set_gallery_settings_content( $_POST );
         }
         $wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
+        if ( isset( $_POST['updateGalleryStylesSettings'] ) ) {
+            $wbgShowGeneralMessage = $this->wbg_set_gallery_styles_settings( $_POST );
+        }
+        $wpsdGallerySettingsStyles = $this->wbg_get_gallery_styles_settings();
         require_once WBG_PATH . 'admin/view/gallery-settings.php';
     }
     

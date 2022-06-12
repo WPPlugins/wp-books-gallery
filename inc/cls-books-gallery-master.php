@@ -6,6 +6,7 @@ if ( !defined( 'ABSPATH' ) ) {
 require_once WBG_PATH . 'core/core.php';
 require_once WBG_PATH . 'core/general.php';
 require_once WBG_PATH . 'core/gallery-content.php';
+require_once WBG_PATH . 'core/gallery-styles.php';
 include_once WBG_PATH . 'core/search-content.php';
 include_once WBG_PATH . 'core/search-styles.php';
 include_once WBG_PATH . 'core/single-content.php';
@@ -103,6 +104,14 @@ class WBG_Master
             10
         );
         $wbg_front->wbg_load_shortcode();
+    }
+    
+    private function wbg_trigger_widget_hooks()
+    {
+        new Wbg_Widget();
+        add_action( 'widgets_init', function () {
+            register_widget( 'Wbg_Widget' );
+        } );
     }
     
     function wbg_run()

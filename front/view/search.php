@@ -3,6 +3,9 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
+if ( '' === $wbg_gallery_page_slug ) {
+    $wbg_gallery_page_slug = 'books';
+}
 $wbg_book_categories = get_terms( array(
     'taxonomy'   => 'book_category',
     'hide_empty' => true,
