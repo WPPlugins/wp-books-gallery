@@ -93,6 +93,31 @@ trait Wbg_Single_Styles_Settings
                 'type'      => 'number',
                 'default'   => '12',
             ],
+            [
+                'name'      => 'wbg_single_modal_height',
+                'type'      => 'number',
+                'default'   => '400',
+            ],
+            [
+                'name'      => 'wbg_single_modal_width',
+                'type'      => 'number',
+                'default'   => '700',
+            ],
+            [
+                'name'      => 'wbg_single_modal_bg_color',
+                'type'      => 'text',
+                'default'   => '#FFFFFF',
+            ],
+            [
+                'name'      => 'wbg_single_modal_border_color',
+                'type'      => 'text',
+                'default'   => '#FFFFFF',
+            ],
+            [
+                'name'      => 'wbg_single_modal_border_width',
+                'type'      => 'number',
+                'default'   => '0',
+            ],
         ];
     }
 }

@@ -55,8 +55,11 @@ class WBG_Front
             $this->wbg_version,
             TRUE
         );
+        $wbgSingleStylesSettigns = get_option( 'wbg_single_styles' );
+        $wbgPopupWidth = ( isset( $wbgSingleStylesSettigns['wbg_single_modal_width'] ) ? sanitize_text_field( $wbgSingleStylesSettigns['wbg_single_modal_width'] ) : '700' );
         wp_localize_script( 'wbg-front', 'wbgAdminScriptObj', [
-            'ajaxurl' => admin_url( 'admin-ajax.php' ),
+            'ajaxurl'    => admin_url( 'admin-ajax.php' ),
+            'modalWidth' => $wbgPopupWidth,
         ] );
         // searchable dropdown select js
         wp_enqueue_script( 'wbg-selectize', '//cdnjs.cloudflare.com/ajax/libs/selectize.js/0.12.6/js/standalone/selectize.min.js' );
@@ -117,6 +120,20 @@ class WBG_Front
     function wbg_load_featured_view( $attr )
     {
         global  $post ;
+        // Gallery Content
+        $wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
+        foreach ( $wpsdGallerySettingsContent as $gscKey => $gscValue ) {
+            if ( isset( $wpsdGallerySettingsContent[$gscKey] ) ) {
+                ${"" . $gscKey} = $gscValue;
+            }
+        }
+        // General Settings
+        $wbgCoreSettings = $this->wbg_get_core_settings();
+        foreach ( $wbgCoreSettings as $core_name => $core_value ) {
+            if ( isset( $wbgCoreSettings[$core_name] ) ) {
+                ${"" . $core_name} = $core_value;
+            }
+        }
         $output = '';
         ob_start();
         include WBG_PATH . 'front/view/featured-view.php';
@@ -182,7 +199,7 @@ class WBG_Front
                 if ( 5 - $hmt_star > 0 ) {
                     for ( $rns = 1 ;  $rns <= 5 - $hmt_star ;  $rns++ ) {
                         ?>
-							<i class="fa fa-star-o"></i>
+							<i class="fa fa-star" style="color: #CCC;"></i>
 							<?php 
                     }
                 }

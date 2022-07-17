@@ -13,7 +13,7 @@
 
     if (wbgSingleModal != null) {
         $(".wbg-single-modal").iziModal({
-            width: 700,
+            width: parseInt(wbgAdminScriptObj.modalWidth),
             iframeHeight: 400,
             height: 300,
         });

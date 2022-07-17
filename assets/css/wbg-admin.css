@@ -1,3 +1,13 @@
+#cover,
+#title,
+#taxonomy-book_category,
+#author_main,
+#tags,
+#status,
+#date {
+    width: fit-content;
+}
+
 table.wbg-general-settings-table tr th,
 table.wbg-general-settings-table tr td,
 table.wbg-general-style-settings-table tr th,

@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.2
 Tested up to: 6.0
-Stable tag: 4.4
+Stable tag: 4.4.1
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -314,7 +314,13 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
+= 4.4.1 =
+
+* Gallery mobile, tablet width issue fixed
+* All books admin table width issue fixed
+
 = 4.4 =
+
 * Sidebar display issue fixed
 * Without sidebar width issue fixed
 * Refresh button styling improved
@@ -325,11 +331,13 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Css fixed
 
 = 4.3 =
+
 * Allow post author in admin add/edit books panel
 * Books archive page turned into gallery page
 * Support for post author
 
 = 4.2 =
+
 * Book detail page SEO improved
 * Book detail page code reorganized
 * Book detail page title line height fixed
@@ -338,21 +346,26 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Display cover in admin all books list
 
 = 4.1 =
+
 * JS issue fixed
 * CSS issue fixed
 
 = 4.0 =
+
 * Selectize sorting and conflicting issue fixed
 * Search button hover bg and font color option added
 
 = 3.9 =
+
 * Action before/after added in front single page
 * Search reset button background, border, font color option added
 
 = 3.8 =
+
 * Searchable dropdown for search panel added
 
 = 3.7 =
+
 * Spelling issue fixed
 
 = 3.6 =

@@ -1,6 +1,6 @@
 .wbg-parent-wrapper {
     display: block;
-    width: 1100px;
+    max-width: 1100px;
     min-height: 100px;
     margin: 0 auto;
 }
@@ -50,6 +50,7 @@
     margin: 0 0 10px;
     padding: 0;
     cursor: pointer;
+    transition: all 0.3s linear;
 }
 
 .wbg-main-wrapper .wbg-item a.wgb-item-link:hover {

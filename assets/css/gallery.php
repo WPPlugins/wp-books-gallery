@@ -11,7 +11,7 @@ if ( !defined( 'ABSPATH' ) ) {
     border: 1px solid <?php 
 esc_html_e( $wbg_container_border_color );
 ?>;
-    width: <?php 
+    max-width: <?php 
 echo  esc_html( $wbg_container_width ) . esc_html( $wbg_container_width_type ) ;
 ?>;
     margin-top: <?php 
