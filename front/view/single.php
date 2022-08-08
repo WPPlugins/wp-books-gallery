@@ -30,13 +30,13 @@ if ( have_posts() ) {
                 <?php 
         include 'single/before-tags.php';
         $wbgPostTags = get_the_tags();
-        $wbgTagsSeparator = ' | ';
+        $wbgTagsSeparator = ' |';
         $wgbOutput = '';
         
         if ( !empty($wbgPostTags) ) {
             $wgbOutput .= "<span><b><i class='fa-solid fa-tags'></i>&nbsp;" . __( 'Tags', WBG_TXT_DOMAIN ) . ":</b>";
             foreach ( $wbgPostTags as $tag ) {
-                $wgbOutput .= '<a href="' . get_tag_link( $tag->term_id ) . '" class="wbg-single-link">' . $tag->name . '</a>' . $wbgTagsSeparator;
+                $wgbOutput .= '&nbsp;<a href="' . get_tag_link( $tag->term_id ) . '" class="wbg-single-link">' . $tag->name . '</a>' . $wbgTagsSeparator;
             }
             $wgbOutput .= '</span>';
             echo  trim( $wgbOutput, $wbgTagsSeparator ) ;

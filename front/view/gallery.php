@@ -119,6 +119,37 @@ if ( '' != $wbg_published_on_s ) {
         'compare' => 'LIKE',
     ) );
 }
+// Front Sorting Operation
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'price' ) {
+    $wbgBooksArr['meta_key'] = 'wbgp_regular_price';
+    $wbgBooksArr['orderby'] = 'meta_value_num';
+    $wbgBooksArr['meta_type'] = 'DECIMAL';
+    $wbgBooksArr['order'] = 'ASC';
+}
+
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'price-desc' ) {
+    $wbgBooksArr['meta_key'] = 'wbgp_regular_price';
+    $wbgBooksArr['orderby'] = 'meta_value_num';
+    $wbgBooksArr['meta_type'] = 'DECIMAL';
+    $wbgBooksArr['order'] = 'DESC';
+}
+
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'date' ) {
+    $wbgBooksArr['orderby'] = 'date';
+    $wbgBooksArr['order'] = 'DESC';
+    $wbgBooksArr['suppress_filters'] = true;
+}
+
+
+if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
+    $wbgBooksArr['orderby'] = $wbg_gallary_sorting;
+    $wbgBooksArr['order'] = $wbg_books_order;
+    $wbgBooksArr['suppress_filters'] = true;
+}
+
 // Load Styling
 include WBG_PATH . 'assets/css/gallery.php';
 // Perform query and assign it to wp_query
