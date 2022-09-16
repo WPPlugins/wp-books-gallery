@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2022-06-12 02:58+0600\n"
+"POT-Creation-Date: 2022-08-09 01:18+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.1.1\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: _e;esc_html_e;esc_html;esc_html_;__\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -49,8 +49,8 @@ msgstr ""
 msgid "Usage & Tutorial"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:195
-#: front/view/gallery.php:204
+#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:253
+#: front/view/gallery.php:262
 msgid "Books"
 msgstr ""
 
@@ -354,11 +354,15 @@ msgstr ""
 msgid "Book External Image Url"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:589
+#: admin/cls-books-gallery-admin.php:386
+msgid "Multiple Sale Sources"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:604
 msgid "Set Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:590
+#: admin/cls-books-gallery-admin.php:605
 msgid "Remove Book Cover Here"
 msgstr ""
 
@@ -1282,8 +1286,8 @@ msgid "selling_point_"
 msgstr ""
 
 #: front/view/featured-content.php:21 front/view/featured-content.php:28
-#: front/view/featured-content.php:31 front/view/gallery.php:262
-#: front/view/gallery.php:268 front/view/single/before-title.php:51
+#: front/view/featured-content.php:31 front/view/gallery.php:320
+#: front/view/gallery.php:326 front/view/single/before-title.php:51
 #: front/view/slide.php:20 front/view/slide.php:27 front/view/slide.php:30
 #: wp-books-gallery.php:166
 msgid "No Image Available"
@@ -1293,27 +1297,27 @@ msgstr ""
 msgid "No Books Available!"
 msgstr ""
 
-#: front/view/gallery.php:195 front/view/gallery.php:204
+#: front/view/gallery.php:253 front/view/gallery.php:262
 msgid "Showing"
 msgstr ""
 
-#: front/view/gallery.php:212
+#: front/view/gallery.php:270
 msgid "Default Sorting"
 msgstr ""
 
-#: front/view/gallery.php:213
+#: front/view/gallery.php:271
 msgid "Sort by latest"
 msgstr ""
 
-#: front/view/gallery.php:214
+#: front/view/gallery.php:272
 msgid "Sort by price: low to high"
 msgstr ""
 
-#: front/view/gallery.php:215
+#: front/view/gallery.php:273
 msgid "Sort by price: high to low"
 msgstr ""
 
-#: front/view/gallery.php:447
+#: front/view/gallery.php:505
 msgid "No books found."
 msgstr ""
 
@@ -1322,15 +1326,15 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
-#: front/view/single.php:126
+#: front/view/single.php:142
 msgid "Other Books From"
 msgstr ""
 
-#: front/view/single.php:131
+#: front/view/single.php:147
 msgid "Other Books By"
 msgstr ""
 
-#: front/view/single.php:142
+#: front/view/single.php:158
 msgid "Back"
 msgstr ""
 

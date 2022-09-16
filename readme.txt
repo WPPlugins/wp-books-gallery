@@ -1,15 +1,15 @@
-=== Books Gallery - Best Books Showcase & Affiliate Plugin for WordPress ===
+=== WordPress Books Showcase Plugin - Books Gallery ===
 Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: book, gallery, store, Books, library, best books showcase plugin, free books showcase plugin, books showcase, Digital Library, Affiliating, Affiliate Marketing, Sell Books Online, Publisher, Author, Writer
 Requires at least: 5.2
-Tested up to: 6.0.1
-Stable tag: 4.4.2
+Tested up to: 6.0.2
+Stable tag: 4.4.3
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-WordPress Books Gallery is the Best Books Showcase & Affiliate Plugin for WordPress which will build a beautiful mobile-friendly Book Store, Books Gallery or a Books Library in a few minutes.
+WordPress Books Showcase Plugin - Books Gallery will build a beautiful mobile-friendly book store, books gallery or a online digital library in a few minutes.
 
 == Description ==
 
@@ -19,12 +19,12 @@ WordPress Books Gallery is the Best Books Showcase & Affiliate Plugin for WordPr
 
 = Overview =
 
-**WordPress Books Gallery** is the **Best Books Showcase & Affiliate Plugin for WordPress** which will build a beautiful mobile-friendly Book Store, Books Gallery or a Books Library in a few minutes.
+**Books Gallery** is a **WordPress Books Showcase Plugin** which will build a beautiful mobile-friendly book store, books gallery or a online digital library in a few minutes.
 
-**Here are 3 Simple reasons why you should start using Books Gallery on your site:**
+**Here are 3 Simple reasons why you should start using WordPress Books Gallery Plugin on your website:**
 
-= 1. Online Book Library =
-Create your own online book store where you can display your books. Let the visitors download it free or buy it from a third party site. 
+= 1. Online Digital Library =
+With this WordPress Digital Library Plugin you can create your own online book store to display your books. Visitors can download books for free or buy them from a third party site. 
 
 = 2. Easy Affiliate Marketing =
 Earn a commission for marketing another person’s or company’s books. Build, manage, and scale the online business you want.
@@ -35,7 +35,7 @@ You are an author or publisher and you have books to sell. Sell it directly from
 When you click on a book, it will open with a detail page, where you will find Book Cover, Author, Published On, Publisher, ISBN, Total Pages, Country, Language, Book Dimensions, File Size, Description etc. 
 Use the shortcode: [wp_books_gallery] to display your books in your web page.
 
-WordPress Books Gallery is a simple, effective and powerful plugin to Self Publish your desired Books.
+WordPress Books Gallery Plugin is a simple, effective and powerful plugin to Self Publish your desired Books.
 
 
 **🌟 Plugin Features:**
@@ -189,6 +189,7 @@ https://youtu.be/nR_3v1TkaZo
 * Author books slide in single page
 * Latest Books Slider Widget
 * Gallery Pagination Styling
+* Multiple Sale Sources (New)
 
 
 [Get the pro](https://books-gallery.com/pricing-faq/)
@@ -314,18 +315,18 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
-= 4.4.2 =
+= 4.4.3 =
+* Freemius version updated
 
+= 4.4.2 =
 * Security fix
 * Details tag space fixed
 
 = 4.4.1 =
-
 * Gallery mobile, tablet width issue fixed
 * All books admin table width issue fixed
 
 = 4.4 =
-
 * Sidebar display issue fixed
 * Without sidebar width issue fixed
 * Refresh button styling improved
@@ -336,13 +337,11 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Css fixed
 
 = 4.3 =
-
 * Allow post author in admin add/edit books panel
 * Books archive page turned into gallery page
 * Support for post author
 
 = 4.2 =
-
 * Book detail page SEO improved
 * Book detail page code reorganized
 * Book detail page title line height fixed
@@ -351,22 +350,18 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Display cover in admin all books list
 
 = 4.1 =
-
 * JS issue fixed
 * CSS issue fixed
 
 = 4.0 =
-
 * Selectize sorting and conflicting issue fixed
 * Search button hover bg and font color option added
 
 = 3.9 =
-
 * Action before/after added in front single page
 * Search reset button background, border, font color option added
 
 = 3.8 =
-
 * Searchable dropdown for search panel added
 
 = 3.7 =
