@@ -35,7 +35,7 @@ trait Wbg_Gallery_Settings_Content
             [
                 'name'      => 'wbg_gallary_column',
                 'type'      => 'number',
-                'default'   => 3,
+                'default'   => 4,
             ],
             [
                 'name'      => 'wbg_gallary_column_mobile',
@@ -75,7 +75,7 @@ trait Wbg_Gallery_Settings_Content
             [
                 'name'      => 'wbg_title_length',
                 'type'      => 'number',
-                'default'   => 4,
+                'default'   => 5,
             ],
             [
                 'name'      => 'wbg_display_category',

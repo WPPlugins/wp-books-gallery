@@ -3,8 +3,8 @@ Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: Books Gallery, Books Store, Books, Online Library, Digital Library, Books Showcase, Affiliate Marketing, Sell Books Online, books showcase plugin, books gallery plugin, Publisher
 Requires at least: 5.2
-Tested up to: 6.0.2
-Stable tag: 4.4.4
+Tested up to: 6.0.3
+Stable tag: 4.4.5
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -316,8 +316,11 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
-= 4.4.4 =
+= 4.4.5 =
+* Bug fixed
+* CSS fixed
 
+= 4.4.4 =
 * Books per page option open
 * Changed selectize assets from CDN to local
 * Slick script minified

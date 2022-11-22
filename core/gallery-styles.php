@@ -126,7 +126,7 @@ trait Wbg_Gallery_Settings_Styles
             [
                 'name'      => 'wbg_title_font_size',
                 'type'      => 'number',
-                'default'   => '12',
+                'default'   => '18',
             ],
             [
                 'name'      => 'wbg_description_color',
