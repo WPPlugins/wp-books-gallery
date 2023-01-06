@@ -58,23 +58,32 @@ _e( '2', WBG_TXT_DOMAIN );
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Image Width', WBG_TXT_DOMAIN );
+_e( 'Image Size', WBG_TXT_DOMAIN );
 ?>:</label>
             </th>
             <td>
-                <input type="radio" name="wbg_book_cover_width" id="wbg_book_cover_width_d" value="default" <?php 
-echo  ( 'full' !== $wbg_book_cover_width ? 'checked' : '' ) ;
-?> >
-                <label for="wbg_book_cover_width_d"><span></span><?php 
-_e( 'Small', WBG_TXT_DOMAIN );
-?></label>
-                &nbsp;&nbsp;
-                <input type="radio" name="wbg_book_cover_width" id="wbg_book_cover_width_f" value="full" <?php 
-echo  ( 'full' === $wbg_book_cover_width ? 'checked' : '' ) ;
-?> >
-                <label for="wbg_book_cover_width_f"><span></span><?php 
-_e( 'Full', WBG_TXT_DOMAIN );
-?></label>
+                <select name="wbg_book_cover_size" class="medium-text">
+                    <option value="default" <?php 
+echo  ( 'default' == $wbg_book_cover_size ? 'selected' : '' ) ;
+?>><?php 
+_e( 'Default - 200 x 0', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="thumbnail" <?php 
+echo  ( 'thumbnail' == $wbg_book_cover_size ? 'selected' : '' ) ;
+?>><?php 
+_e( 'Thumbnail - 150 x 150', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="medium" <?php 
+echo  ( 'medium' == $wbg_book_cover_size ? 'selected' : '' ) ;
+?>><?php 
+_e( 'Medium - 300 x 300', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="full" <?php 
+echo  ( 'full' == $wbg_book_cover_size ? 'selected' : '' ) ;
+?>><?php 
+_e( 'Full - 500 x 0', WBG_TXT_DOMAIN );
+?></option>
+                </select>
             </td>
             <th scope="row">
                 <label><?php 

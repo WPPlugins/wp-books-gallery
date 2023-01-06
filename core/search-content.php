@@ -166,7 +166,7 @@ trait Wbg_Search_Content_Settings
             [
                 'name'      => 'wbgp_book_format_default_option',
                 'type'      => 'text',
-                'default'   => 'All Formates',
+                'default'   => 'All Formats',
             ],
             [
                 'name'      => 'wbgp_display_book_series',

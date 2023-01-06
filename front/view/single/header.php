@@ -57,9 +57,11 @@ foreach ( $wbgSingleStyles as $ss_name => $ss_value ) {
 // General Settings
 $wbgGeneralSettings     = get_option('wbg_core_settings');
 $wbg_gallery_page_slug  = isset( $wbgGeneralSettings['wbg_gallery_page_slug'] ) ? $wbgGeneralSettings['wbg_gallery_page_slug'] : 'books';
+/*
 if ( '' === $wbg_gallery_page_slug ) {
     $wbg_gallery_page_slug = 'books';
 }
+*/
 
 // Load Styling
 include WBG_PATH . 'assets/css/single.php';

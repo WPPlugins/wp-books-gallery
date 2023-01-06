@@ -445,20 +445,18 @@ class WBG_Admin
         require_once WBG_PATH . 'admin/view/partial/multiple-sale-sources.php';
     }
     
-    private function wbg_mss_items()
+    function wbg_register_sidebar()
     {
-        return [
-            'Alibris',
-            'Amazon Kindle',
-            'Apple Books',
-            'Barnes & Noble',
-            'Google Play',
-            'Kobo',
-            'Lifeway',
-            'Mardel',
-            'Smashwords',
-            'Sony Reader'
-        ];
+        register_sidebar( array(
+            'name'          => __( 'Books Gallery Sidebar', WBG_TXT_DOMAIN ),
+            'id'            => 'wbg-gallery-sidebar',
+            'description'   => '',
+            'class'         => 'sidebar',
+            'before_widget' => '<div id="%1$s" class="widget %2$s single-sidebar">',
+            'after_widget'  => '</div>',
+            'before_title'  => '<div class="title"><h3 class="wbg-sidebar">',
+            'after_title'   => '</h3></div>',
+        ) );
     }
 
 }

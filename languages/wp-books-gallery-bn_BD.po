@@ -77,8 +77,8 @@ msgid "All Book Categories"
 msgstr "সব বই বিভাগ"
 
 #: admin/cls-books-gallery-admin.php:220
-msgid "All Book Formates"
-msgstr "সব বই Formates"
+msgid "All Book Formats"
+msgstr "সব বই Formats"
 
 #: admin/cls-books-gallery-admin.php:245
 msgid "All Book Series"
@@ -200,8 +200,8 @@ msgid "Book Format"
 msgstr "বই ফরম্যাট"
 
 #: admin/cls-books-gallery-admin.php:217 admin/cls-books-gallery-admin.php:227
-msgid "Book Formates"
-msgstr "বই Formates"
+msgid "Book Formats"
+msgstr "বই Formats"
 
 #: admin/cls-books-gallery-admin.php:353
 #: admin/view/partial/single-content.php:37
@@ -1099,8 +1099,8 @@ msgid "Search Book Categories"
 msgstr "অনুসন্ধান বই বিভাগ"
 
 #: admin/cls-books-gallery-admin.php:219
-msgid "Search Book Formates"
-msgstr "অনুসন্ধান বই Formates"
+msgid "Search Book Formats"
+msgstr "অনুসন্ধান বই Formats"
 
 #: admin/cls-books-gallery-admin.php:244
 msgid "Search Book Series"

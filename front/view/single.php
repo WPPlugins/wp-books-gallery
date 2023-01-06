@@ -120,11 +120,22 @@ if ( have_posts() ) {
         }
         // Back Button
         
-        if ( null !== $wbg_gallery_page_slug ) {
+        if ( '' !== $wbg_gallery_page_slug ) {
             ?>
                     <a href="<?php 
             echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
             ?>" class="button wbg-btn-back">
+                        <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
+            _e( 'Back', WBG_TXT_DOMAIN );
+            ?>
+                    </a>
+                    <?php 
+        }
+        
+        
+        if ( '' === $wbg_gallery_page_slug ) {
+            ?>
+                    <a href="#" onclick="javascript:history.back();" class="button wbg-btn-back">
                         <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
             _e( 'Back', WBG_TXT_DOMAIN );
             ?>
@@ -148,8 +159,8 @@ if ( have_posts() ) {
                 <?php 
             
             if ( function_exists( 'register_sidebar' ) ) {
-                $wbg_sidebar = reset( $wp_registered_sidebars );
-                dynamic_sidebar( $wbg_sidebar['name'] );
+                //$wbg_sidebar = reset($wp_registered_sidebars);
+                dynamic_sidebar( 'Books Gallery Sidebar' );
                 //echo '<pre>';
                 //echo key( $wp_registered_sidebars );
             }

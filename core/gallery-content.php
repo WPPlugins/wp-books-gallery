@@ -48,6 +48,11 @@ trait Wbg_Gallery_Settings_Content
                 'default'   => 'default',
             ],
             [
+                'name'      => 'wbg_book_cover_size',
+                'type'      => 'string',
+                'default'   => 'medium-full',
+            ],
+            [
                 'name'      => 'wbg_book_image_animation',
                 'type'      => 'string',
                 'default'   => '',

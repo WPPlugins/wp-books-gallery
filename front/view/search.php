@@ -3,9 +3,11 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
+// Setting up the search form url
 if ( '' === $wbg_gallery_page_slug ) {
     $wbg_gallery_page_slug = 'books';
 }
+$wbg_gallery_page_slug = ( isset( $attr['url'] ) ? $attr['url'] : $wbg_gallery_page_slug );
 $wbg_book_categories = get_terms( array(
     'taxonomy'   => 'book_category',
     'hide_empty' => true,
@@ -237,12 +239,10 @@ foreach ( $search_dad_list as $search_item ) {
 apply_filters( 'wbg_front_search_load_items', $search_item );
 ?>
 
-    <div class="wbg-search-item">
+    <div class="wbg-search-item" style="min-width: 200px;">
       <input type="submit" class="button submit-btn" value="<?php 
 esc_attr_e( $wbg_search_btn_txt );
 ?>">
-    </div>
-    <div class="wbg-search-item">
       <a href="<?php 
 echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
 ?>" class="fa fa-refresh" id="wbg-search-refresh"></a>

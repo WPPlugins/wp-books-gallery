@@ -77,20 +77,6 @@ if ( '' != $wbg_author_s ) {
         'compare' => '=',
     ) );
 }
-if ( '' != $wbg_language ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_language',
-        'value'   => $wbg_language,
-        'compare' => '=',
-    ) );
-}
-if ( '' != $wbg_author ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_author',
-        'value'   => $wbg_author,
-        'compare' => '=',
-    ) );
-}
 if ( '' != $wbg_publisher_s ) {
     $wbgBooksArr['meta_query'] = array( array(
         'key'     => 'wbg_publisher',
@@ -199,26 +185,47 @@ if ( $wbgBooks->have_posts() ) {
         $wbgBooks->the_post();
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
         //apply_filters( 'wbg_image_url', $post->ID );
-        $feat_image = WBG_ASSETS . 'img/noimage.jpg';
+        $wbg_book_cover_size_imp = 200;
+        if ( 'default' === $wbg_book_cover_size ) {
+            $wbg_book_cover_resulution = [ 0, 200 ];
+        }
+        
+        if ( 'thumbnail' === $wbg_book_cover_size ) {
+            $wbg_book_cover_resulution = 'thumbnail';
+            $wbg_book_cover_size_imp = 150;
+        }
+        
+        
+        if ( 'medium' === $wbg_book_cover_size ) {
+            $wbg_book_cover_resulution = 'medium';
+            $wbg_book_cover_size_imp = 300;
+        }
+        
+        
+        if ( 'full' === $wbg_book_cover_size ) {
+            $wbg_book_cover_resulution = [ 0, 500 ];
+            $wbg_book_cover_size_imp = 500;
+        }
+        
+        $feat_image = '<img src="' . esc_url( WBG_ASSETS . 'img/noimage.jpg' ) . '" alt="' . get_the_title() . '" style="height:' . $wbg_book_cover_size_imp . 'px; object-fit: fill;">';
         
         if ( 'f' === $wbg_book_cover_priority ) {
             
             if ( has_post_thumbnail() ) {
-                $feat_image = get_the_post_thumbnail_url( $post->ID, 'full' );
-                //$feat_image = wp_get_attachment_url( get_post_thumbnail_id( $post->ID ) );
+                $feat_image = get_the_post_thumbnail( $post->ID, $wbg_book_cover_resulution );
             } else {
                 if ( $wbgImgUrl ) {
-                    $feat_image = $wbgImgUrl;
+                    $feat_image = '<img src="' . esc_url( $wbgImgUrl ) . '" alt="' . get_the_title() . '" style="height:' . $wbg_book_cover_size_imp . 'px; object-fit: fill;">';
                 }
             }
         
         } else {
             
             if ( $wbgImgUrl ) {
-                $feat_image = $wbgImgUrl;
+                $feat_image = '<img src="' . esc_url( $wbgImgUrl ) . '" alt="' . get_the_title() . '" style="height:' . $wbg_book_cover_size_imp . 'px; object-fit: fill;">';
             } else {
                 if ( has_post_thumbnail() ) {
-                    $feat_image = get_the_post_thumbnail_url( $post->ID, 'full' );
+                    $feat_image = get_the_post_thumbnail( $post->ID, $wbg_book_cover_resulution );
                 }
             }
         
@@ -236,11 +243,9 @@ if ( $wbgBooks->have_posts() ) {
             ?>" <?php 
             esc_attr_e( $wbg_details_is_external );
             ?>>
-              <img src="<?php 
-            echo  esc_url( $feat_image ) ;
-            ?>" alt="<?php 
-            _e( 'No Image Available', WBG_TXT_DOMAIN );
-            ?>" width="200">
+              <?php 
+            echo  $feat_image ;
+            ?>
               <?php 
             echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
             ?>
@@ -248,11 +253,9 @@ if ( $wbgBooks->have_posts() ) {
             <?php 
         } else {
             ?>
-            <img src="<?php 
-            echo  esc_url( $feat_image ) ;
-            ?>" alt="<?php 
-            _e( 'No Image Available', WBG_TXT_DOMAIN );
-            ?>" width="200">
+            <?php 
+            echo  $feat_image ;
+            ?>
             <h3 class="wgb-item-link" data-post_id="<?php 
             esc_attr_e( $post->ID );
             ?>"><?php 
@@ -394,7 +397,7 @@ if ( $wbgBooks->have_posts() ) {
   <?php 
 } else {
     ?><p class="wbg-no-books-found"><?php 
-    _e( 'No books found.', WBG_TXT_DOMAIN );
+    _e( 'No books found. Please add one.', WBG_TXT_DOMAIN );
     ?></p><?php 
 }
 

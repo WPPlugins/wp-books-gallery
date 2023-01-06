@@ -91,15 +91,20 @@ esc_html_e( $wbg_loop_book_border_color );
 esc_html_e( $wbg_loop_book_bg_color );
 ?>;
     white-space: normal;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
   }
+  /*
   .wbg-main-wrapper .wbg-item img {
     width: <?php 
-echo  ( 'full' === $wbg_book_cover_width ? '100%' : 'auto' ) ;
+//echo ( 'full' === $wbg_book_cover_width ) ? '100%' : 'auto';
 ?>;
     height: <?php 
-echo  ( 'full' === $wbg_book_cover_width ? 'auto' : '150px' ) ;
+//echo ( 'full' === $wbg_book_cover_width ) ? 'auto' : '150px';
 ?>;
   }
+  */
   .wbg-main-wrapper .wbg-item img:hover {
     <?php 
 if ( 'rotate-360' === $wbg_book_image_animation ) {

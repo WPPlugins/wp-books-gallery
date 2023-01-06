@@ -1,10 +1,10 @@
-=== WordPress Books Gallery Plugin ===
+=== WordPress Books Gallery ===
 Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: Books Gallery, Books Store, Books, Online Library, Digital Library, Books Showcase, Affiliate Marketing, Sell Books Online, books showcase plugin, books gallery plugin, Publisher
 Requires at least: 5.2
 Tested up to: 6.1.1
-Stable tag: 4.4.6
+Stable tag: 4.4.7
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -21,7 +21,7 @@ WordPress Books Gallery is the Best Books Showcase & Digital Library Plugin for 
 
 With this WordPress Digital Library Plugin you can create your own online book store to display your books. Visitors can download books for free or buy them from a third party site. 
 
-**✅ Link Directly To Stores**
+**✅ Easy Affiliate Marketing**
 
 Earn a commission for marketing another person’s or company’s books. Build, manage, and scale the online business you want.
 
@@ -316,13 +316,19 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
-= 4.4.6 =
+= 4.4.7 =
+* Images different sizes option added
+* Formates changed to Formats
+* Books Gallery Sidebar Introduced
+* Css fixed
+
+4.4.6
 * Freemius sdk updated
 * Donation admin link removed
 
 = 4.4.5 =
 * Bug fixed
-* CSS fixed
+* Css fixed
 
 = 4.4.4 =
 * Books per page option open

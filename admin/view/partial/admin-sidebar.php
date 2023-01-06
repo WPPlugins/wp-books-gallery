@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <a href="https://books-gallery.com/docs/available-shortcodes/" target="_blank">&#10003; Lots of Shortcoded Options &#128279;</a>
                 </li>
             </ul>
-            <p style="margin-bottom: 1px! important;"><a href="<?php echo wbg_fs()->get_upgrade_url(); ?>" class="button button-primary wbg-button" style="background: #F5653E;">Upgrade Now!</a></p>
+            <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/pricing-faq/" target="_blank" class="button button-primary wbg-button" style="background: #F5653E;">Upgrade Now!</a></p>
         </div>
     </div>
     <div class="postbox">

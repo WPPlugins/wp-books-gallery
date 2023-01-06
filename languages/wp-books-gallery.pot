@@ -151,7 +151,7 @@ msgid "New Book Category Name"
 msgstr ""
 
 #: admin/cls-books-gallery-admin.php:219 admin/cls-books-gallery-admin.php:229
-msgid "Book Formates"
+msgid "Book Formats"
 msgstr ""
 
 #: admin/cls-books-gallery-admin.php:220
@@ -159,11 +159,11 @@ msgid "Book Format"
 msgstr ""
 
 #: admin/cls-books-gallery-admin.php:221
-msgid "Search Book Formates"
+msgid "Search Book Formats"
 msgstr ""
 
 #: admin/cls-books-gallery-admin.php:222
-msgid "All Book Formates"
+msgid "All Book Formats"
 msgstr ""
 
 #: admin/cls-books-gallery-admin.php:223
