@@ -486,6 +486,8 @@ echo  ( $wbg_display_sidebar ? 'checked' : null ) ;
 ?> >
             </td>
         </tr>
+        <?php 
+?>
     </table>
     <hr>
     <p class="submit">

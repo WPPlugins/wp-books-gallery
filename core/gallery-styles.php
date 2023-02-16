@@ -41,7 +41,7 @@ trait Wbg_Gallery_Settings_Styles
             [
                 'name'      => 'wbg_container_bg_color',
                 'type'      => 'text',
-                'default'   => '#000',
+                'default'   => '#FFF',
             ],
             [
                 'name'      => 'wbg_container_width',

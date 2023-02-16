@@ -129,6 +129,21 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
 ?>
                     </td>
                 </tr>
+                <tr>
+                    <th scope="row">
+                        <label><?php 
+_e( 'Default Cover Image Url', WBG_TXT_DOMAIN );
+?></label>
+                    </th>
+                    <td colspan="3">
+                        <input type="text" name="wbg_default_book_cover_url" class="widefat" value="<?php 
+esc_attr_e( $wbg_default_book_cover_url );
+?>"><br>
+                        <?php 
+_e( 'This image will display when there is no book cover image', WBG_TXT_DOMAIN );
+?>.
+                    </td>
+                </tr>
             </table>
             <hr>
             <p class="submit">

@@ -253,6 +253,16 @@ trait Wbg_Single_Content_Settings
                 'type'      => 'text',
                 'default'   => 'Illustrator',
             ],
+            [
+                'name'      => 'wbg_hide_other_books_from',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_hide_other_books_by',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
         ];
     }
 }

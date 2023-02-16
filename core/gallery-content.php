@@ -33,6 +33,11 @@ trait Wbg_Gallery_Settings_Content
 
         return [
             [
+                'name'      => 'wbg_gallary_template',
+                'type'      => 'string',
+                'default'   => 'grid',
+            ],
+            [
                 'name'      => 'wbg_gallary_column',
                 'type'      => 'number',
                 'default'   => 4,

@@ -12,10 +12,31 @@ foreach ( $wpsdGallerySettingsContent as $option_name => $option_value ) {
 ?>
 <form name="wbg_general_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-general-settings-form">
     <table class="wbg-gallery-conent-settings-table">
+        <tr>
+            <th scope="row">
+                <label><?php 
+_e( 'Gallery Template', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td colspan="3">
+                <select name="wbg_gallary_template" class="medium-text">
+                    <option value="grid" <?php 
+echo  ( 'grid' == $wbg_gallary_template ? 'selected' : '' ) ;
+?> ><?php 
+_e( 'Grid', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="list" <?php 
+echo  ( 'list' == $wbg_gallary_template ? 'selected' : '' ) ;
+?> ><?php 
+_e( 'List', WBG_TXT_DOMAIN );
+?></option>
+                </select>
+            </td>
+        </tr>
         <tr class="wbg_gallary_column">
             <th scope="row">
                 <label for="wbg_gallary_column"><?php 
-_e( 'Gallary Columns', WBG_TXT_DOMAIN );
+_e( 'Gallery Columns', WBG_TXT_DOMAIN );
 ?>:</label>
             </th>
             <td colspan="3">

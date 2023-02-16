@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: Books Gallery, Books Store, Books, Online Library, Digital Library, Books Showcase, Affiliate Marketing, Sell Books Online, books showcase plugin, books gallery plugin, Publisher
 Requires at least: 5.2
 Tested up to: 6.1.1
-Stable tag: 4.4.7
+Stable tag: 4.4.8
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -305,18 +305,28 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Screenshots ==
 
-1. Showing Books Gallery Main View
-2. Books Gallery Single Page View
-3. Books Gallery Featured Books View (Pro)
-4. Main Gallery Content Settings Page 
-5. Main Gallery Styling Settings Page
-6. Gallery Search Panel Settings Page
-7. Gallery Single Page Settings Page
+1. Showing Books Gallery Grid View
+2. Showing Books Gallery List View
+3. Books Gallery Single Page View
+4. Books Gallery Featured Books View (Pro)
+5. Main Gallery Content Settings Page 
+6. Main Gallery Styling Settings Page
+7. Gallery Search Panel Settings Page
+8. Gallery Single Page Settings Page
 
 
 == Changelog ==
 
+= 4.4.8 =
+
+* Gallery list view template added
+* Gallery template selection option added
+* Gallery container black bg color issue fixed
+* Pagination anchor styling issue fixed
+* Default cover image url option added
+
 = 4.4.7 =
+
 * Images different sizes option added
 * Formates changed to Formats
 * Books Gallery Sidebar Introduced
@@ -331,6 +341,7 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Css fixed
 
 = 4.4.4 =
+
 * Books per page option open
 * Changed selectize assets from CDN to local
 * Slick script minified

@@ -62,6 +62,11 @@ trait Wbg_Core_Settings
                 'type'      => 'string',
                 'default'   => 'f',
             ],
+            [
+                'name'      => 'wbg_default_book_cover_url',
+                'type'      => 'text',
+                'default'   => 'books',
+            ],
         ];
     }
 }

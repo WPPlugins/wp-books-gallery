@@ -11,6 +11,8 @@ $wbg_language = '';
 $wbgCategory = ( isset( $attr['category'] ) ? $attr['category'] : '' );
 $wbgDisplay = ( isset( $attr['isdisplay'] ) ? $attr['isdisplay'] : $wbg_books_per_page );
 $wbgPagination = ( isset( $attr['ispagination'] ) ? $attr['ispagination'] : $wbg_display_pagination );
+// true/0
+$wbgLayout = ( isset( $attr['layout'] ) ? $attr['layout'] : '' );
 
 if ( is_front_page() ) {
     $wbgPaged = ( get_query_var( 'page' ) ? get_query_var( 'page' ) : 1 );
@@ -179,6 +181,8 @@ if ( $wbgBooks->have_posts() ) {
     ?>
     <div class="wbg-main-wrapper <?php 
     echo  'wbg-product-column-' . esc_attr( $wbg_gallary_column ) . ' wbg-product-column-mobile-' . esc_attr( $wbg_gallary_column_mobile ) ;
+    ?> <?php 
+    esc_attr_e( $wbg_gallary_template );
     ?>">
       <?php 
     while ( $wbgBooks->have_posts() ) {
@@ -207,7 +211,8 @@ if ( $wbgBooks->have_posts() ) {
             $wbg_book_cover_size_imp = 500;
         }
         
-        $feat_image = '<img src="' . esc_url( WBG_ASSETS . 'img/noimage.jpg' ) . '" alt="' . get_the_title() . '" style="height:' . $wbg_book_cover_size_imp . 'px; object-fit: fill;">';
+        $wbg_default_book_cover_url = ( '' !== $wbg_default_book_cover_url ? $wbg_default_book_cover_url : WBG_ASSETS . 'img/noimage.jpg' );
+        $feat_image = '<img src="' . esc_url( $wbg_default_book_cover_url ) . '" alt="' . get_the_title() . '" style="height:' . $wbg_book_cover_size_imp . 'px; object-fit: fill;">';
         
         if ( 'f' === $wbg_book_cover_priority ) {
             
@@ -231,160 +236,12 @@ if ( $wbgBooks->have_posts() ) {
         
         }
         
-        ?>
-        <div class="wbg-item">
-          <?php 
-        // Book cover and title started
-        
-        if ( $wbg_display_details_page ) {
-            ?>
-            <a class="wgb-item-link" href="<?php 
-            echo  esc_url( get_the_permalink( $post->ID ) ) ;
-            ?>" <?php 
-            esc_attr_e( $wbg_details_is_external );
-            ?>>
-              <?php 
-            echo  $feat_image ;
-            ?>
-              <?php 
-            echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
-            ?>
-            </a>
-            <?php 
-        } else {
-            ?>
-            <?php 
-            echo  $feat_image ;
-            ?>
-            <h3 class="wgb-item-link" data-post_id="<?php 
-            esc_attr_e( $post->ID );
-            ?>"><?php 
-            echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
-            ?></h3>
-            <?php 
+        if ( 'grid' === $wbg_gallary_template ) {
+            include 'gallery/layout/grid.php';
         }
-        
-        // Book cover and title ended
-        if ( '1' == $wbg_display_description ) {
-            
-            if ( !empty(get_the_content()) ) {
-                ?>
-              <div class="wbg-description-content">
-                <?php 
-                echo  wp_trim_words( get_the_content(), $wbg_description_length, '...' ) ;
-                ?>
-              </div>
-              <?php 
-            }
-        
+        if ( 'list' === $wbg_gallary_template ) {
+            include 'gallery/layout/list.php';
         }
-        
-        if ( '1' == $wbg_display_category ) {
-            $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array(
-                'fields' => 'all',
-            ) );
-            
-            if ( !empty($wbgCategory) ) {
-                ?>
-              <span class="loop-category">
-                  <?php 
-                echo  esc_html( $wbg_cat_label_txt ) ;
-                ?>
-                  <?php 
-                $wbgCatArray = array();
-                foreach ( $wbgCategory as $cat ) {
-                    $wbgCatArray[] = $cat->name . '';
-                }
-                echo  implode( ', ', $wbgCatArray ) ;
-                ?>
-              </span>
-              <?php 
-            }
-        
-        }
-        
-        
-        if ( $wbg_display_author ) {
-            $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
-            
-            if ( '' !== $wbgAuthor ) {
-                ?>
-              <span class="loop-author">
-                  <?php 
-                esc_html_e( $wbg_author_label_txt ) . '&nbsp;' . esc_html_e( $wbgAuthor );
-                ?>
-              </span>
-              <?php 
-            }
-        
-        }
-        
-        ?>
-
-          <?php 
-        do_action( 'wbg_front_list_load_price' );
-        ?>
-
-          <?php 
-        ?>
-
-          <?php 
-        ?>
-
-          <div class="wbg-button-container">
-          <?php 
-        
-        if ( $wbg_display_buynow ) {
-            $wbgLink = get_post_meta( $post->ID, 'wbg_download_link', true );
-            if ( $wbgLink !== '' ) {
-                
-                if ( $wbg_buynow_btn_txt !== '' ) {
-                    
-                    if ( $wbg_download_when_logged_in ) {
-                        
-                        if ( is_user_logged_in() ) {
-                            ?>
-                      <a href="<?php 
-                            echo  esc_url( $wbgLink ) ;
-                            ?>" class="button wbg-btn" target="_blank">
-                        <i class="fa-solid fa-download"></i>&nbsp;<?php 
-                            esc_html_e( $wbg_buynow_btn_txt );
-                            ?>
-                      </a>
-                      <?php 
-                        }
-                        
-                        /*
-                        else {
-                          ?>
-                          <a href="<?php echo esc_url( '#' ); ?>" class="button wbg-btn"><?php _e('Login to Download', WBG_TXT_DOMAIN); ?></a>
-                          <?php
-                        }
-                        */
-                    }
-                    
-                    
-                    if ( !$wbg_download_when_logged_in ) {
-                        ?>
-                    <a href="<?php 
-                        echo  esc_url( $wbgLink ) ;
-                        ?>" class="button wbg-btn" target="_blank">
-                      <i class="fa-solid fa-download"></i>&nbsp;<?php 
-                        esc_html_e( $wbg_buynow_btn_txt );
-                        ?>
-                    </a>
-                    <?php 
-                    }
-                
-                }
-            
-            }
-        }
-        
-        ?>
-          </div>
-        </div>
-        <?php 
     }
     ?>
     </div>
