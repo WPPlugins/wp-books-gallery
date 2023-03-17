@@ -11,6 +11,9 @@ foreach ( $wbgDetailsContent as $option_name => $option_value ) {
 }
 ?>
 <form name="wbg_detail_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-detail-settings-form">
+<?php 
+wp_nonce_field( 'wbg_detail_content_action', 'wbg_detail_content_nonce_field' );
+?>
     <table class="wbg-details-settings-table">
         <tr>
             <th scope="row" style="text-align: right;">

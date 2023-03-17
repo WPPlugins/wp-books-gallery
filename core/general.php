@@ -67,6 +67,11 @@ trait Wbg_Core_Settings
                 'type'      => 'text',
                 'default'   => 'books',
             ],
+            [
+                'name'      => 'wbg_no_book_message',
+                'type'      => 'text',
+                'default'   => 'No books found. Please add one.',
+            ],
         ];
     }
 }

@@ -142,18 +142,18 @@ if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
 include WBG_PATH . 'assets/css/gallery.php';
 // Perform query and assign it to wp_query
 $wbgBooks = new WP_Query( $wbgBooksArr );
+?>
+<div class="wbg-parent-wrapper">
+  <?php 
+// Search Panel Started
+
+if ( $wbg_display_search_panel ) {
+    $search_dad_list = $this->get_search_items();
+    include WBG_PATH . 'front/view/search.php';
+}
+
 
 if ( $wbgBooks->have_posts() ) {
-    ?>
-  <div class="wbg-parent-wrapper">
-    <?php 
-    // Search Panel Started
-    
-    if ( $wbg_display_search_panel ) {
-        $search_dad_list = $this->get_search_items();
-        include WBG_PATH . 'front/view/search.php';
-    }
-    
     
     if ( $wbg_display_total_books ) {
         $wbg_prev_posts = ($wbgPaged - 1) * $wbgBooks->query_vars['posts_per_page'];
@@ -182,7 +182,7 @@ if ( $wbgBooks->have_posts() ) {
     <div class="wbg-main-wrapper <?php 
     echo  'wbg-product-column-' . esc_attr( $wbg_gallary_column ) . ' wbg-product-column-mobile-' . esc_attr( $wbg_gallary_column_mobile ) ;
     ?> <?php 
-    esc_attr_e( $wbg_gallary_template );
+    echo  ( 'list' !== $wbg_gallary_template ? 'grid' : $wbg_gallary_template ) ;
     ?>">
       <?php 
     while ( $wbgBooks->have_posts() ) {
@@ -190,6 +190,7 @@ if ( $wbgBooks->have_posts() ) {
         $wbgImgUrl = get_post_meta( $post->ID, 'wbgp_img_url', true );
         //apply_filters( 'wbg_image_url', $post->ID );
         $wbg_book_cover_size_imp = 200;
+        $wbg_book_cover_resulution = 'thumbnail';
         if ( 'default' === $wbg_book_cover_size ) {
             $wbg_book_cover_resulution = [ 0, 200 ];
         }
@@ -242,6 +243,9 @@ if ( $wbgBooks->have_posts() ) {
         if ( 'list' === $wbg_gallary_template ) {
             include 'gallery/layout/list.php';
         }
+        if ( 'grid-classic' === $wbg_gallary_template ) {
+            include 'gallery/layout/grid-classic.php';
+        }
     }
     ?>
     </div>
@@ -249,14 +253,13 @@ if ( $wbgBooks->have_posts() ) {
     if ( $wbgPagination ) {
         $this->loop_fotter_content( $wbgBooks->max_num_pages, $wbgPaged );
     }
-    ?>
-  </div>
-  <?php 
 } else {
     ?><p class="wbg-no-books-found"><?php 
-    _e( 'No books found. Please add one.', WBG_TXT_DOMAIN );
+    esc_html_e( $wbg_no_book_message );
     ?></p><?php 
 }
 
 // Reset Post Data
 wp_reset_postdata();
+?>
+</div>

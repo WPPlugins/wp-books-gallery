@@ -26,14 +26,14 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <a href="https://books-gallery.com/docs/available-shortcodes/" target="_blank">&#10003; Lots of Shortcoded Options &#128279;</a>
                 </li>
             </ul>
-            <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/pricing-faq/" target="_blank" class="button button-primary wbg-button" style="background: #F5653E;">Upgrade Now!</a></p>
+            <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/" target="_blank" class="button button-primary wbg-button" style="background: #F5653E;">Upgrade Now!</a></p>
         </div>
     </div>
     <div class="postbox">
         <h3 class="hndle"><span>Support / Bug / Customization</span></h3>
         <div class="inside centered">
             <p>Please feel free to let us know if you have any bugs to report. Your report / suggestion can make the plugin awesome!</p>
-            <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/contact/" target="_blank" class="button button-primary wbg-button">Get Support</a></p>
+            <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/" target="_blank" class="button button-primary wbg-button">Get Support</a></p>
         </div>
     </div>
     <div class="postbox">

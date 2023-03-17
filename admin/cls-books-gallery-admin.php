@@ -316,7 +316,14 @@ class WBG_Admin
         }
         $wbgShowCoreMessage = false;
         if ( isset( $_POST['updateCoreSettings'] ) ) {
-            $wbgShowCoreMessage = $this->wbg_set_core_settings( $_POST );
+            
+            if ( !isset( $_POST['wbg_general_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_general_nonce_field'], 'wbg_general_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowCoreMessage = $this->wbg_set_core_settings( $_POST );
+            }
+        
         }
         $wbgCoreSettings = $this->wbg_get_core_settings();
         require_once WBG_PATH . 'admin/view/general-settings.php';
@@ -333,11 +340,25 @@ class WBG_Admin
         $tab = ( isset( $_GET['tab'] ) ? sanitize_text_field( $_GET['tab'] ) : null );
         $wbgShowGeneralMessage = false;
         if ( isset( $_POST['updateGalleryContentSettings'] ) ) {
-            $wbgShowGeneralMessage = $this->wbg_set_gallery_settings_content( $_POST );
+            
+            if ( !isset( $_POST['wbg_gallery_c_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_gallery_c_nonce_field'], 'wbg_gallery_c_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowGeneralMessage = $this->wbg_set_gallery_settings_content( $_POST );
+            }
+        
         }
         $wpsdGallerySettingsContent = $this->wbg_get_gallery_settings_content();
         if ( isset( $_POST['updateGalleryStylesSettings'] ) ) {
-            $wbgShowGeneralMessage = $this->wbg_set_gallery_styles_settings( $_POST );
+            
+            if ( !isset( $_POST['wbg_gallery_s_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_gallery_s_nonce_field'], 'wbg_gallery_s_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowGeneralMessage = $this->wbg_set_gallery_styles_settings( $_POST );
+            }
+        
         }
         $wpsdGallerySettingsStyles = $this->wbg_get_gallery_styles_settings();
         require_once WBG_PATH . 'admin/view/gallery-settings.php';
@@ -352,12 +373,26 @@ class WBG_Admin
         $wbgShowMessage = false;
         // Content
         if ( isset( $_POST['updateSearchContent'] ) ) {
-            $wbgShowMessage = $this->wbg_set_search_content_settings( $_POST );
+            
+            if ( !isset( $_POST['wbg_search_content_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_search_content_nonce_field'], 'wbg_search_content_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowMessage = $this->wbg_set_search_content_settings( $_POST );
+            }
+        
         }
         $wbgSearchContent = $this->wbg_get_search_content_settings();
         // Style
         if ( isset( $_POST['updateSearchStyles'] ) ) {
-            $wbgShowMessage = $this->wbg_set_search_styles_settings( $_POST );
+            
+            if ( !isset( $_POST['wbg_search_style_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_search_style_nonce_field'], 'wbg_search_style_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowMessage = $this->wbg_set_search_styles_settings( $_POST );
+            }
+        
         }
         $wbgSearchStyles = $this->wbg_get_search_styles_settings();
         require_once WBG_PATH . 'admin/view/search-settings.php';
@@ -372,12 +407,26 @@ class WBG_Admin
         $wbgShowMessage = false;
         // Content
         if ( isset( $_POST['updateDetailsContent'] ) ) {
-            $wbgShowMessage = $this->wbg_set_single_content_settings( $_POST );
+            
+            if ( !isset( $_POST['wbg_detail_content_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_detail_content_nonce_field'], 'wbg_detail_content_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowMessage = $this->wbg_set_single_content_settings( $_POST );
+            }
+        
         }
         $wbgDetailsContent = $this->wbg_get_single_content_settings();
         // Style
         if ( isset( $_POST['updateSingleStyles'] ) ) {
-            $wbgShowMessage = $this->wbg_set_single_styles_settings( $_POST );
+            
+            if ( !isset( $_POST['wbg_detail_style_nonce_field'] ) || !wp_verify_nonce( $_POST['wbg_detail_style_nonce_field'], 'wbg_detail_style_action' ) ) {
+                print 'Sorry, your nonce did not verify.';
+                exit;
+            } else {
+                $wbgShowMessage = $this->wbg_set_single_styles_settings( $_POST );
+            }
+        
         }
         $wbgSingleStyles = $this->wbg_get_single_styles_settings();
         require_once WBG_PATH . 'admin/view/single-settings.php';

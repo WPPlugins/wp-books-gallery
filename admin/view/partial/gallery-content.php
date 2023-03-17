@@ -11,6 +11,9 @@ foreach ( $wpsdGallerySettingsContent as $option_name => $option_value ) {
 }
 ?>
 <form name="wbg_general_settings_form" role="form" class="form-horizontal" method="post" action="" id="wbg-general-settings-form">
+    <?php 
+wp_nonce_field( 'wbg_gallery_c_action', 'wbg_gallery_c_nonce_field' );
+?>
     <table class="wbg-gallery-conent-settings-table">
         <tr>
             <th scope="row">
@@ -29,6 +32,11 @@ _e( 'Grid', WBG_TXT_DOMAIN );
 echo  ( 'list' == $wbg_gallary_template ? 'selected' : '' ) ;
 ?> ><?php 
 _e( 'List', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="grid-classic" <?php 
+echo  ( 'grid-classic' == $wbg_gallary_template ? 'selected' : '' ) ;
+?> ><?php 
+_e( 'Grid Classic', WBG_TXT_DOMAIN );
 ?></option>
                 </select>
             </td>
