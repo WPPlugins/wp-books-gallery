@@ -138,7 +138,7 @@ wp_nonce_field( 'wbg_api_import_action', 'wbg_api_import_nonce_field' );
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'Provide Your ISBN-10', WBG_TXT_DOMAIN );
+_e( 'Provide Your ISBN', WBG_TXT_DOMAIN );
 ?>:</label>
                     </th>
                     <td>

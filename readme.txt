@@ -4,7 +4,7 @@ Donate link: https://www.paypal.me/mhmrajib
 Tags: Books Gallery, Books Store, Books, Online Library, Digital Library, Books Showcase, Affiliate Marketing, Sell Books Online, books showcase plugin, books gallery plugin, Publisher
 Requires at least: 5.2
 Tested up to: 6.1.1
-Stable tag: 4.4.9
+Stable tag: 4.5.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -317,6 +317,16 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
+= 4.5.0  =
+
+* Search design issue improved
+* Freemius version upgraded
+* Hide other books slider from details page if there is no book
+* Show-hide back button option added
+* Back button label text option added
+* Detail page layout issue fixed
+* Book details page made enabled by default
+
 = 4.4.9 =
 * Price amount range increased
 * Resolution warning fixed
@@ -341,7 +351,7 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Books Gallery Sidebar Introduced
 * Css fixed
 
-= 4.4.6 =
+4.4.6
 * Freemius sdk updated
 * Donation admin link removed
 

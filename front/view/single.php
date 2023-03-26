@@ -120,27 +120,31 @@ if ( have_posts() ) {
         }
         // Back Button
         
-        if ( '' !== $wbg_gallery_page_slug ) {
-            ?>
-                    <a href="<?php 
-            echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
-            ?>" class="button wbg-btn-back">
-                        <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
-            _e( 'Back', WBG_TXT_DOMAIN );
-            ?>
-                    </a>
-                    <?php 
-        }
+        if ( !$wbg_hide_back_button ) {
+            
+            if ( '' !== $wbg_gallery_page_slug ) {
+                ?>
+                        <a href="<?php 
+                echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
+                ?>" class="button wbg-btn-back">
+                            <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
+                esc_html_e( $wbg_back_button_label );
+                ?>
+                        </a>
+                        <?php 
+            }
+            
+            
+            if ( '' === $wbg_gallery_page_slug ) {
+                ?>
+                        <a href="#" onclick="javascript:history.back();" class="button wbg-btn-back">
+                            <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
+                esc_html_e( $wbg_back_button_label );
+                ?>
+                        </a>
+                        <?php 
+            }
         
-        
-        if ( '' === $wbg_gallery_page_slug ) {
-            ?>
-                    <a href="#" onclick="javascript:history.back();" class="button wbg-btn-back">
-                        <i class="fa fa-angle-double-left" aria-hidden="true"></i>&nbsp;<?php 
-            _e( 'Back', WBG_TXT_DOMAIN );
-            ?>
-                    </a>
-                    <?php 
         }
         
         ?>

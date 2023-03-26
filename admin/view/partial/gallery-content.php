@@ -211,7 +211,7 @@ _e( 'Descending', WBG_TXT_DOMAIN );
         <tr>
             <th scope="row">
                 <label for="wbg_display_details_page"><?php 
-_e( 'Enable Book Details Page', WBG_TXT_DOMAIN );
+_e( 'Disable Book Details Page', WBG_TXT_DOMAIN );
 ?>?</label>
             </th>
             <td>

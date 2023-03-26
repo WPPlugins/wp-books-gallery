@@ -431,8 +431,7 @@ esc_attr_e( $wbg_filesize_label );
 esc_attr_e( $wbg_filesize_label );
 ?>">
             </td>
-        </tr>
-        
+        </tr>      
         <?php 
 ?>
         <tr>
@@ -477,6 +476,33 @@ echo  ( $wbg_display_download_button ? 'checked' : null ) ;
 ?> >
             </td>
         </tr>
+        <?php 
+?>
+        <tr>
+            <th scope="row" style="text-align: right;">
+                <label for="wbg_hide_back_button"><?php 
+_e( 'Hide Back Button', WBG_TXT_DOMAIN );
+?>?</label>
+            </th>
+            <td>
+                <input type="checkbox" name="wbg_hide_back_button" id="wbg_hide_back_button" value="1" <?php 
+echo  ( $wbg_hide_back_button ? 'checked' : null ) ;
+?> >
+            </td>
+            <th scope="row" style="text-align: right;">
+                <label><?php 
+_e( 'Back Button Label', WBG_TXT_DOMAIN );
+?>:</label>
+            </th>
+            <td>
+                <input type="text" name="wbg_back_button_label" class="medium-text" placeholder="<?php 
+esc_attr_e( $wbg_back_button_label );
+?>"
+                    value="<?php 
+esc_attr_e( $wbg_back_button_label );
+?>">
+            </td>
+        </tr>
         <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_display_sidebar"><?php 
@@ -489,8 +515,6 @@ echo  ( $wbg_display_sidebar ? 'checked' : null ) ;
 ?> >
             </td>
         </tr>
-        <?php 
-?>
     </table>
     <hr>
     <p class="submit">

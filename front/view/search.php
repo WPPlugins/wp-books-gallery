@@ -8,12 +8,52 @@ if ( '' === $wbg_gallery_page_slug ) {
     $wbg_gallery_page_slug = 'books';
 }
 $wbg_gallery_page_slug = ( isset( $attr['url'] ) ? $attr['url'] : $wbg_gallery_page_slug );
-$wbg_book_categories = get_terms( array(
-    'taxonomy'   => 'book_category',
-    'hide_empty' => true,
-    'order'      => $wbg_display_category_order,
-    'parent'     => 0,
-) );
+// Search Query
+if ( '' != $wbg_title_s ) {
+    $wbgBooksArr['s'] = $wbg_title_s;
+}
+if ( '' !== $wbg_category_s ) {
+    $wbgBooksArr['tax_query'] = array( array(
+        'taxonomy' => 'book_category',
+        'field'    => 'name',
+        'terms'    => $wbg_category_s,
+    ) );
+}
+if ( '' != $wbg_author_s ) {
+    $wbgBooksArr['meta_query'] = array( array(
+        'key'     => 'wbg_author',
+        'value'   => $wbg_author_s,
+        'compare' => '=',
+    ) );
+}
+if ( '' != $wbg_publisher_s ) {
+    $wbgBooksArr['meta_query'] = array( array(
+        'key'     => 'wbg_publisher',
+        'value'   => $wbg_publisher_s,
+        'compare' => '=',
+    ) );
+}
+if ( '' != $wbg_isbn_s ) {
+    $wbgBooksArr['meta_query'] = array( array(
+        'key'     => 'wbg_isbn',
+        'value'   => $wbg_isbn_s,
+        'compare' => '=',
+    ) );
+}
+if ( '' != $wbg_language_s ) {
+    $wbgBooksArr['meta_query'] = array( array(
+        'key'     => 'wbg_language',
+        'value'   => $wbg_language_s,
+        'compare' => '=',
+    ) );
+}
+if ( '' != $wbg_published_on_s ) {
+    $wbgBooksArr['meta_query'] = array( array(
+        'key'     => 'wbg_published_on',
+        'value'   => $wbg_published_on_s,
+        'compare' => 'LIKE',
+    ) );
+}
 
 if ( '' !== $wbg_category_s ) {
     $wbg_authors_by_cat = "SELECT DISTINCT pm.meta_value\r\n                        FROM {$wpdb->posts} p\r\n                        LEFT JOIN {$wpdb->term_relationships} rel ON rel.object_id = p.ID\r\n                        LEFT JOIN {$wpdb->term_taxonomy} tax ON tax.term_taxonomy_id = rel.term_taxonomy_id\r\n                        LEFT JOIN {$wpdb->terms} t ON t.term_id = tax.term_id\r\n                        LEFT JOIN {$wpdb->postmeta} pm ON pm.post_id = p.ID\r\n                        WHERE post_status = 'publish'\r\n                        AND post_type = 'books'\r\n                        AND t.name = '" . $wbg_category_s . "'\r\n                        AND tax.taxonomy = 'book_category'\r\n                        AND pm.meta_key = 'wbg_author'\r\n                        ORDER BY pm.meta_value {$wbg_display_author_order}";
@@ -63,7 +103,6 @@ foreach ( $search_dad_list as $search_item ) {
         }
     
     }
-    // isbn ends
     if ( 'category' === $search_item ) {
         
         if ( $wbg_display_search_category ) {
@@ -74,6 +113,12 @@ foreach ( $search_dad_list as $search_item ) {
             esc_html_e( $wbg_search_category_default );
             ?></option>
                 <?php 
+            $wbg_book_categories = get_terms( array(
+                'taxonomy'   => 'book_category',
+                'hide_empty' => true,
+                'order'      => $wbg_display_category_order,
+                'parent'     => 0,
+            ) );
             foreach ( $wbg_book_categories as $book_category ) {
                 ?>
                   <option value="<?php 
@@ -239,10 +284,12 @@ foreach ( $search_dad_list as $search_item ) {
 apply_filters( 'wbg_front_search_load_items', $search_item );
 ?>
 
-    <div class="wbg-search-item" style="min-width: 200px;">
+    <div class="wbg-search-item">
       <input type="submit" class="button submit-btn" value="<?php 
 esc_attr_e( $wbg_search_btn_txt );
 ?>">
+    </div>
+    <div class="wbg-search-item refresh">
       <a href="<?php 
 echo  esc_url( home_url( '/' . $wbg_gallery_page_slug ) ) ;
 ?>" class="fa fa-refresh" id="wbg-search-refresh"></a>

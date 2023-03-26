@@ -3,6 +3,8 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
+// Load Styling
+include WBG_PATH . 'assets/css/gallery.php';
 // Gallery Settings Content
 $wbg_details_is_external = ( $wbg_details_is_external ? ' target="_blank"' : '' );
 // Shortcoded Options
@@ -61,52 +63,6 @@ if ( $wbgCategory != '' ) {
         'terms'    => $wbgCategory,
     ) );
 }
-// Search Query
-if ( '' != $wbg_title_s ) {
-    $wbgBooksArr['s'] = $wbg_title_s;
-}
-if ( '' !== $wbg_category_s ) {
-    $wbgBooksArr['tax_query'] = array( array(
-        'taxonomy' => 'book_category',
-        'field'    => 'name',
-        'terms'    => $wbg_category_s,
-    ) );
-}
-if ( '' != $wbg_author_s ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_author',
-        'value'   => $wbg_author_s,
-        'compare' => '=',
-    ) );
-}
-if ( '' != $wbg_publisher_s ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_publisher',
-        'value'   => $wbg_publisher_s,
-        'compare' => '=',
-    ) );
-}
-if ( '' != $wbg_isbn_s ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_isbn',
-        'value'   => $wbg_isbn_s,
-        'compare' => '=',
-    ) );
-}
-if ( '' != $wbg_language_s ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_language',
-        'value'   => $wbg_language_s,
-        'compare' => '=',
-    ) );
-}
-if ( '' != $wbg_published_on_s ) {
-    $wbgBooksArr['meta_query'] = array( array(
-        'key'     => 'wbg_published_on',
-        'value'   => $wbg_published_on_s,
-        'compare' => 'LIKE',
-    ) );
-}
 // Front Sorting Operation
 
 if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'price' ) {
@@ -138,10 +94,6 @@ if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
     $wbgBooksArr['suppress_filters'] = true;
 }
 
-// Load Styling
-include WBG_PATH . 'assets/css/gallery.php';
-// Perform query and assign it to wp_query
-$wbgBooks = new WP_Query( $wbgBooksArr );
 ?>
 <div class="wbg-parent-wrapper">
   <?php 
@@ -152,6 +104,8 @@ if ( $wbg_display_search_panel ) {
     include WBG_PATH . 'front/view/search.php';
 }
 
+// Main Query
+$wbgBooks = new WP_Query( $wbgBooksArr );
 
 if ( $wbgBooks->have_posts() ) {
     

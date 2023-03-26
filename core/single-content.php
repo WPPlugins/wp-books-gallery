@@ -263,6 +263,16 @@ trait Wbg_Single_Content_Settings
                 'type'      => 'boolean',
                 'default'   => false,
             ],
+            [
+                'name'      => 'wbg_hide_back_button',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_back_button_label',
+                'type'      => 'text',
+                'default'   => 'Back',
+            ],
         ];
     }
 }

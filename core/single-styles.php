@@ -46,12 +46,12 @@ trait Wbg_Single_Styles_Settings
             [
                 'name'      => 'wbg_single_container_margin_top',
                 'type'      => 'number',
-                'default'   => '0',
+                'default'   => '50',
             ],
             [
                 'name'      => 'wbg_single_container_margin_bottom',
                 'type'      => 'number',
-                'default'   => '0',
+                'default'   => '50',
             ],
             [
                 'name'      => 'wbg_single_title_font_color',

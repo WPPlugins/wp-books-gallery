@@ -8,7 +8,7 @@ if ( !defined( 'ABSPATH' ) ) {
     <?php 
 // Book cover and title started
 
-if ( $wbg_display_details_page ) {
+if ( !$wbg_display_details_page ) {
     ?>
     <a class="wgb-item-link" href="<?php 
     echo  esc_url( get_the_permalink( $post->ID ) ) ;

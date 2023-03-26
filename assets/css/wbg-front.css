@@ -257,10 +257,9 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
 }
 
 .wbg-search-container .wbg-search-item .submit-btn {
-    width: 150px;
     height: 45px;
     line-height: 23px;
-    padding: 0;
+    padding: 0 15px;
     margin: 0;
     background: #269FC6;
     color: #ffffff;
@@ -272,6 +271,10 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
     transition: all 0.3s linear;
     transform: translateY(0);
     display: inline-block;
+}
+
+.wbg-search-container .wbg-search-item.refresh {
+    text-align: left;
 }
 
 .wbg-search-container .wbg-search-item a#wbg-search-refresh {
@@ -288,6 +291,7 @@ div.wbg-pagination>ul.page-numbers>li>a.page-numbers:hover {
     line-height: 40px;
     border: 1px solid #666666;
     text-decoration: none;
+    text-align: center;
 }
 
 .wbg-search-container .wbg-search-item a#wbg-search-refresh:hover {
@@ -400,7 +404,6 @@ p.wbg-no-books-found {
     font-size: 14px;
     grid-column-start: 1;
     grid-column-end: 3;
-    max-width: 800px;
 }
 
 .wbg-details-wrapper .wbg-details-description .wbg-details-description-title {
@@ -423,7 +426,8 @@ p.wbg-no-books-found {
 }
 
 .wbg_other_books_by,
-.wbg_other_books_from {
+.wbg_other_books_from,
+h3.wbg-slide-title {
     border: 0px solid #000;
     margin: 40px 0;
     padding: 0;
@@ -634,6 +638,9 @@ p.wbg-no-books-found {
     .wbg-search-container .wbg-search-item input[type="text"],
     .wbg-search-container .wbg-search-item .submit-btn {
         margin-bottom: 7px;
+    }
+    .wbg-search-container .wbg-search-item.refresh {
+        text-align: center;
     }
     .wbg-search-container .wbg-search-item a#wbg-search-refresh {
         margin: auto;

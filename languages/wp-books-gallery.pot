@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2023-02-17 02:12+0600\n"
+"POT-Creation-Date: 2023-03-17 21:51+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -49,8 +49,8 @@ msgstr ""
 msgid "Usage & Tutorial"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:296
-#: front/view/gallery.php:305
+#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:194
+#: front/view/gallery.php:203
 msgid "Books"
 msgstr ""
 
@@ -503,9 +503,9 @@ msgstr ""
 #: admin/view/general-settings.php:180
 #: admin/view/partial/gallery-content.php:388
 #: admin/view/partial/gallery-styles.php:592
-#: admin/view/partial/search-content.php:308
+#: admin/view/partial/search-content.php:347
 #: admin/view/partial/search-styles.php:216
-#: admin/view/partial/single-content.php:513
+#: admin/view/partial/single-content.php:527
 #: admin/view/partial/single-styles.php:356
 msgid "Save Settings"
 msgstr ""
@@ -531,6 +531,8 @@ msgstr ""
 
 #: admin/view/partial/book-information.php:102
 #: admin/view/partial/search-content.php:70
+#: admin/view/partial/search-content.php:296
+#: admin/view/partial/search-content.php:315
 msgid "ISBN"
 msgstr ""
 
@@ -785,7 +787,7 @@ msgid "Descending"
 msgstr ""
 
 #: admin/view/partial/gallery-content.php:110
-msgid "Enable Book Details Page"
+msgid "Disable Book Details Page"
 msgstr ""
 
 #: admin/view/partial/gallery-content.php:117
@@ -826,7 +828,7 @@ msgid "By:"
 msgstr ""
 
 #: admin/view/partial/gallery-content.php:166
-#: admin/view/partial/single-content.php:453
+#: admin/view/partial/single-content.php:452
 msgid "Display Description"
 msgstr ""
 
@@ -1061,6 +1063,8 @@ msgstr ""
 
 #: admin/view/partial/search-content.php:48
 #: admin/view/partial/search-content.php:67
+#: admin/view/partial/search-content.php:293
+#: admin/view/partial/search-content.php:312
 msgid "Placeholder Text"
 msgstr ""
 
@@ -1122,15 +1126,24 @@ msgstr ""
 msgid "Display Series"
 msgstr ""
 
-#: admin/view/partial/search-content.php:292
+#: admin/view/partial/search-content.php:287
+#: admin/view/partial/single-content.php:308
+msgid "Display ISBN-13"
+msgstr ""
+
+#: admin/view/partial/search-content.php:306
+msgid "Display Tags"
+msgstr ""
+
+#: admin/view/partial/search-content.php:331
 msgid "Button"
 msgstr ""
 
-#: admin/view/partial/search-content.php:297
+#: admin/view/partial/search-content.php:336
 msgid "Search Button Text"
 msgstr ""
 
-#: admin/view/partial/search-content.php:300
+#: admin/view/partial/search-content.php:339
 msgid "Search Books"
 msgstr ""
 
@@ -1236,10 +1249,6 @@ msgstr ""
 msgid "ISBN Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:308
-msgid "Display ISBN-13"
-msgstr ""
-
 #: admin/view/partial/single-content.php:314
 msgid "ISBN-13 Label"
 msgstr ""
@@ -1280,48 +1289,56 @@ msgstr ""
 msgid "File Size Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:405
+#: admin/view/partial/single-content.php:404
 msgid "Display Item Weight"
 msgstr ""
 
-#: admin/view/partial/single-content.php:411
+#: admin/view/partial/single-content.php:410
 msgid "Item Weight Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:420
+#: admin/view/partial/single-content.php:419
 msgid "Display Edition"
 msgstr ""
 
-#: admin/view/partial/single-content.php:426
+#: admin/view/partial/single-content.php:425
 msgid "Edition Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:435
+#: admin/view/partial/single-content.php:434
 msgid "Display Illustrator"
 msgstr ""
 
-#: admin/view/partial/single-content.php:441
+#: admin/view/partial/single-content.php:440
 msgid "Illustrator Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:459
+#: admin/view/partial/single-content.php:458
 msgid "Description Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:473
+#: admin/view/partial/single-content.php:472
 msgid "Display Download/BuyNow Button"
 msgstr ""
 
-#: admin/view/partial/single-content.php:481
-msgid "Display Sidebar"
-msgstr ""
-
-#: admin/view/partial/single-content.php:492
+#: admin/view/partial/single-content.php:483
 msgid "Hide Other Books From"
 msgstr ""
 
-#: admin/view/partial/single-content.php:500
+#: admin/view/partial/single-content.php:491
 msgid "Hide Other Books By"
+msgstr ""
+
+#: admin/view/partial/single-content.php:502
+msgid "Hide Back Button"
+msgstr ""
+
+#: admin/view/partial/single-content.php:508
+msgid "Back Button Label"
+msgstr ""
+
+#: admin/view/partial/single-content.php:517
+msgid "Display Sidebar"
 msgstr ""
 
 #: admin/view/partial/single-styles.php:19
@@ -1357,11 +1374,11 @@ msgid "Import Books From API"
 msgstr ""
 
 #: admin/view/wbg-api-import.php:147
-msgid "Provide Your ISBN-10"
+msgid "Provide Your ISBN"
 msgstr ""
 
 #: admin/view/wbg-api-import.php:159
-msgid "ISBN-10"
+msgid "ISBN-10, ISBN-13"
 msgstr ""
 
 #: admin/view/wbg-api-import.php:160
@@ -1391,27 +1408,23 @@ msgstr ""
 msgid "No Image Available"
 msgstr ""
 
-#: front/view/featured-view.php:135
-msgid "No Books Available!"
-msgstr ""
-
-#: front/view/gallery.php:296 front/view/gallery.php:305
+#: front/view/gallery.php:194 front/view/gallery.php:203
 msgid "Showing"
 msgstr ""
 
-#: front/view/gallery.php:313
+#: front/view/gallery.php:211
 msgid "Default Sorting"
 msgstr ""
 
-#: front/view/gallery.php:314
+#: front/view/gallery.php:212
 msgid "Sort by latest"
 msgstr ""
 
-#: front/view/gallery.php:315
+#: front/view/gallery.php:213
 msgid "Sort by price: low to high"
 msgstr ""
 
-#: front/view/gallery.php:316
+#: front/view/gallery.php:214
 msgid "Sort by price: high to low"
 msgstr ""
 
@@ -1424,12 +1437,8 @@ msgstr ""
 msgid "Other Books From"
 msgstr ""
 
-#: front/view/single.php:151
+#: front/view/single.php:152
 msgid "Other Books By"
-msgstr ""
-
-#: front/view/single.php:161 front/view/single.php:168
-msgid "Back"
 msgstr ""
 
 #: lib/freemius-integrator.php:57
