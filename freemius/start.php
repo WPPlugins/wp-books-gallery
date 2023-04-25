@@ -15,7 +15,7 @@
 	 *
 	 * @var string
 	 */
-	$this_sdk_version = '2.5.4.3';
+	$this_sdk_version = '2.5.3';
 
 	#region SDK Selection Logic --------------------------------------------------------------------
 
@@ -170,28 +170,23 @@
 		fs_update_sdk_newest_version( $this_sdk_relative_path, $fs_active_plugins->plugins[ $this_sdk_relative_path ]->plugin_path );
 
 		$is_current_sdk_newest = true;
-
-        // Try to reorder plugins so that the plugin containing the newest SDK version will be loaded first even if it's the only product/module that has the SDK.
-        if ( fs_newest_sdk_plugin_first() ) {
-            fs_redirect( $_SERVER['REQUEST_URI'] );
-        }
-    } else if ( version_compare( $fs_active_plugins->newest->version, $this_sdk_version, '<' ) ) {
+	} else if ( version_compare( $fs_active_plugins->newest->version, $this_sdk_version, '<' ) ) {
 		/**
 		 * Current SDK is newer than the newest stored SDK.
 		 */
 		fs_update_sdk_newest_version( $this_sdk_relative_path, $fs_active_plugins->plugins[ $this_sdk_relative_path ]->plugin_path );
 
-        $reordered_plugins = false;
+		if ( class_exists( 'Freemius' ) ) {
+			// Older SDK version was already loaded.
 
-        if ( ! $fs_active_plugins->newest->in_activation ) {
-            // Re-order plugins to load this plugin first.
-            $reordered_plugins = fs_newest_sdk_plugin_first();
-        }
+			if ( ! $fs_active_plugins->newest->in_activation ) {
+				// Re-order plugins to load this plugin first.
+				fs_newest_sdk_plugin_first();
+			}
 
-        if ( class_exists( 'Freemius' ) || $reordered_plugins ) {
-            // Refresh page.
-            fs_redirect( $_SERVER['REQUEST_URI'] );
-        }
+			// Refresh page.
+			fs_redirect( $_SERVER['REQUEST_URI'] );
+		}
 	} else {
 		if ( ! function_exists( 'get_plugins' ) ) {
 			require_once ABSPATH . 'wp-admin/includes/plugin.php';
@@ -261,25 +256,26 @@
 			// Find the active plugin with the newest SDK version and update the newest reference.
 			fs_fallback_to_newest_active_sdk();
 		} else {
-            if (
-                $is_newest_sdk_plugin_active &&
-                $this_sdk_relative_path == $fs_active_plugins->newest->sdk_path
-            ) {
-                if (
-                    $fs_active_plugins->newest->in_activation ||
-                    ( class_exists( 'Freemius' ) && ( ! defined( 'WP_FS__SDK_VERSION' ) || version_compare( WP_FS__SDK_VERSION, $this_sdk_version, '<' ) ) )
-                ) {
-                    if ( $fs_active_plugins->newest->in_activation && ! $is_newest_sdk_type_theme ) {
-                        // Plugin no more in activation.
-                        $fs_active_plugins->newest->in_activation = false;
-                        update_option( 'fs_active_plugins', $fs_active_plugins );
-                    }
-                }
+			if ( $is_newest_sdk_plugin_active &&
+			     $this_sdk_relative_path == $fs_active_plugins->newest->sdk_path &&
+			     ( $fs_active_plugins->newest->in_activation ||
+			       ( class_exists( 'Freemius' ) && ( ! defined( 'WP_FS__SDK_VERSION' ) || version_compare( WP_FS__SDK_VERSION, $this_sdk_version, '<' ) ) )
+			     )
 
-                // Reorder plugins to load plugin with newest SDK first.
-                if ( fs_newest_sdk_plugin_first() ) {
-                    fs_redirect( $_SERVER['REQUEST_URI'] );
-                }
+			) {
+				if ( $fs_active_plugins->newest->in_activation && ! $is_newest_sdk_type_theme ) {
+					// Plugin no more in activation.
+					$fs_active_plugins->newest->in_activation = false;
+					update_option( 'fs_active_plugins', $fs_active_plugins );
+				}
+
+				// Reorder plugins to load plugin with newest SDK first.
+				if ( fs_newest_sdk_plugin_first() ) {
+					// Refresh page after re-order to make sure activated plugin loads newest SDK.
+					if ( class_exists( 'Freemius' ) ) {
+						fs_redirect( $_SERVER['REQUEST_URI'] );
+					}
+				}
 			}
 		}
 	}
