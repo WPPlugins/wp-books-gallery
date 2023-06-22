@@ -285,6 +285,7 @@ class WBG_Admin
             'wbg_item_weight'    => ( isset( $_POST['wbg_item_weight'] ) ? sanitize_text_field( $_POST['wbg_item_weight'] ) : '' ),
             'wbg_edition'        => ( isset( $_POST['wbg_edition'] ) ? sanitize_text_field( $_POST['wbg_edition'] ) : '' ),
             'wbg_illustrator'    => ( isset( $_POST['wbg_illustrator'] ) ? sanitize_text_field( $_POST['wbg_illustrator'] ) : '' ),
+            'wbg_translator'     => ( isset( $_POST['wbg_translator'] ) ? sanitize_text_field( $_POST['wbg_translator'] ) : '' ),
         );
         $wbg_sale_sources = $this->wbg_mss_items();
         foreach ( $wbg_sale_sources as $source ) {

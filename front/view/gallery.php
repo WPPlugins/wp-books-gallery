@@ -3,10 +3,30 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
+$wbg_search_settings = get_option( 'wbg_search_settings' );
+
+if ( empty($wbg_search_settings) ) {
+    $wbg_display_search_panel = 1;
+    $wbg_display_search_title = 1;
+    $wbg_display_search_isbn = 1;
+    $wbg_display_search_category = 1;
+    $wbg_display_search_author = 1;
+}
+
+$wbg_general_settings = get_option( 'wbg_general_settings' );
+
+if ( empty($wbg_general_settings) ) {
+    $wbg_display_description = 1;
+    $wbg_display_category = 1;
+    $wbg_display_author = 1;
+    $wbg_display_buynow = 1;
+}
+
 // Load Styling
 include WBG_PATH . 'assets/css/gallery.php';
 // Gallery Settings Content
 $wbg_details_is_external = ( $wbg_details_is_external ? ' target="_blank"' : '' );
+$wbg_dwnld_btn_url_same_tab = ( !$wbg_dwnld_btn_url_same_tab ? 'target="_blank"' : '' );
 // Shortcoded Options
 $wbg_author = '';
 $wbg_language = '';
@@ -22,14 +42,6 @@ if ( is_front_page() ) {
     $wbgPaged = ( get_query_var( 'paged' ) ? get_query_var( 'paged' ) : 1 );
 }
 
-// Search Items
-$wbg_title_s = ( isset( $_GET['wbg_title_s'] ) ? sanitize_text_field( $_GET['wbg_title_s'] ) : '' );
-$wbg_category_s = ( isset( $_GET['wbg_category_s'] ) ? sanitize_text_field( $_GET['wbg_category_s'] ) : '' );
-$wbg_author_s = ( isset( $_GET['wbg_author_s'] ) ? sanitize_text_field( $_GET['wbg_author_s'] ) : '' );
-$wbg_publisher_s = ( isset( $_GET['wbg_publisher_s'] ) ? sanitize_text_field( $_GET['wbg_publisher_s'] ) : '' );
-$wbg_published_on_s = ( isset( $_GET['wbg_published_on_s'] ) ? sanitize_text_field( $_GET['wbg_published_on_s'] ) : '' );
-$wbg_language_s = ( isset( $_GET['wbg_language_s'] ) ? sanitize_text_field( $_GET['wbg_language_s'] ) : '' );
-$wbg_isbn_s = ( isset( $_GET['wbg_isbn_s'] ) ? sanitize_text_field( $_GET['wbg_isbn_s'] ) : '' );
 // Main Query Arguments
 $wbg_front_search_query_array = array(
     'post_type'   => 'books',
@@ -51,10 +63,6 @@ if ( $wbgDisplay != '' ) {
 if ( $wbgPagination ) {
     $wbgBooksArr['paged'] = $wbgPaged;
 }
-// Sorting Operation
-if ( 'title' !== $wbg_gallary_sorting && 'date' !== $wbg_gallary_sorting ) {
-    $wbgBooksArr['meta_key'] = $wbg_gallary_sorting;
-}
 // If Category params found in shortcode
 if ( $wbgCategory != '' ) {
     $wbgBooksArr['tax_query'] = array( array(
@@ -63,7 +71,20 @@ if ( $wbgCategory != '' ) {
         'terms'    => $wbgCategory,
     ) );
 }
+$wbg_archive_cat_slug = ( isset( get_queried_object()->slug ) ? get_queried_object()->slug : '' );
+if ( $wbg_archive_cat_slug != '' ) {
+    $wbgBooksArr['tax_query'] = array( array(
+        'taxonomy' => 'book_category',
+        'field'    => 'slug',
+        'terms'    => $wbg_archive_cat_slug,
+    ) );
+}
 // Front Sorting Operation
+// Sorting Operation
+$wbg_orderby_arr = [ 'title', 'date', 'rand' ];
+if ( !in_array( $wbg_gallary_sorting, $wbg_orderby_arr ) ) {
+    $wbgBooksArr['meta_key'] = $wbg_gallary_sorting;
+}
 
 if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'price' ) {
     $wbgBooksArr['meta_key'] = 'wbgp_regular_price';
@@ -98,12 +119,9 @@ if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
 <div class="wbg-parent-wrapper">
   <?php 
 // Search Panel Started
-
 if ( $wbg_display_search_panel ) {
-    $search_dad_list = $this->get_search_items();
     include WBG_PATH . 'front/view/search.php';
 }
-
 // Main Query
 $wbgBooks = new WP_Query( $wbgBooksArr );
 
@@ -208,9 +226,15 @@ if ( $wbgBooks->have_posts() ) {
         $this->loop_fotter_content( $wbgBooks->max_num_pages, $wbgPaged );
     }
 } else {
-    ?><p class="wbg-no-books-found"><?php 
-    esc_html_e( $wbg_no_book_message );
-    ?></p><?php 
+    
+    if ( '' !== $wbg_no_book_message ) {
+        ?>
+      <p class="wbg-no-books-found"><?php 
+        esc_html_e( $wbg_no_book_message );
+        ?></p>
+      <?php 
+    }
+
 }
 
 // Reset Post Data

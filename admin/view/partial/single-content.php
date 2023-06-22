@@ -467,7 +467,7 @@ esc_attr_e( $wbg_description_label );
         <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_display_download_button"><?php 
-_e( 'Display Download/BuyNow Button', WBG_TXT_DOMAIN );
+_e( 'Hide Download Button', WBG_TXT_DOMAIN );
 ?>?</label>
             </th>
             <td>
@@ -475,9 +475,13 @@ _e( 'Display Download/BuyNow Button', WBG_TXT_DOMAIN );
 echo  ( $wbg_display_download_button ? 'checked' : null ) ;
 ?> >
             </td>
+            <?php 
+?>
         </tr>
+        <!-- Hide Other Books From -->
         <?php 
 ?>
+        <!-- Hide Back Button -->
         <tr>
             <th scope="row" style="text-align: right;">
                 <label for="wbg_hide_back_button"><?php 

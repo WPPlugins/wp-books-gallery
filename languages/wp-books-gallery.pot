@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2023-03-17 21:51+0600\n"
+"POT-Creation-Date: 2023-04-25 06:16+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -49,8 +49,8 @@ msgstr ""
 msgid "Usage & Tutorial"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:194
-#: front/view/gallery.php:203
+#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:225
+#: front/view/gallery.php:234
 msgid "Books"
 msgstr ""
 
@@ -303,7 +303,7 @@ msgstr ""
 
 #: admin/cls-books-gallery-admin.php:322 admin/cls-books-gallery-admin.php:323
 #: admin/cls-books-gallery-admin.php:332
-#: admin/view/partial/book-information.php:55
+#: admin/view/partial/book-information.php:56
 #: admin/view/partial/gallery-content.php:89
 #: admin/view/partial/gallery-styles.php:273 wp-books-gallery.php:148
 msgid "Author"
@@ -359,15 +359,15 @@ msgstr ""
 msgid "Multiple Sale Sources"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:636
+#: admin/cls-books-gallery-admin.php:637
 msgid "Set Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:637
+#: admin/cls-books-gallery-admin.php:638
 msgid "Remove Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:682
+#: admin/cls-books-gallery-admin.php:683
 msgid "Books Gallery Sidebar"
 msgstr ""
 
@@ -396,14 +396,14 @@ msgstr ""
 #: admin/view/general-settings.php:55 admin/view/general-settings.php:79
 #: admin/view/general-settings.php:101 admin/view/general-settings.php:119
 #: admin/view/general-settings.php:143
-#: admin/view/partial/book-information.php:41
-#: admin/view/partial/book-information.php:77
-#: admin/view/partial/book-information.php:116
-#: admin/view/partial/book-information.php:136
-#: admin/view/partial/book-information.php:248
-#: admin/view/partial/gallery-content.php:250
-#: admin/view/partial/gallery-content.php:336
-#: admin/view/partial/gallery-content.php:357
+#: admin/view/partial/book-information.php:42
+#: admin/view/partial/book-information.php:78
+#: admin/view/partial/book-information.php:117
+#: admin/view/partial/book-information.php:137
+#: admin/view/partial/book-information.php:249
+#: admin/view/partial/gallery-content.php:251
+#: admin/view/partial/gallery-content.php:337
+#: admin/view/partial/gallery-content.php:358
 #: admin/view/partial/gallery-styles.php:112
 #: admin/view/partial/gallery-styles.php:192
 #: admin/view/partial/gallery-styles.php:211
@@ -500,85 +500,88 @@ msgstr ""
 msgid "No Book Message"
 msgstr ""
 
-#: admin/view/general-settings.php:180
-#: admin/view/partial/gallery-content.php:388
+#: admin/view/general-settings.php:178
+msgid "Button Url in the Same Window"
+msgstr ""
+
+#: admin/view/general-settings.php:189
+#: admin/view/partial/gallery-content.php:389
 #: admin/view/partial/gallery-styles.php:592
 #: admin/view/partial/search-content.php:347
 #: admin/view/partial/search-styles.php:216
-#: admin/view/partial/single-content.php:527
+#: admin/view/partial/single-content.php:539
 #: admin/view/partial/single-styles.php:356
 msgid "Save Settings"
 msgstr ""
 
-#: admin/view/partial/book-information.php:35
+#: admin/view/partial/book-information.php:36
 #: admin/view/partial/single-styles.php:110
 msgid "Sub Title"
 msgstr ""
 
-#: admin/view/partial/book-information.php:63
+#: admin/view/partial/book-information.php:64
 #: admin/view/partial/gallery-content.php:91
 msgid "Publisher"
 msgstr ""
 
-#: admin/view/partial/book-information.php:71
+#: admin/view/partial/book-information.php:72
 msgid "Co-Publisher"
 msgstr ""
 
-#: admin/view/partial/book-information.php:94
-#: admin/view/partial/gallery-content.php:92
+#: admin/view/partial/book-information.php:95
 msgid "Published On"
 msgstr ""
 
-#: admin/view/partial/book-information.php:102
+#: admin/view/partial/book-information.php:103
 #: admin/view/partial/search-content.php:70
 #: admin/view/partial/search-content.php:296
 #: admin/view/partial/search-content.php:315
 msgid "ISBN"
 msgstr ""
 
-#: admin/view/partial/book-information.php:110
+#: admin/view/partial/book-information.php:111
 msgid "ISBN-13"
 msgstr ""
 
-#: admin/view/partial/book-information.php:130
+#: admin/view/partial/book-information.php:131
 #: front/view/single/before-tags.php:233
 msgid "ASIN"
 msgstr ""
 
-#: admin/view/partial/book-information.php:150
+#: admin/view/partial/book-information.php:151
 msgid "Pages"
 msgstr ""
 
-#: admin/view/partial/book-information.php:158
+#: admin/view/partial/book-information.php:159
 #: admin/view/partial/gallery-content.php:94
 msgid "Country"
 msgstr ""
 
-#: admin/view/partial/book-information.php:166
+#: admin/view/partial/book-information.php:167
 #: admin/view/partial/gallery-content.php:93
 msgid "Language"
 msgstr ""
 
-#: admin/view/partial/book-information.php:174
+#: admin/view/partial/book-information.php:175
 msgid "Dimension"
 msgstr ""
 
-#: admin/view/partial/book-information.php:182
+#: admin/view/partial/book-information.php:183
 msgid "Download Link"
 msgstr ""
 
-#: admin/view/partial/book-information.php:190
+#: admin/view/partial/book-information.php:191
 msgid "Buy From Link"
 msgstr ""
 
-#: admin/view/partial/book-information.php:196
-#: admin/view/partial/book-information.php:224
-#: admin/view/partial/book-information.php:272
-#: admin/view/partial/book-information.php:293
-#: admin/view/partial/gallery-content.php:203
-#: admin/view/partial/gallery-content.php:222
-#: admin/view/partial/gallery-content.php:284
-#: admin/view/partial/gallery-content.php:305
+#: admin/view/partial/book-information.php:197
+#: admin/view/partial/book-information.php:225
+#: admin/view/partial/book-information.php:274
+#: admin/view/partial/book-information.php:296
+#: admin/view/partial/gallery-content.php:204
+#: admin/view/partial/gallery-content.php:223
+#: admin/view/partial/gallery-content.php:285
+#: admin/view/partial/gallery-content.php:306
 #: admin/view/partial/single-content.php:49
 #: admin/view/partial/single-content.php:67
 #: admin/view/partial/single-content.php:88
@@ -590,74 +593,80 @@ msgstr ""
 msgid "Please Upgrade Now!"
 msgstr ""
 
-#: admin/view/partial/book-information.php:210
+#: admin/view/partial/book-information.php:211
 msgid "File Size"
 msgstr ""
 
-#: admin/view/partial/book-information.php:218
+#: admin/view/partial/book-information.php:219
 msgid "Cost Type"
 msgstr ""
 
-#: admin/view/partial/book-information.php:231
+#: admin/view/partial/book-information.php:232
 msgid "Free"
 msgstr ""
 
-#: admin/view/partial/book-information.php:234
+#: admin/view/partial/book-information.php:235
 msgid "Premium"
 msgstr ""
 
-#: admin/view/partial/book-information.php:242
+#: admin/view/partial/book-information.php:243
 msgid "Is Featured"
 msgstr ""
 
-#: admin/view/partial/book-information.php:255
+#: admin/view/partial/book-information.php:256
 msgid "Yes"
 msgstr ""
 
-#: admin/view/partial/book-information.php:258
+#: admin/view/partial/book-information.php:259
 msgid "No"
 msgstr ""
 
-#: admin/view/partial/book-information.php:266
+#: admin/view/partial/book-information.php:268
 msgid "Regular Price"
 msgstr ""
 
-#: admin/view/partial/book-information.php:279
-#: admin/view/partial/book-information.php:300
+#: admin/view/partial/book-information.php:281
+#: admin/view/partial/book-information.php:303
 msgid "Use 999 For 9.99"
 msgstr ""
 
-#: admin/view/partial/book-information.php:287
+#: admin/view/partial/book-information.php:290
 msgid "Discount Price"
 msgstr ""
 
-#: admin/view/partial/book-information.php:308
+#: admin/view/partial/book-information.php:312
 msgid "Item Weight"
 msgstr ""
 
-#: admin/view/partial/book-information.php:314
-#: admin/view/partial/book-information.php:334
-#: admin/view/partial/book-information.php:354
+#: admin/view/partial/book-information.php:318
+#: admin/view/partial/book-information.php:339
+#: admin/view/partial/book-information.php:360
+#: admin/view/partial/book-information.php:381
 msgid "Upgrade to Professional"
 msgstr ""
 
-#: admin/view/partial/book-information.php:328
+#: admin/view/partial/book-information.php:333
 msgid "Edition"
 msgstr ""
 
-#: admin/view/partial/book-information.php:348
+#: admin/view/partial/book-information.php:354
 msgid "Illustrator"
 msgstr ""
 
-#: admin/view/partial/book-information.php:371
+#: admin/view/partial/book-information.php:375
+#: front/view/single/before-tags.php:360
+msgid "Translator"
+msgstr ""
+
+#: admin/view/partial/book-information.php:399
 msgid "Status"
 msgstr ""
 
-#: admin/view/partial/book-information.php:375 wp-books-gallery.php:178
+#: admin/view/partial/book-information.php:403 wp-books-gallery.php:178
 msgid "Active"
 msgstr ""
 
-#: admin/view/partial/book-information.php:378 wp-books-gallery.php:178
+#: admin/view/partial/book-information.php:406 wp-books-gallery.php:178
 msgid "Inactive"
 msgstr ""
 
@@ -750,10 +759,18 @@ msgid "Slug/Url"
 msgstr ""
 
 #: admin/view/partial/gallery-content.php:90
-msgid "Date"
+msgid "Post Date"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:98
+#: admin/view/partial/gallery-content.php:92
+msgid "Book Published Date"
+msgstr ""
+
+#: admin/view/partial/gallery-content.php:95
+msgid "Rand"
+msgstr ""
+
+#: admin/view/partial/gallery-content.php:99
 #: admin/view/partial/search-content.php:86
 #: admin/view/partial/search-content.php:115
 #: admin/view/partial/search-content.php:144
@@ -764,7 +781,7 @@ msgstr ""
 msgid "Order By"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:102
+#: admin/view/partial/gallery-content.php:103
 #: admin/view/partial/search-content.php:90
 #: admin/view/partial/search-content.php:119
 #: admin/view/partial/search-content.php:148
@@ -775,7 +792,7 @@ msgstr ""
 msgid "Ascending"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:105
+#: admin/view/partial/gallery-content.php:106
 #: admin/view/partial/search-content.php:93
 #: admin/view/partial/search-content.php:122
 #: admin/view/partial/search-content.php:151
@@ -786,111 +803,111 @@ msgstr ""
 msgid "Descending"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:110
+#: admin/view/partial/gallery-content.php:111
 msgid "Disable Book Details Page"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:117
+#: admin/view/partial/gallery-content.php:118
 msgid "Open in New Tab"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:126
+#: admin/view/partial/gallery-content.php:127
 msgid "Title Word Length"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:134
+#: admin/view/partial/gallery-content.php:135
 #: admin/view/partial/search-content.php:80
 #: admin/view/partial/single-content.php:214
 msgid "Display Category"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:141
+#: admin/view/partial/gallery-content.php:142
 msgid "Category Label Text"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:144
+#: admin/view/partial/gallery-content.php:145
 #: admin/view/partial/gallery-styles.php:227
 msgid "Category"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:150
+#: admin/view/partial/gallery-content.php:151
 #: admin/view/partial/search-content.php:167
 #: admin/view/partial/single-content.php:199
 msgid "Display Author"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:157
+#: admin/view/partial/gallery-content.php:158
 msgid "Author Label Text"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:160
+#: admin/view/partial/gallery-content.php:161
 msgid "By:"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:166
+#: admin/view/partial/gallery-content.php:167
 #: admin/view/partial/single-content.php:452
 msgid "Display Description"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:173
+#: admin/view/partial/gallery-content.php:174
 msgid "Description Word Length"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:181
+#: admin/view/partial/gallery-content.php:182
 msgid "Display Download Button"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:188
-#: admin/view/partial/gallery-content.php:216
+#: admin/view/partial/gallery-content.php:189
+#: admin/view/partial/gallery-content.php:217
 msgid "Button Text"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:191
+#: admin/view/partial/gallery-content.php:192
 msgid "Download"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:197
+#: admin/view/partial/gallery-content.php:198
 msgid "Display Buy Now Button"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:237
+#: admin/view/partial/gallery-content.php:238
 msgid "Display Total Books"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:244
+#: admin/view/partial/gallery-content.php:245
 msgid "Display Front Sorting"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:265
+#: admin/view/partial/gallery-content.php:266
 msgid "Books Per Page"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:278
+#: admin/view/partial/gallery-content.php:279
 msgid "Display Pagination"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:299
+#: admin/view/partial/gallery-content.php:300
 msgid "Currency"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:330
+#: admin/view/partial/gallery-content.php:331
 msgid "Button Bottom Align"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:351
+#: admin/view/partial/gallery-content.php:352
 #: widget/cls-books-gallery-widget.php:175
 msgid "Display Rating"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:365
+#: admin/view/partial/gallery-content.php:366
 msgid "WP Customer Reviews Plugin Integration Required For This Feature."
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:376
+#: admin/view/partial/gallery-content.php:377
 msgid "Shortcode:"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:381
+#: admin/view/partial/gallery-content.php:382
 msgid "Copy this shortcode and apply it to any page to display books gallery."
 msgstr ""
 
@@ -1318,26 +1335,30 @@ msgid "Description Label"
 msgstr ""
 
 #: admin/view/partial/single-content.php:472
-msgid "Display Download/BuyNow Button"
+msgid "Hide Download Button"
 msgstr ""
 
-#: admin/view/partial/single-content.php:483
+#: admin/view/partial/single-content.php:481
+msgid "Hide Buy Now Button"
+msgstr ""
+
+#: admin/view/partial/single-content.php:496
 msgid "Hide Other Books From"
 msgstr ""
 
-#: admin/view/partial/single-content.php:491
+#: admin/view/partial/single-content.php:502
 msgid "Hide Other Books By"
 msgstr ""
 
-#: admin/view/partial/single-content.php:502
+#: admin/view/partial/single-content.php:514
 msgid "Hide Back Button"
 msgstr ""
 
-#: admin/view/partial/single-content.php:508
+#: admin/view/partial/single-content.php:520
 msgid "Back Button Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:517
+#: admin/view/partial/single-content.php:529
 msgid "Display Sidebar"
 msgstr ""
 
@@ -1402,29 +1423,29 @@ msgid "selling_point_"
 msgstr ""
 
 #: front/view/featured-content.php:21 front/view/featured-content.php:28
-#: front/view/featured-content.php:31 front/view/single/before-title.php:51
+#: front/view/featured-content.php:31 front/view/single/before-title.php:52
 #: front/view/slide.php:20 front/view/slide.php:27 front/view/slide.php:30
 #: wp-books-gallery.php:166
 msgid "No Image Available"
 msgstr ""
 
-#: front/view/gallery.php:194 front/view/gallery.php:203
+#: front/view/gallery.php:225 front/view/gallery.php:234
 msgid "Showing"
 msgstr ""
 
-#: front/view/gallery.php:211
+#: front/view/gallery.php:242
 msgid "Default Sorting"
 msgstr ""
 
-#: front/view/gallery.php:212
+#: front/view/gallery.php:243
 msgid "Sort by latest"
 msgstr ""
 
-#: front/view/gallery.php:213
+#: front/view/gallery.php:244
 msgid "Sort by price: low to high"
 msgstr ""
 
-#: front/view/gallery.php:214
+#: front/view/gallery.php:245
 msgid "Sort by price: high to low"
 msgstr ""
 
@@ -1433,11 +1454,11 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
-#: front/view/single.php:144
+#: front/view/single.php:146
 msgid "Other Books From"
 msgstr ""
 
-#: front/view/single.php:152
+#: front/view/single.php:154
 msgid "Other Books By"
 msgstr ""
 

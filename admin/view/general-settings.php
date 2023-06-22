@@ -159,6 +159,19 @@ esc_attr_e( $wbg_no_book_message );
 ?>">
                     </td>
                 </tr>
+                <tr>
+                    <th scope="row">
+                        <label for="wbg_dwnld_btn_url_same_tab"><?php 
+_e( 'Button Url in the Same Window', WBG_TXT_DOMAIN );
+?>?</label>
+                    </th>
+                    <td colspan="3">
+                        <input type="checkbox" name="wbg_dwnld_btn_url_same_tab" class="wbg_dwnld_btn_url_same_tab" id="wbg_dwnld_btn_url_same_tab" value="1"
+                            <?php 
+echo  ( $wbg_dwnld_btn_url_same_tab ? 'checked' : '' ) ;
+?>>
+                    </td>
+                </tr>
             </table>
             <hr>
             <p class="submit">

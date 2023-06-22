@@ -163,7 +163,7 @@ _e( 'Author', WBG_TXT_DOMAIN );
                     <option value="date" <?php 
 echo  ( 'date' === $wbg_gallary_sorting ? 'selected' : '' ) ;
 ?> ><?php 
-_e( 'Date', WBG_TXT_DOMAIN );
+_e( 'Post Date', WBG_TXT_DOMAIN );
 ?></option>
                     <option value="wbg_publisher" <?php 
 echo  ( 'wbg_publisher' === $wbg_gallary_sorting ? 'selected' : '' ) ;
@@ -173,7 +173,7 @@ _e( 'Publisher', WBG_TXT_DOMAIN );
                     <option value="wbg_published_on" <?php 
 echo  ( 'wbg_published_on' === $wbg_gallary_sorting ? 'selected' : '' ) ;
 ?> ><?php 
-_e( 'Published On', WBG_TXT_DOMAIN );
+_e( 'Book Published Date', WBG_TXT_DOMAIN );
 ?></option>
                     <option value="wbg_language" <?php 
 echo  ( 'wbg_language' === $wbg_gallary_sorting ? 'selected' : '' ) ;
@@ -184,6 +184,11 @@ _e( 'Language', WBG_TXT_DOMAIN );
 echo  ( 'wbg_country' === $wbg_gallary_sorting ? 'selected' : '' ) ;
 ?> ><?php 
 _e( 'Country', WBG_TXT_DOMAIN );
+?></option>
+                    <option value="rand" <?php 
+echo  ( 'rand' === $wbg_gallary_sorting ? 'selected' : '' ) ;
+?> ><?php 
+_e( 'Rand', WBG_TXT_DOMAIN );
 ?></option>
                 </select>
             </td>

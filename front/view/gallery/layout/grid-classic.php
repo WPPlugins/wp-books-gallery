@@ -47,7 +47,9 @@ if ( $wbg_display_buynow ) {
                     ?>
                     <a href="<?php 
                     echo  esc_url( $wbgLink ) ;
-                    ?>" class="button wbg-btn" target="_blank">
+                    ?>" class="button wbg-btn" <?php 
+                    esc_attr_e( $wbg_dwnld_btn_url_same_tab );
+                    ?>>
                     <i class="fa-solid fa-download"></i>&nbsp;<?php 
                     esc_html_e( $wbg_buynow_btn_txt );
                     ?>
@@ -61,7 +63,9 @@ if ( $wbg_display_buynow ) {
                 ?>
                 <a href="<?php 
                 echo  esc_url( $wbgLink ) ;
-                ?>" class="button wbg-btn" target="_blank">
+                ?>" class="button wbg-btn" <?php 
+                esc_attr_e( $wbg_dwnld_btn_url_same_tab );
+                ?>>
                     <i class="fa-solid fa-download"></i>&nbsp;<?php 
                 esc_html_e( $wbg_buynow_btn_txt );
                 ?>

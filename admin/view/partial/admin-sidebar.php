@@ -1,6 +1,7 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
+
+if ( !defined( 'ABSPATH' ) ) {
+    exit;
 }
 ?>
 <div class="wbg-admin-sidebar" style="width: 20%; float: left;">
@@ -26,7 +27,11 @@ if ( ! defined( 'ABSPATH' ) ) {
                     <a href="https://books-gallery.com/docs/available-shortcodes/" target="_blank">&#10003; Lots of Shortcoded Options &#128279;</a>
                 </li>
             </ul>
-            <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/" target="_blank" class="button button-primary wbg-button" style="background: #F5653E;">Upgrade Now!</a></p>
+            <?php 
+?>
+                <p style="margin-bottom: 1px! important;"><a href="https://books-gallery.com/" target="_blank" class="button button-primary wbg-button" style="background: #F5653E;">Upgrade Now!</a></p>
+                <?php 
+?>
         </div>
     </div>
     <div class="postbox">

@@ -273,6 +273,11 @@ trait Wbg_Single_Content_Settings
                 'type'      => 'text',
                 'default'   => 'Back',
             ],
+            [
+                'name'      => 'wbg_details_hide_buynow_btn',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
         ];
     }
 }

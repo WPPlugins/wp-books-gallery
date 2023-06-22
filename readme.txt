@@ -3,8 +3,8 @@ Contributors: mhmrajib, hmplugin, freemius
 Donate link: https://www.paypal.me/mhmrajib
 Tags: Books Gallery, Books Store, Books, Online Library, Digital Library, Books Showcase, Affiliate Marketing, Sell Books Online, books showcase plugin, books gallery plugin, Publisher
 Requires at least: 5.2
-Tested up to: 6.1.1
-Stable tag: 4.5.1
+Tested up to: 6.2
+Stable tag: 4.5.2
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -317,12 +317,19 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 
 == Changelog ==
 
+= 4.5.2  =
+* Book category template fixed
+* Category link added to Gallery books category
+* Open button Url in the same window option added
+* Orderby rand issue fixed
+* Orderby Rand option added to Gallery Page settings
+* Freemius sdk upgraded
+
 = 4.5.1  =
 * Freemius version upgraded
 * Css fixed
 
 = 4.5.0  =
-
 * Search design issue improved
 * Freemius version upgraded
 * Hide other books slider from details page if there is no book
@@ -341,7 +348,6 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Default message option added when there is no book
 
 = 4.4.8 =
-
 * Gallery list view template added
 * Gallery template selection option added
 * Gallery container black bg color issue fixed
@@ -349,7 +355,6 @@ Yes, this plugin is fully Translation ready, supporting .pot language files! You
 * Default cover image url option added
 
 = 4.4.7 =
-
 * Images different sizes option added
 * Formates changed to Formats
 * Books Gallery Sidebar Introduced
