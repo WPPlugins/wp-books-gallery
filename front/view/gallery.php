@@ -71,14 +71,28 @@ if ( $wbgCategory != '' ) {
         'terms'    => $wbgCategory,
     ) );
 }
-$wbg_archive_cat_slug = ( isset( get_queried_object()->slug ) ? get_queried_object()->slug : '' );
-if ( $wbg_archive_cat_slug != '' ) {
-    $wbgBooksArr['tax_query'] = array( array(
-        'taxonomy' => 'book_category',
-        'field'    => 'slug',
-        'terms'    => $wbg_archive_cat_slug,
-    ) );
+// For Template Category
+
+if ( is_tax( 'book_category' ) ) {
+    $wbg_archive_cat_slug = ( isset( get_queried_object()->slug ) ? get_queried_object()->slug : '' );
+    if ( $wbg_archive_cat_slug != '' ) {
+        $wbgBooksArr['tax_query'] = array( array(
+            'taxonomy' => 'book_category',
+            'field'    => 'slug',
+            'terms'    => $wbg_archive_cat_slug,
+        ) );
+    }
 }
+
+// For Template Tag
+
+if ( is_tag() ) {
+    $wbg_tag_for_temp = ( isset( get_queried_object()->slug ) ? get_queried_object()->slug : '' );
+    if ( '' !== $wbg_tag_for_temp ) {
+        $wbgBooksArr['tag'] = $wbg_tag_for_temp;
+    }
+}
+
 // Front Sorting Operation
 // Sorting Operation
 $wbg_orderby_arr = [ 'title', 'date', 'rand' ];
@@ -115,6 +129,8 @@ if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'default' ) {
     $wbgBooksArr['suppress_filters'] = true;
 }
 
+//echo '<pre>';
+//print_r($wbgBooksArr);
 ?>
 <div class="wbg-parent-wrapper">
   <?php 

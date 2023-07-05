@@ -165,8 +165,16 @@ class WBG_Front
     {
         global  $post ;
         if ( 'books' === $post->post_type ) {
-            //echo $case_study_cat_name = get_queried_object()->name;
             return WBG_PATH . 'front/view/archive.php';
+        }
+        return $template;
+    }
+    
+    function wbg_load_tag_template( $template )
+    {
+        global  $post ;
+        if ( 'books' === $post->post_type ) {
+            return WBG_PATH . 'front/view/tag.php';
         }
         return $template;
     }

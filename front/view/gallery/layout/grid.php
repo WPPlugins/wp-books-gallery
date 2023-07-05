@@ -111,45 +111,36 @@ if ( $wbg_display_buynow ) {
     if ( $wbgLink !== '' ) {
         
         if ( $wbg_buynow_btn_txt !== '' ) {
-            
             if ( $wbg_download_when_logged_in ) {
                 
                 if ( is_user_logged_in() ) {
                     ?>
-                    <a href="<?php 
+                            <a href="<?php 
                     echo  esc_url( $wbgLink ) ;
                     ?>" class="button wbg-btn" <?php 
                     esc_attr_e( $wbg_dwnld_btn_url_same_tab );
                     ?>>
-                    <i class="fa-solid fa-download"></i>&nbsp;<?php 
+                            <i class="fa-solid fa-download"></i>&nbsp;<?php 
                     esc_html_e( $wbg_buynow_btn_txt );
                     ?>
-                    </a>
-                    <?php 
+                            </a>
+                            <?php 
                 }
-                
-                /*
-                else {
-                    ?>
-                    <a href="<?php echo esc_url( '#' ); ?>" class="button wbg-btn"><?php _e('Login to Download', WBG_TXT_DOMAIN); ?></a>
-                    <?php
-                }
-                */
-            }
             
+            }
             
             if ( !$wbg_download_when_logged_in ) {
                 ?>
-                <a href="<?php 
+                        <a href="<?php 
                 echo  esc_url( $wbgLink ) ;
                 ?>" class="button wbg-btn" <?php 
                 esc_attr_e( $wbg_dwnld_btn_url_same_tab );
                 ?>>
-                    <i class="fa-solid fa-download"></i>&nbsp;<?php 
+                            <i class="fa-solid fa-download"></i>&nbsp;<?php 
                 esc_html_e( $wbg_buynow_btn_txt );
                 ?>
-                </a>
-                <?php 
+                        </a>
+                        <?php 
             }
         
         }

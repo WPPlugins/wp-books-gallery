@@ -104,6 +104,12 @@ class WBG_Master
             'wbg_load_archive_template',
             10
         );
+        $this->wbg_loader->add_filter(
+            'tag_template',
+            $wbg_front,
+            'wbg_load_tag_template',
+            10
+        );
         $wbg_front->wbg_load_shortcode();
     }
     

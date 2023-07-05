@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2023-04-25 06:16+0600\n"
+"POT-Creation-Date: 2023-06-23 04:13+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.3.1\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: _e;esc_html_e;esc_html;esc_html_;__\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -49,8 +49,8 @@ msgstr ""
 msgid "Usage & Tutorial"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:225
-#: front/view/gallery.php:234
+#: admin/cls-books-gallery-admin.php:147 front/view/gallery.php:243
+#: front/view/gallery.php:252
 msgid "Books"
 msgstr ""
 
@@ -1429,23 +1429,23 @@ msgstr ""
 msgid "No Image Available"
 msgstr ""
 
-#: front/view/gallery.php:225 front/view/gallery.php:234
+#: front/view/gallery.php:243 front/view/gallery.php:252
 msgid "Showing"
 msgstr ""
 
-#: front/view/gallery.php:242
+#: front/view/gallery.php:260
 msgid "Default Sorting"
 msgstr ""
 
-#: front/view/gallery.php:243
+#: front/view/gallery.php:261
 msgid "Sort by latest"
 msgstr ""
 
-#: front/view/gallery.php:244
+#: front/view/gallery.php:262
 msgid "Sort by price: low to high"
 msgstr ""
 
-#: front/view/gallery.php:245
+#: front/view/gallery.php:263
 msgid "Sort by price: high to low"
 msgstr ""
 
