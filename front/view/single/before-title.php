@@ -28,7 +28,7 @@ $wbg_edition        = get_post_meta( $post->ID, 'wbg_edition', true );
 $wbg_illustrator    = get_post_meta( $post->ID, 'wbg_illustrator', true );
 $wbg_translator     = get_post_meta( $post->ID, 'wbg_translator', true );
 
-$wbg_img = WBG_ASSETS . 'img/noimage.jpg';
+$wbg_img = ( '' !== $wbg_default_book_cover_url ) ? $wbg_default_book_cover_url : WBG_ASSETS . 'img/noimage.jpg';
 
 if ( 'f' === $wbg_book_cover_priority ) {
     if ( has_post_thumbnail() ) {

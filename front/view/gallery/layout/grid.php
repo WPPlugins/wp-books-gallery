@@ -3,6 +3,12 @@
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
+
+if ( $wbg_hide_book_cover ) {
+    $feat_image = '';
+    echo  '<style type="text/css">.wbg-main-wrapper .wbg-item a.wgb-item-link { min-height:40px!important; padding-top: 20px; }</style>' ;
+}
+
 ?>
 <div class="wbg-item">
     <?php 
@@ -10,46 +16,46 @@ if ( !defined( 'ABSPATH' ) ) {
 
 if ( !$wbg_display_details_page ) {
     ?>
-    <a class="wgb-item-link" href="<?php 
+        <a class="wgb-item-link" href="<?php 
     echo  esc_url( get_the_permalink( $post->ID ) ) ;
     ?>" <?php 
     esc_attr_e( $wbg_details_is_external );
     ?>>
-        <?php 
+            <?php 
     echo  $feat_image ;
     ?>
-        <?php 
+            <?php 
     echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
     ?>
-    </a>
-    <?php 
+        </a>
+        <?php 
 } else {
-    ?>
-    <?php 
     echo  $feat_image ;
     ?>
-    <h3 class="wgb-item-link" data-post_id="<?php 
+        <h3 class="wgb-item-link" data-post_id="<?php 
     esc_attr_e( $post->ID );
     ?>"><?php 
     echo  wp_trim_words( get_the_title(), $wbg_title_length, '...' ) ;
     ?></h3>
-    <?php 
+        <?php 
 }
 
 // Book cover and title ended
+// Description
 if ( '1' == $wbg_display_description ) {
     
     if ( !empty(get_the_content()) ) {
         ?>
-        <div class="wbg-description-content">
-        <?php 
+            <div class="wbg-description-content">
+                <?php 
         echo  wp_trim_words( get_the_content(), $wbg_description_length, '...' ) ;
         ?>
-        </div>
-        <?php 
+            </div>
+            <?php 
     }
 
 }
+// Category
 
 if ( '1' == $wbg_display_category ) {
     $wbgCategory = wp_get_post_terms( $post->ID, 'book_category', array(
@@ -58,49 +64,41 @@ if ( '1' == $wbg_display_category ) {
     
     if ( !empty($wbgCategory) ) {
         ?>
-        <span class="loop-category">
-            <?php 
+            <span class="loop-category">
+                <?php 
         echo  esc_html( $wbg_cat_label_txt ) ;
         ?>
-            <?php 
+                <?php 
         $wbgCatArray = array();
         foreach ( $wbgCategory as $cat ) {
             $wbgCatArray[] = '<a href="' . esc_url( home_url( '/book-category/' . urlencode( $cat->slug ) ) ) . '" class="wbg-list-author">' . $cat->name . '</a>';
         }
         echo  implode( ', ', $wbgCatArray ) ;
         ?>
-        </span>
-        <?php 
+            </span>
+            <?php 
     }
 
 }
 
+// Author
 
 if ( $wbg_display_author ) {
     $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
     
     if ( '' !== $wbgAuthor ) {
         ?>
-        <span class="loop-author">
-            <?php 
+            <span class="loop-author">
+                <?php 
         echo  esc_html( $wbg_author_label_txt ) . '&nbsp;' . esc_html( $wbgAuthor ) ;
         ?>
-        </span>
-        <?php 
+            </span>
+            <?php 
     }
 
 }
 
-?>
-
-    <?php 
 do_action( 'wbg_front_list_load_price' );
-?>
-
-    <?php 
-?>
-
-    <?php 
 ?>
 
     <div class="wbg-button-container">

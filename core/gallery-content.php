@@ -108,6 +108,26 @@ trait Wbg_Gallery_Settings_Content
                 'default'   => '',
             ],
             [
+                'name'      => 'wbg_display_edition',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_edition_label_txt',
+                'type'      => 'text',
+                'default'   => 'Edition',
+            ],
+            [
+                'name'      => 'wbg_display_publish_date',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_publish_date_label_txt',
+                'type'      => 'text',
+                'default'   => 'Published On',
+            ],
+            [
                 'name'      => 'wbg_display_description',
                 'type'      => 'boolean',
                 'default'   => false,

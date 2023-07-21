@@ -89,7 +89,7 @@ foreach ( $search_dad_list as $search_item ) {
             <input type="text" name="wbg_title_s" placeholder="<?php 
             esc_attr_e( $wbg_display_search_title_placeholder );
             ?>" value="<?php 
-            echo  esc_attr( $wbg_title_s ) ;
+            esc_attr_e( stripslashes( $wbg_title_s ) );
             ?>">
           </div>
           <?php 

@@ -76,7 +76,12 @@ trait Wbg_Core_Settings
                 'name'      => 'wbg_dwnld_btn_url_same_tab',
                 'type'      => 'boolean',
                 'default'   => false,
-            ]
+            ],
+            [
+                'name'      => 'wbg_hide_book_cover',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
         ];
     }
 }

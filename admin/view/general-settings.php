@@ -20,7 +20,7 @@ foreach ( $roles as $role_id => $role_data ) {
 
     <div class="settings-banner">
         <h2><i class="fa fa-cogs" aria-hidden="true"></i>&nbsp;<?php 
-_e( 'General Settings', WBG_TXT_DOMAIN );
+_e( 'General Settings', 'wp-books-gallery' );
 ?></h2>
     </div>
 
@@ -39,10 +39,11 @@ if ( $wbgShowCoreMessage ) {
 wp_nonce_field( 'wbg_general_action', 'wbg_general_nonce_field' );
 ?>
             <table class="wbg-general-settings-table">
+                <!-- Gallery Page Slug -->
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'Gallery Page Slug', WBG_TXT_DOMAIN );
+_e( 'Gallery Page Slug', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td colspan="3">
@@ -50,92 +51,114 @@ _e( 'Gallery Page Slug', WBG_TXT_DOMAIN );
 esc_attr_e( $wbg_gallery_page_slug );
 ?>">
                         <?php 
-_e( 'This is your Gallery Page URL slug.', WBG_TXT_DOMAIN );
+_e( 'This is your Gallery Page URL slug.', 'wp-books-gallery' );
 ?>
                     </td>
                 </tr>
+                <!-- Prefered Author -->
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'Prefered Author', WBG_TXT_DOMAIN );
+_e( 'Prefered Author', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td colspan="3">
                         <?php 
 ?>
                             <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', 'wp-books-gallery' ) . '</a>' ;
 ?></span>
                             <?php 
 ?>
                     </td>
                 </tr>
+                <!-- Download When Logged-in -->
                 <tr>
                     <th scope="row">
                         <label for="wbg_download_when_logged_in"><?php 
-_e( 'Download When Logged-in', WBG_TXT_DOMAIN );
+_e( 'Download When Logged-in', 'wp-books-gallery' );
 ?>?</label>
                     </th>
                     <td colspan="3">
                         <?php 
 ?>
                             <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', 'wp-books-gallery' ) . '</a>' ;
 ?></span>
                             <?php 
 ?>
                     </td>
                 </tr>
+                <!-- Affiliate Code -->
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'Affiliate Code', WBG_TXT_DOMAIN );
+_e( 'Affiliate Code', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td>
                         <?php 
 ?>
                             <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', 'wp-books-gallery' ) . '</a>' ;
 ?></span>
                             <?php 
 ?>
                     </td>
                     <th scope="row">
                         <label><?php 
-_e( 'Code Apply To URL', WBG_TXT_DOMAIN );
+_e( 'Code Apply To URL', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td>
                         <?php 
 ?>
                             <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', 'wp-books-gallery' ) . '</a>' ;
 ?></span>
                             <?php 
 ?>
                     </td>
                 </tr>
+                <!-- Book Cover Priority -->
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'Book Cover Priority', WBG_TXT_DOMAIN );
+_e( 'Book Cover Priority', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td colspan="3">
                         <?php 
 ?>
                             <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', 'wp-books-gallery' ) . '</a>' ;
 ?></span>
                             <?php 
 ?>
                     </td>
                 </tr>
+                <!-- Hide Book Cover -->
+                <tr>
+                    <th scope="row">
+                        <label for="wbg_hide_book_cover"><?php 
+_e( 'Hide Book Cover', 'wp-books-gallery' );
+?></label>
+                    </th>
+                    <td colspan="3">
+                        <?php 
+?>
+                            <span><?php 
+echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', 'wp-books-gallery' ) . '</a>' ;
+?></span>
+                            <?php 
+?>
+                    </td>
+                </tr>
+                <!-- Default Cover Image Url -->
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'Default Cover Image Url', WBG_TXT_DOMAIN );
+_e( 'Default Cover Image Url', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td colspan="3">
@@ -143,14 +166,15 @@ _e( 'Default Cover Image Url', WBG_TXT_DOMAIN );
 esc_attr_e( $wbg_default_book_cover_url );
 ?>"><br>
                         <?php 
-_e( 'This image will display when there is no book cover image', WBG_TXT_DOMAIN );
+_e( 'This image will display when there is no book cover image', 'wp-books-gallery' );
 ?>.
                     </td>
                 </tr>
+                <!-- No Book Message -->
                 <tr>
                     <th scope="row">
                         <label><?php 
-_e( 'No Book Message', WBG_TXT_DOMAIN );
+_e( 'No Book Message', 'wp-books-gallery' );
 ?></label>
                     </th>
                     <td colspan="3">
@@ -159,10 +183,11 @@ esc_attr_e( $wbg_no_book_message );
 ?>">
                     </td>
                 </tr>
+                <!-- Button Url in the Same Window -->
                 <tr>
                     <th scope="row">
                         <label for="wbg_dwnld_btn_url_same_tab"><?php 
-_e( 'Button Url in the Same Window', WBG_TXT_DOMAIN );
+_e( 'Button Url in the Same Window', 'wp-books-gallery' );
 ?>?</label>
                     </th>
                     <td colspan="3">
@@ -177,7 +202,7 @@ echo  ( $wbg_dwnld_btn_url_same_tab ? 'checked' : '' ) ;
             <p class="submit">
                 <button id="updateCoreSettings" name="updateCoreSettings"
                     class="button button-primary wbg-button"><i class="fa fa-check-circle" aria-hidden="true"></i>&nbsp;<?php 
-_e( 'Save Settings', WBG_TXT_DOMAIN );
+_e( 'Save Settings', 'wp-books-gallery' );
 ?>
                 </button>
             </p>
