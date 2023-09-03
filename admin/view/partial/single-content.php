@@ -478,7 +478,7 @@ echo  ( $wbg_display_download_button ? 'checked' : null ) ;
             <?php 
 ?>
         </tr>
-        <!-- Hide Other Books From -->
+        <!-- Hide Other Books From / Author Panel -->
         <?php 
 ?>
         <!-- Hide Back Button -->

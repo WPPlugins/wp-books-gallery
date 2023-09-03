@@ -108,7 +108,7 @@ trait Wbg_Gallery_Settings_Content
                 'default'   => '',
             ],
             [
-                'name'      => 'wbg_display_edition',
+                'name'      => 'wbg_display_edition_gallery',
                 'type'      => 'boolean',
                 'default'   => false,
             ],
@@ -118,7 +118,7 @@ trait Wbg_Gallery_Settings_Content
                 'default'   => 'Edition',
             ],
             [
-                'name'      => 'wbg_display_publish_date',
+                'name'      => 'wbg_display_publish_date_gallery',
                 'type'      => 'boolean',
                 'default'   => false,
             ],

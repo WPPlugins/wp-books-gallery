@@ -261,31 +261,32 @@ class WBG_Admin
         }
         $wbg_books_meta_posts = $_POST;
         $wbg_books_meta_params = array(
-            'wbg_sub_title'      => ( isset( $_POST['wbg_sub_title'] ) ? sanitize_text_field( $_POST['wbg_sub_title'] ) : '' ),
-            'wbg_author'         => ( isset( $_POST['wbg_author'] ) ? sanitize_text_field( $_POST['wbg_author'] ) : '' ),
-            'wbg_download_link'  => ( isset( $_POST['wbg_download_link'] ) ? sanitize_url( $_POST['wbg_download_link'] ) : '' ),
-            'wbgp_buy_link'      => ( isset( $_POST['wbgp_buy_link'] ) ? sanitize_url( $_POST['wbgp_buy_link'] ) : '' ),
-            'wbg_publisher'      => ( isset( $_POST['wbg_publisher'] ) ? sanitize_text_field( $_POST['wbg_publisher'] ) : '' ),
-            'wbg_co_publisher'   => ( isset( $_POST['wbg_co_publisher'] ) ? sanitize_text_field( $_POST['wbg_co_publisher'] ) : '' ),
-            'wbg_published_on'   => ( isset( $_POST['wbg_published_on'] ) ? sanitize_text_field( $_POST['wbg_published_on'] ) : '' ),
-            'wbg_isbn'           => ( isset( $_POST['wbg_isbn'] ) ? sanitize_text_field( $_POST['wbg_isbn'] ) : '' ),
-            'wbg_isbn_13'        => ( isset( $_POST['wbg_isbn_13'] ) ? sanitize_text_field( $_POST['wbg_isbn_13'] ) : '' ),
-            'wbg_asin'           => ( isset( $_POST['wbg_asin'] ) ? sanitize_text_field( $_POST['wbg_asin'] ) : '' ),
-            'wbg_pages'          => ( isset( $_POST['wbg_pages'] ) ? sanitize_text_field( $_POST['wbg_pages'] ) : '' ),
-            'wbg_country'        => ( isset( $_POST['wbg_country'] ) ? sanitize_text_field( $_POST['wbg_country'] ) : '' ),
-            'wbg_language'       => ( isset( $_POST['wbg_language'] ) ? sanitize_text_field( $_POST['wbg_language'] ) : '' ),
-            'wbg_dimension'      => ( isset( $_POST['wbg_dimension'] ) ? sanitize_text_field( $_POST['wbg_dimension'] ) : '' ),
-            'wbg_filesize'       => ( isset( $_POST['wbg_filesize'] ) ? sanitize_text_field( $_POST['wbg_filesize'] ) : '' ),
-            'wbg_status'         => ( isset( $_POST['wbg_status'] ) ? sanitize_text_field( $_POST['wbg_status'] ) : '' ),
-            'wbgp_img_url'       => ( isset( $_POST['wbgp_img_url'] ) ? sanitize_url( $_POST['wbgp_img_url'] ) : '' ),
-            'wbgp_regular_price' => ( isset( $_POST['wbgp_regular_price'] ) && filter_var( $_POST['wbgp_regular_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_regular_price'] : '' ),
-            'wbgp_sale_price'    => ( isset( $_POST['wbgp_sale_price'] ) && filter_var( $_POST['wbgp_sale_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_sale_price'] : '' ),
-            'wbg_cost_type'      => ( isset( $_POST['wbg_cost_type'] ) && filter_var( $_POST['wbg_cost_type'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_cost_type'] : '' ),
-            'wbg_is_featured'    => ( isset( $_POST['wbg_is_featured'] ) && filter_var( $_POST['wbg_is_featured'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_is_featured'] : '' ),
-            'wbg_item_weight'    => ( isset( $_POST['wbg_item_weight'] ) ? sanitize_text_field( $_POST['wbg_item_weight'] ) : '' ),
-            'wbg_edition'        => ( isset( $_POST['wbg_edition'] ) ? sanitize_text_field( $_POST['wbg_edition'] ) : '' ),
-            'wbg_illustrator'    => ( isset( $_POST['wbg_illustrator'] ) ? sanitize_text_field( $_POST['wbg_illustrator'] ) : '' ),
-            'wbg_translator'     => ( isset( $_POST['wbg_translator'] ) ? sanitize_text_field( $_POST['wbg_translator'] ) : '' ),
+            'wbg_sub_title'         => ( isset( $_POST['wbg_sub_title'] ) ? sanitize_text_field( $_POST['wbg_sub_title'] ) : '' ),
+            'wbg_author'            => ( isset( $_POST['wbg_author'] ) ? sanitize_text_field( $_POST['wbg_author'] ) : '' ),
+            'wbg_download_link'     => ( isset( $_POST['wbg_download_link'] ) ? sanitize_url( $_POST['wbg_download_link'] ) : '' ),
+            'wbgp_buy_link'         => ( isset( $_POST['wbgp_buy_link'] ) ? sanitize_url( $_POST['wbgp_buy_link'] ) : '' ),
+            'wbg_publisher'         => ( isset( $_POST['wbg_publisher'] ) ? sanitize_text_field( $_POST['wbg_publisher'] ) : '' ),
+            'wbg_co_publisher'      => ( isset( $_POST['wbg_co_publisher'] ) ? sanitize_text_field( $_POST['wbg_co_publisher'] ) : '' ),
+            'wbg_published_on'      => ( isset( $_POST['wbg_published_on'] ) ? sanitize_text_field( $_POST['wbg_published_on'] ) : '' ),
+            'wbg_isbn'              => ( isset( $_POST['wbg_isbn'] ) ? sanitize_text_field( $_POST['wbg_isbn'] ) : '' ),
+            'wbg_isbn_13'           => ( isset( $_POST['wbg_isbn_13'] ) ? sanitize_text_field( $_POST['wbg_isbn_13'] ) : '' ),
+            'wbg_asin'              => ( isset( $_POST['wbg_asin'] ) ? sanitize_text_field( $_POST['wbg_asin'] ) : '' ),
+            'wbg_pages'             => ( isset( $_POST['wbg_pages'] ) ? sanitize_text_field( $_POST['wbg_pages'] ) : '' ),
+            'wbg_country'           => ( isset( $_POST['wbg_country'] ) ? sanitize_text_field( $_POST['wbg_country'] ) : '' ),
+            'wbg_language'          => ( isset( $_POST['wbg_language'] ) ? sanitize_text_field( $_POST['wbg_language'] ) : '' ),
+            'wbg_dimension'         => ( isset( $_POST['wbg_dimension'] ) ? sanitize_text_field( $_POST['wbg_dimension'] ) : '' ),
+            'wbg_filesize'          => ( isset( $_POST['wbg_filesize'] ) ? sanitize_text_field( $_POST['wbg_filesize'] ) : '' ),
+            'wbg_status'            => ( isset( $_POST['wbg_status'] ) ? sanitize_text_field( $_POST['wbg_status'] ) : '' ),
+            'wbgp_img_url'          => ( isset( $_POST['wbgp_img_url'] ) ? sanitize_url( $_POST['wbgp_img_url'] ) : '' ),
+            'wbgp_regular_price'    => ( isset( $_POST['wbgp_regular_price'] ) && filter_var( $_POST['wbgp_regular_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_regular_price'] : '' ),
+            'wbgp_sale_price'       => ( isset( $_POST['wbgp_sale_price'] ) && filter_var( $_POST['wbgp_sale_price'], FILTER_SANITIZE_NUMBER_INT ) ? $_POST['wbgp_sale_price'] : '' ),
+            'wbg_cost_type'         => ( isset( $_POST['wbg_cost_type'] ) && filter_var( $_POST['wbg_cost_type'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_cost_type'] : '' ),
+            'wbg_is_featured'       => ( isset( $_POST['wbg_is_featured'] ) && filter_var( $_POST['wbg_is_featured'], FILTER_SANITIZE_STRING ) ? $_POST['wbg_is_featured'] : '' ),
+            'wbg_item_weight'       => ( isset( $_POST['wbg_item_weight'] ) ? sanitize_text_field( $_POST['wbg_item_weight'] ) : '' ),
+            'wbg_edition'           => ( isset( $_POST['wbg_edition'] ) ? sanitize_text_field( $_POST['wbg_edition'] ) : '' ),
+            'wbg_illustrator'       => ( isset( $_POST['wbg_illustrator'] ) ? sanitize_text_field( $_POST['wbg_illustrator'] ) : '' ),
+            'wbg_translator'        => ( isset( $_POST['wbg_translator'] ) ? sanitize_text_field( $_POST['wbg_translator'] ) : '' ),
+            'wbg_editorial_reviews' => ( isset( $_POST['wbg_editorial_reviews'] ) ? wp_kses_post( $_POST['wbg_editorial_reviews'] ) : null ),
         );
         $wbg_sale_sources = $this->wbg_mss_items();
         foreach ( $wbg_sale_sources as $source ) {
@@ -507,6 +508,19 @@ class WBG_Admin
             'before_title'  => '<div class="title"><h3 class="wbg-sidebar">',
             'after_title'   => '</h3></div>',
         ) );
+    }
+    
+    function wbg_editorial_reviews()
+    {
+        global  $post ;
+        $wbg_editorial_reviews = get_post_meta( $post->ID, 'wbg_editorial_reviews', true );
+        $settings = array(
+            'media_buttons' => false,
+            'editor_height' => 200,
+        );
+        $content = wp_kses_post( $wbg_editorial_reviews );
+        $editor_id = 'wbg_editorial_reviews';
+        wp_editor( $content, $editor_id, $settings );
     }
 
 }

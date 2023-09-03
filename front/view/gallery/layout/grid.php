@@ -87,10 +87,21 @@ if ( $wbg_display_author ) {
     $wbgAuthor = get_post_meta( $post->ID, 'wbg_author', true );
     
     if ( '' !== $wbgAuthor ) {
+        $wbg_author_term = get_term_by( 'name', $wbgAuthor, 'book_author' );
+        $wbg_author_slug = ( !empty($wbg_author_term) ? $wbg_author_term->slug : '' );
         ?>
             <span class="loop-author">
                 <?php 
-        echo  esc_html( $wbg_author_label_txt ) . '&nbsp;' . esc_html( $wbgAuthor ) ;
+        esc_html_e( $wbg_author_label_txt );
+        ?>
+                <a href="<?php 
+        echo  esc_url( home_url( '/book-author/' . $wbg_author_slug ) ) ;
+        ?>" class="wbg-single-link">
+                    <?php 
+        esc_html_e( $wbgAuthor );
+        ?>
+                </a>
+                <?php 
         ?>
             </span>
             <?php 

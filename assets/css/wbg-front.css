@@ -439,6 +439,21 @@ h3.wbg-slide-title {
     margin-top: 40px;
 }
 
+.wbg-editorial-review {
+    border-top: 1px solid #DDD;
+    border-bottom: 1px solid #DDD;
+    margin: 20px 0 20px 0;
+    padding: 20px 0;
+}
+
+.wbg-editorial-review h3.wbg-er-title {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
 
 /*********************
 * Details Page Ended 

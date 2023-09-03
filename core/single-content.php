@@ -278,6 +278,26 @@ trait Wbg_Single_Content_Settings
                 'type'      => 'boolean',
                 'default'   => false,
             ],
+            [
+                'name'      => 'wbg_details_hide_author_panel',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_details_hide_author_panel_title',
+                'type'      => 'text',
+                'default'   => 'About the author',
+            ],
+            [
+                'name'      => 'wbg_details_hide_editorial_reviews',
+                'type'      => 'boolean',
+                'default'   => false,
+            ],
+            [
+                'name'      => 'wbg_details_hide_editorial_reviews_title',
+                'type'      => 'text',
+                'default'   => 'Editorial Reviews',
+            ],
         ];
     }
 }

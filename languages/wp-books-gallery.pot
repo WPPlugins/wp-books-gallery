@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WordPress Books Gallery\n"
-"POT-Creation-Date: 2023-07-06 05:38+0600\n"
+"POT-Creation-Date: 2023-07-21 05:57+0600\n"
 "PO-Revision-Date: 2021-12-27 03:58+0600\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -359,15 +359,19 @@ msgstr ""
 msgid "Multiple Sale Sources"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:637
+#: admin/cls-books-gallery-admin.php:394
+msgid "Editorial Reviews"
+msgstr ""
+
+#: admin/cls-books-gallery-admin.php:646
 msgid "Set Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:638
+#: admin/cls-books-gallery-admin.php:647
 msgid "Remove Book Cover Here"
 msgstr ""
 
-#: admin/cls-books-gallery-admin.php:683
+#: admin/cls-books-gallery-admin.php:692
 msgid "Books Gallery Sidebar"
 msgstr ""
 
@@ -406,8 +410,8 @@ msgstr ""
 #: admin/view/partial/gallery-content.php:216
 #: admin/view/partial/gallery-content.php:234
 #: admin/view/partial/gallery-content.php:333
-#: admin/view/partial/gallery-content.php:419
-#: admin/view/partial/gallery-content.php:440
+#: admin/view/partial/gallery-content.php:421
+#: admin/view/partial/gallery-content.php:444
 #: admin/view/partial/gallery-styles.php:112
 #: admin/view/partial/gallery-styles.php:192
 #: admin/view/partial/gallery-styles.php:211
@@ -513,11 +517,11 @@ msgid "Button Url in the Same Window"
 msgstr ""
 
 #: admin/view/general-settings.php:219
-#: admin/view/partial/gallery-content.php:471
+#: admin/view/partial/gallery-content.php:475
 #: admin/view/partial/gallery-styles.php:592
 #: admin/view/partial/search-content.php:347
 #: admin/view/partial/search-styles.php:216
-#: admin/view/partial/single-content.php:539
+#: admin/view/partial/single-content.php:569
 #: admin/view/partial/single-styles.php:356
 msgid "Save Settings"
 msgstr ""
@@ -589,7 +593,7 @@ msgstr ""
 #: admin/view/partial/gallery-content.php:286
 #: admin/view/partial/gallery-content.php:305
 #: admin/view/partial/gallery-content.php:367
-#: admin/view/partial/gallery-content.php:388
+#: admin/view/partial/gallery-content.php:389
 #: admin/view/partial/single-content.php:49
 #: admin/view/partial/single-content.php:67
 #: admin/view/partial/single-content.php:88
@@ -912,28 +916,32 @@ msgstr ""
 msgid "Display Pagination"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:382
+#: admin/view/partial/gallery-content.php:383
 msgid "Currency"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:413
+#: admin/view/partial/gallery-content.php:415
 msgid "Button Bottom Align"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:434
+#: admin/view/partial/gallery-content.php:429
+msgid "This will display button in a stright line."
+msgstr ""
+
+#: admin/view/partial/gallery-content.php:438
 #: widget/cls-books-gallery-widget.php:175
 msgid "Display Rating"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:448
+#: admin/view/partial/gallery-content.php:452
 msgid "WP Customer Reviews Plugin Integration Required For This Feature."
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:459
+#: admin/view/partial/gallery-content.php:463
 msgid "Shortcode:"
 msgstr ""
 
-#: admin/view/partial/gallery-content.php:464
+#: admin/view/partial/gallery-content.php:468
 msgid "Copy this shortcode and apply it to any page to display books gallery."
 msgstr ""
 
@@ -1368,15 +1376,31 @@ msgstr ""
 msgid "Hide Other Books By"
 msgstr ""
 
-#: admin/view/partial/single-content.php:514
+#: admin/view/partial/single-content.php:510
+msgid "Hide Author Panel"
+msgstr ""
+
+#: admin/view/partial/single-content.php:516
+msgid "Author Panel Title"
+msgstr ""
+
+#: admin/view/partial/single-content.php:525
+msgid "Hide Editorial Reviews"
+msgstr ""
+
+#: admin/view/partial/single-content.php:531
+msgid "Editorial Reviews Title"
+msgstr ""
+
+#: admin/view/partial/single-content.php:544
 msgid "Hide Back Button"
 msgstr ""
 
-#: admin/view/partial/single-content.php:520
+#: admin/view/partial/single-content.php:550
 msgid "Back Button Label"
 msgstr ""
 
-#: admin/view/partial/single-content.php:529
+#: admin/view/partial/single-content.php:559
 msgid "Display Sidebar"
 msgstr ""
 

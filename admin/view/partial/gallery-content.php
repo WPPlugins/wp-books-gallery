@@ -307,7 +307,7 @@ esc_attr_e( $wbg_author_label_txt );
         <!-- Edition -->
         <tr>
             <th scope="row">
-                <label for="wbg_display_edition"><?php 
+                <label for="wbg_display_edition_gallery"><?php 
 _e( 'Display Edition', 'wp-books-gallery' );
 ?>?</label>
             </th>
@@ -338,7 +338,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
         <!-- Publish Date -->
         <tr>
             <th scope="row">
-                <label for="wbg_display_publish_date"><?php 
+                <label for="wbg_display_publish_date_gallery"><?php 
 _e( 'Display Publish Date', 'wp-books-gallery' );
 ?>?</label>
             </th>
@@ -506,6 +506,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now
 ?>
             </td>
         </tr>
+        <!-- Currency -->
         <tr>
             <th scope="row">
                 <label><?php 
@@ -522,6 +523,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Please Upgrade Now
 ?>
             </td>
         </tr>
+        <!-- Button Alignment -->
         <tr>
             <th scope="row">
                 <label for="wbg_gallery_button_bottom_align"><?php 
@@ -538,6 +540,7 @@ echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Profess
 ?>
             </td>
         </tr>
+        <!-- Display Rating -->
         <tr>
             <th scope="row">
                 <label for="wbg_display_rating"><?php 

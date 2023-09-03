@@ -164,7 +164,7 @@ class WBG_Front
     function wbg_load_archive_template( $template )
     {
         global  $post ;
-        if ( 'books' === $post->post_type ) {
+        if ( is_object( $post ) && 'books' === $post->post_type ) {
             return WBG_PATH . 'front/view/archive.php';
         }
         return $template;
