@@ -14,19 +14,17 @@ foreach ( $wpsdGallerySettingsStyles as $option_name => $option_value ) {
     <?php 
 wp_nonce_field( 'wbg_gallery_s_action', 'wbg_gallery_s_nonce_field' );
 ?>
-    <table class="wbg-general-style-settings-table">
+    <table class="hm-settings-table" cellpadding=0 cellspacing=0>
         <!-- Parent Container -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Container', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-expand"></i>&nbsp;<?php 
+_e( 'Parent Container', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Border Color', WBG_TXT_DOMAIN );
+_e( 'Border Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -37,31 +35,29 @@ esc_attr_e( $wbg_container_border_color );
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Width', WBG_TXT_DOMAIN );
+_e( 'Width', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td colspan="3">
+            <td>
                 <input type="number" min="40" max="2000" step="1" name="wbg_container_width" value="<?php 
 esc_attr_e( $wbg_container_width );
 ?>">
                 <select name="wbg_container_width_type" class="medium-text">
                     <option value="px" <?php 
-echo  ( 'px' === $wbg_container_width_type ? 'selected' : '' ) ;
+echo ( 'px' === $wbg_container_width_type ? 'selected' : '' );
 ?> ><?php 
-echo  'px' ;
+echo 'px';
 ?></option>
                     <option value="%" <?php 
-echo  ( '%' === $wbg_container_width_type ? 'selected' : '' ) ;
+echo ( '%' === $wbg_container_width_type ? 'selected' : '' );
 ?> ><?php 
-echo  '%' ;
+echo '%';
 ?></option>
                 </select>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Margin Top', WBG_TXT_DOMAIN );
+_e( 'Margin Top', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -70,9 +66,11 @@ esc_attr_e( $wbg_container_margin_top );
 ?>">
                 <code>px</code>
             </td>
+        </tr>
+        <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Margin Bottom', WBG_TXT_DOMAIN );
+_e( 'Margin Bottom', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -81,11 +79,9 @@ esc_attr_e( $wbg_container_margin_bottom );
 ?>">
                 <code>px</code>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Padding', WBG_TXT_DOMAIN );
+_e( 'Padding', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -96,7 +92,7 @@ esc_attr_e( $wbg_loop_container_padding );
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Border Radius', WBG_TXT_DOMAIN );
+_e( 'Border Radius', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -109,10 +105,10 @@ esc_attr_e( $wbg_loop_container_radius );
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Background Color', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="5">
                 <input class="wbg-wp-color" type="text" name="wbg_container_bg_color" id="wbg_container_bg_color" value="<?php 
 esc_attr_e( $wbg_container_bg_color );
 ?>">
@@ -120,17 +116,15 @@ esc_attr_e( $wbg_container_bg_color );
             </td>
         </tr>
         <!-- Book Item -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Book Item', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-book"></i>&nbsp;<?php 
+_e( 'Book Item', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label for="wbg_loop_book_border_color"><?php 
-_e( 'Border Color', WBG_TXT_DOMAIN );
+_e( 'Border Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -141,7 +135,7 @@ esc_attr_e( $wbg_loop_book_border_color );
             </td>
             <th scope="row">
                 <label for="wbg_loop_book_bg_color"><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Background Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -150,35 +144,31 @@ esc_attr_e( $wbg_loop_book_bg_color );
 ?>">
                 <div id="colorpicker"></div>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label for="wbg_hide_hover_shadow"><?php 
-_e( 'Hide Hover Shadow', WBG_TXT_DOMAIN );
+_e( 'Hide Hover Shadow', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
         </tr>
         <!-- Title -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Title', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-t"></i>&nbsp;<?php 
+_e( 'Book Title', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr class="wbg_title_color">
             <th scope="row">
                 <label for="wbg_title_color"><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -189,7 +179,7 @@ esc_attr_e( $wbg_title_color );
             </td>
             <th scope="row">
                 <label for="wbg_title_hover_color"><?php 
-_e( 'Hover Color', WBG_TXT_DOMAIN );
+_e( 'Hover Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -198,11 +188,9 @@ esc_attr_e( $wbg_title_hover_color );
 ?>">
                 <div id="colorpicker"></div>
             </td>
-        </tr>
-        <tr class="wbg_title_font_size">
             <th scope="row">
                 <label for="wbg_title_font_size"><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -213,17 +201,15 @@ esc_attr_e( $wbg_title_font_size );
             </td>
         </tr>
         <!-- Description -->
-        <tr>
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Description', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-bars"></i>&nbsp;<?php 
+_e( 'Book Description', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr">
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -234,10 +220,10 @@ esc_attr_e( $wbg_description_color );
             </td>
             <th scope="row">
                 <label for="wbg_description_font_size"><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="3">
                 <input type="number" class="medium-text" min="10" max="30" name="wbg_description_font_size" id="wbg_description_font_size" value="<?php 
 esc_attr_e( $wbg_description_font_size );
 ?>">
@@ -245,185 +231,173 @@ esc_attr_e( $wbg_description_font_size );
             </td>
         </tr>
         <!-- Format -->
-        <tr>
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Format', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-regular fa-file-audio"></i>&nbsp;<?php 
+_e( 'Book Format', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="3">
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
         </tr>
         <!-- Category -->
-        <tr>
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Category', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-book-medical"></i>&nbsp;<?php 
+_e( 'Book Category', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="3">
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
         </tr>
         <!-- Author -->
-        <tr>
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Author', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-user"></i>&nbsp;<?php 
+_e( 'Book Author', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="3">
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
         </tr>
         <!-- Price -->
-        <tr>
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Price', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-money-bill-1"></i>&nbsp;<?php 
+_e( 'Book Price', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Before Discount Color', WBG_TXT_DOMAIN );
+_e( 'Before Discount Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
         </tr>
         <!-- Download Button -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Download Button', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-toggle-off"></i>&nbsp;<?php 
+_e( 'Download Button', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr class="wbg_download_btn_color">
             <th scope="row">
                 <label for="wbg_download_btn_color"><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Background Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -434,7 +408,7 @@ esc_attr_e( $wbg_download_btn_color );
             </td>
             <th scope="row">
                 <label for="wbg_download_btn_font_color"><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -443,35 +417,25 @@ esc_attr_e( $wbg_download_btn_font_color );
 ?>">
                 <div id="colorpicker"></div>
             </td>
-        </tr>
-        <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Font Size', WBG_TXT_DOMAIN );
+_e( 'Font Size', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
         </tr>
-        <!-- Download Button Hover -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Download Button Hover', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
-        </tr>
         <tr>
             <th scope="row">
                 <label for="wbg_download_btn_color_hvr"><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Hover Background Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
@@ -482,10 +446,10 @@ esc_attr_e( $wbg_download_btn_color_hvr );
             </td>
             <th scope="row">
                 <label for="wbg_download_btn_font_color_hvr"><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Hover Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="3">
                 <input class="wbg-wp-color" type="text" name="wbg_download_btn_font_color_hvr" id="wbg_download_btn_font_color_hvr" value="<?php 
 esc_attr_e( $wbg_download_btn_font_color_hvr );
 ?>">
@@ -493,114 +457,124 @@ esc_attr_e( $wbg_download_btn_font_color_hvr );
             </td>
         </tr>
         <!-- Pagination -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Pagination', WBG_TXT_DOMAIN );
-?></label><hr>
-            </th>
+        <tr class="wbg-settings-section">
+            <td colspan="6" class="wbg-settings-block-title"><i class="fa-solid fa-ellipsis"></i>&nbsp;<?php 
+_e( 'Pagination', 'wp-books-gallery' );
+?></td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Background Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
-        </tr>
-        <!-- Pagination Hover -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Pagination Hover', WBG_TXT_DOMAIN );
-?></label><hr>
+            <th scope="row">
+                <label><?php 
+_e( 'Font Size', 'wp-books-gallery' );
+?></label>
             </th>
+            <td>
+                <?php 
+?>
+                    <span><?php 
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
+?></span>
+                    <?php 
+?>
+            </td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Hover Background Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Hover Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
-        </tr>
-        <!-- Pagination Active -->
-        <tr class="wbg_download_btn">
-            <th scope="row" colspan="4" style="text-align: left;">
-                <hr><label><?php 
-_e( 'Pagination Active', WBG_TXT_DOMAIN );
-?></label><hr>
+            <th scope="row">
+                <label><?php 
+_e( 'Active Background Color', 'wp-books-gallery' );
+?></label>
             </th>
+            <td>
+                <?php 
+?>
+                    <span><?php 
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
+?></span>
+                    <?php 
+?>
+            </td>
         </tr>
         <tr>
             <th scope="row">
                 <label><?php 
-_e( 'Background Color', WBG_TXT_DOMAIN );
+_e( 'Active Font Color', 'wp-books-gallery' );
 ?></label>
             </th>
             <td>
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
             </td>
             <th scope="row">
                 <label><?php 
-_e( 'Font Color', WBG_TXT_DOMAIN );
+_e( 'Border Radius', 'wp-books-gallery' );
 ?></label>
             </th>
-            <td>
+            <td colspan="3">
                 <?php 
 ?>
                     <span><?php 
-echo  '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Upgrade to Professional!', WBG_TXT_DOMAIN ) . '</a>' ;
+echo '<a href="' . wbg_fs()->get_upgrade_url() . '">' . __( 'Available in Professional', 'wp-books-gallery' ) . '</a>';
 ?></span>
                     <?php 
 ?>
@@ -615,7 +589,7 @@ do_action( 'wbg_admin_general_styles_before_table_end' );
     <p class="submit">
         <button id="updateGalleryStylesSettings" name="updateGalleryStylesSettings" class="button button-primary wbg-button">
             <i class="fa fa-check-circle" aria-hidden="true"></i>&nbsp;<?php 
-_e( 'Save Settings', WBG_TXT_DOMAIN );
+_e( 'Save Settings', 'wp-books-gallery' );
 ?>
         </button>
     </p>
